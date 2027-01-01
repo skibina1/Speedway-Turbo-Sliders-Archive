@@ -202,7 +202,8 @@ curl -s "https://sts-pl.eu/ajax.php?mode=table_history&season=34&division_id=1" 
 pnpm scrape:all
 ```
 
-Przechodzi po sezonach `0..36` i dywizjach `1..30`, pomijając kombinacje bez rozegranych meczów.
+Przechodzi po sezonach `0..36` i dywizjach `1..30`, pomijając kombinacje, dla których endpoint
+nie zwraca tabeli ani terminarza. Zapisuje też rozgrywki, w których mecze nie mają jeszcze wyników.
 Wynik trafia domyślnie do `data/all-matches.json`.
 
 ### Parametry

@@ -207,10 +207,6 @@ export async function scrape(season: number, divisionId: number): Promise<Scrape
   return { source: competition.url, scrapedAt: new Date().toISOString(), ...competition };
 }
 
-function hasResults(competition: Competition): boolean {
-  return competition.matches.some((match) => match.homeScore !== null);
-}
-
 /** The endpoint answers 200 with an empty body both for unused slots and when it is overloaded. */
 function isEmpty(competition: Competition): boolean {
   return competition.matches.length === 0 && competition.standings.length === 0;
@@ -317,7 +313,7 @@ export async function scrapeAll(options: ScrapeAllOptions = {}): Promise<ScrapeA
 
       if (isEmpty(competition)) {
         unconfirmedEmpty.push(target);
-      } else if (hasResults(competition)) {
+      } else {
         competitions.set(targetKey(target), competition);
         scraped = competition;
         if (canary === CANARY) canary = target;

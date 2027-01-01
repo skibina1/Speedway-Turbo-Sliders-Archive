@@ -1,9 +1,0 @@
-{
-  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=1",
-  "scrapedAt": "2027-01-01T16:29:36.094Z",
-  "season": 4,
-  "divisionId": 1,
-  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=1",
-  "standings": [],
-  "matches": []
-}
