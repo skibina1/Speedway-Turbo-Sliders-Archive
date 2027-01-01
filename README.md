@@ -1,7 +1,10 @@
-# program_zuzlowy
+# Speedway Turbo Sliders Archive
 
-A React + TypeScript (Vite) app for comparing head-to-head histories between speedway teams,
-with a results scraper for [sts-pl.eu](https://sts-pl.eu).
+An archive and analysis project for Speedway Turbo Sliders competitions hosted on
+[sts-pl.eu](https://sts-pl.eu). The current data snapshot includes schedules, standings, and 7,508
+matches from 240 competitions across seasons 0–37; 15,165 rider-stat records; medal data for 17
+tournaments; and 5,734 race programs from seasons 10–37. A React + TypeScript app compares teams'
+head-to-head histories, and scrapers refresh competition, rider-stat, and race-program data.
 
 ## Requirements
 
