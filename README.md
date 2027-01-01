@@ -154,11 +154,22 @@ Eksportowane typy: `Match`, `StandingsRow`, `ScrapeResult`.
 
 ### Rozwiązywanie problemów
 
-**`TypeError: fetch failed` / `SELF_SIGNED_CERT_IN_CHAIN`**
+**`TypeError: fetch failed` / `UNABLE_TO_GET_ISSUER_CERT_LOCALLY` / `SELF_SIGNED_CERT_IN_CHAIN`**
 
-Występuje w sieciach z przechwytującym proxy TLS. Skrypt `pnpm scrape` uruchamiany jest
-z flagą `--use-openssl-ca`, która każe Node.js korzystać z systemowego magazynu certyfikatów
-zamiast wbudowanego. Jeśli problem nadal występuje, wskaż certyfikat firmowego CA:
+Błąd oznacza, że Node.js nie mógł zweryfikować łańcucha certyfikatów TLS.
+Polecenia `pnpm scrape` i `pnpm scrape:all` używają flagi `--use-system-ca`, która
+uzupełnia wbudowaną listę zaufanych CA o certyfikaty z systemu, w tym z magazynu Windows.
+Jeśli Twoja sieć korzysta z firmowego proxy TLS i błąd nadal występuje, ustaw
+`NODE_EXTRA_CA_CERTS` na ścieżkę do zaufanego certyfikatu firmowego CA w formacie PEM.
+
+W PowerShellu:
+
+```powershell
+$env:NODE_EXTRA_CA_CERTS = 'C:\certyfikaty\firmowe-ca.pem'
+pnpm scrape
+```
+
+W Bashu:
 
 ```bash
 NODE_EXTRA_CA_CERTS=/sciezka/do/firmowe-ca.crt pnpm scrape

@@ -8,8 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "scrape": "node --use-openssl-ca --experimental-strip-types scripts/scrape-matches.ts",
-    "scrape:all": "node --use-openssl-ca --experimental-strip-types scripts/scrape-matches.ts --all"
+    "scrape": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts",
+    "scrape:all": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts --all"
   },
   "dependencies": {
     "react": "^19.2.8",

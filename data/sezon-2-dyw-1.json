@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=2&division_id=1",
+  "scrapedAt": "2027-01-01T16:18:28.414Z",
+  "season": 2,
+  "divisionId": 1,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=2&division_id=1",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Dangling Foreskins",
+      "matches": 14,
+      "points": 39,
+      "bonus": 7,
+      "wins": 12,
+      "draws": 1,
+      "losses": 1,
+      "balance": 198
+    },
+    {
+      "position": 2,
+      "team": "Top Smokers Club Reprezentant",
+      "matches": 13,
+      "points": 27,
+      "bonus": 5,
+      "wins": 8,
+      "draws": 1,
+      "losses": 4,
+      "balance": 92
+    },
+    {
+      "position": 3,
+      "team": "Metanol Drinkers",
+      "matches": 14,
+      "points": 25,
+      "bonus": 5,
+      "wins": 6,
+      "draws": 3,
+      "losses": 5,
+      "balance": 77
+    },
+    {
+      "position": 4,
+      "team": "40% Team",
+      "matches": 14,
+      "points": 23,
+      "bonus": 3,
+      "wins": 8,
+      "draws": 1,
+      "losses": 5,
+      "balance": 31
+    },
+    {
+      "position": 5,
+      "team": "Fantastisz Tempo",
+      "matches": 14,
+      "points": 22,
+      "bonus": 3,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": 40
+    },
+    {
+      "position": 6,
+      "team": "Falubaz Squad",
+      "matches": 14,
+      "points": 19,
+      "bonus": 3,
+      "wins": 5,
+      "draws": 3,
+      "losses": 6,
+      "balance": -48
+    },
+    {
+      "position": 7,
+      "team": "Perła Orange Lublin",
+      "matches": 14,
+      "points": 6,
+      "bonus": 1,
+      "wins": 2,
+      "draws": 0,
+      "losses": 12,
+      "balance": -176
+    },
+    {
+      "position": 8,
+      "team": "Immortal Vikings",
+      "matches": 13,
+      "points": 3,
+      "bonus": 0,
+      "wins": 1,
+      "draws": 1,
+      "losses": 11,
+      "balance": -214
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-MD.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-TSCR.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-IV.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 37,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-FS.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-POL.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "40% Team",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-40.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 31,
+      "awayScore": 59,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-FT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 33,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-DF.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-TSCR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/POL-FT.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "40% Team",
+      "homeScore": 43,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-FS.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 66,
+      "awayScore": 24,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-IV.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-TSCR.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-FT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-MD.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-DF.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/POL-IV.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-TSCR.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 39,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-FS.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-DF.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-FT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "40% Team",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-40.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-MD.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-POL.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-FS.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-IV.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-DF.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 33,
+      "awayScore": 57,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/POL-TSCR.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-POL.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-MD.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "40% Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-40.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-FT.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "40% Team",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-40.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/POL-FS.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-IV.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-TSCR.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-FT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-DF.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-MD.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-POL.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-POL.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 0,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-FS.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "40% Team",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-40.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Immortal Vikings",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FT-IV.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/40-DF.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 28,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/POL-MD.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Top Smokers Club Reprezentant",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/FS-TSCR.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/DF-POL.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Immortal Vikings",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/IV-FS.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Top Smokers Club Reprezentant",
+      "awayTeam": "40% Team",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/TSCR-40.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/1/MD-FT.html"
+    }
+  ]
+}
