@@ -1,22 +1,28 @@
+import { execFile } from 'node:child_process';
 import { randomUUID } from 'node:crypto';
-import { mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
+import { access, copyFile, mkdir, mkdtemp, readFile, readdir, rename, rm, rmdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
-import { parseArgs } from 'node:util';
+import { parseArgs, promisify } from 'node:util';
+import { gunzip } from 'node:zlib';
 import { writeJson } from './scrape-utils.ts';
 
 const INPUT_DIRECTORY = 'data/programs';
 const OUTPUT_DIRECTORY = 'data/replays';
 const DEFAULT_DELAY = 500;
+const ARCHIVE_NAME = 'replays.tar.gz';
 const REPLAY_EXTENSION = /\.(tsr|tsz|zip|gz|7z|rar|replay)$/i;
-const HELP = `Pobieranie powtórek biegów z plików programów
+const runTar = promisify(execFile);
+const gunzipReplay = promisify(gunzip);
+const HELP = `Pobieranie powtórek biegów z plików programów do jednego ${ARCHIVE_NAME} na mecz
 
 pnpm download:replays
+pnpm download:replays --season 18
 pnpm download:replays --season 18 --match 3119
 
 --input <katalog>   katalog programów (${INPUT_DIRECTORY})
 --out <katalog>     katalog powtórek (${OUTPUT_DIRECTORY})
---season <numer>    pobierz tylko wskazany sezon
+--season <numer>    ogranicz pobieranie do wskazanego sezonu
 --match <ID>        pobierz tylko mecz o podanym matchId
 --delay <ms>        odstęp między żądaniami (${DEFAULT_DELAY} ms)
 --help              wyświetla tę instrukcję`;
@@ -60,6 +66,9 @@ async function loadTargets(input: string, season?: number, matchId?: number): Pr
 
   const targets = new Map<string, ReplayTarget>();
   for (const file of files) {
+    const fileSeason = /^programs-season-(\d+)(?:-division-\d+)?\.json$/i.exec(file)?.[1];
+    if (season !== undefined && fileSeason !== undefined && season !== Number(fileSeason)) continue;
+
     const filePath = path.join(input, file);
     const data = JSON.parse((await readFile(filePath, 'utf8')).replace(/^\uFEFF/, '')) as ProgramsFile | null;
     if (!Array.isArray(data?.programs)) throw new Error(`Plik ${filePath} musi zawierać tablicę programs`);
@@ -105,6 +114,12 @@ function extensionFromName(name: string): string | undefined {
   return name.trim().replace(/"$/, '').match(REPLAY_EXTENSION)?.[0].toLowerCase();
 }
 
+function binaryExtension(data: Buffer): string | undefined {
+  const signature = data.subarray(0, 4).toString('hex');
+  if (signature === '504b0304' || signature === '504b0506' || signature === '504b0708') return '.zip';
+  if (signature.startsWith('1f8b')) return '.gz';
+}
+
 function replayExtension(response: Response, data: Buffer): string {
   const contentType = response.headers.get('content-type')?.split(';')[0].trim().toLowerCase();
   const disposition = response.headers.get('content-disposition') ?? '';
@@ -121,14 +136,24 @@ function replayExtension(response: Response, data: Buffer): string {
     throw new Error('Serwer nie zwrócił pliku powtórki');
   }
 
-  const signature = data.subarray(0, 4).toString('hex');
-  if (signature === '504b0304' || signature === '504b0506' || signature === '504b0708') return '.zip';
-  if (signature.startsWith('1f8b')) return '.gz';
-  if (extension) return extension;
+  const detectedExtension = binaryExtension(data) ?? extension;
+  if (detectedExtension) return detectedExtension;
   if (attachment || /\/(?:octet-stream|force-download|x-download|download)$/.test(contentType ?? '')) {
     return '.tsr';
   }
   throw new Error(`Serwer nie zwrócił rozpoznanego pliku powtórki (${contentType ?? 'brak typu pliku'})`);
+}
+
+async function unpackReplay(data: Buffer, extension: string): Promise<{ data: Buffer; extension: string }> {
+  if (!data.length) throw new Error('Plik powtórki jest pusty');
+  if (extension !== '.gz') return { data, extension };
+
+  // The replay endpoint commonly sends a TSR file wrapped in gzip.
+  while (binaryExtension(data) === '.gz') {
+    data = await gunzipReplay(data);
+  }
+  if (!data.length) throw new Error('Plik powtórki po rozpakowaniu jest pusty');
+  return { data, extension: binaryExtension(data) ?? '.tsr' };
 }
 
 async function downloadReplay(replayUrl: string, delay: number): Promise<{ data: Buffer; extension: string }> {
@@ -155,7 +180,7 @@ async function downloadReplay(replayUrl: string, delay: number): Promise<{ data:
       if (attempt < 2) continue;
       throw error;
     }
-    if (data) return { data, extension: replayExtension(response, data) };
+    if (data) return unpackReplay(data, replayExtension(response, data));
     if (response.status === 429) {
       throw new RateLimitError('HTTP 429: serwer ograniczył liczbę żądań. Uruchom pobieranie ponownie po przerwie.');
     }
@@ -163,14 +188,81 @@ async function downloadReplay(replayUrl: string, delay: number): Promise<{ data:
   }
 }
 
-async function downloadedHeats(directory: string): Promise<Set<string>> {
+function heatFiles(names: string[]): Map<string, string> {
+  const files = new Map<string, string>();
+  for (const name of names) {
+    const heat = name.replace(REPLAY_EXTENSION, '');
+    if (heat !== name && /^heat-\d+$/.test(heat)) files.set(heat, name);
+  }
+  return files;
+}
+
+async function downloadedHeats(directory: string): Promise<Map<string, string>> {
   try {
     const files = await readdir(directory, { withFileTypes: true });
-    return new Set(files.filter((file) => file.isFile() && REPLAY_EXTENSION.test(file.name))
-      .map((file) => path.parse(file.name).name));
+    return heatFiles(files.filter((file) => file.isFile()).map((file) => file.name));
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
-    return new Set();
+    return new Map();
+  }
+}
+
+async function archivedHeats(archive: string): Promise<Map<string, string>> {
+  try {
+    await access(archive);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
+    return new Map();
+  }
+
+  const { stdout } = await runTar('tar', ['-tzf', archive], { windowsHide: true });
+  const names = stdout.split(/\r?\n/).filter(Boolean);
+  const files = heatFiles(names);
+  if (files.size !== names.length) {
+    throw new Error(`Archiwum zawiera nieoczekiwane pliki (${archive})`);
+  }
+  return files;
+}
+
+async function saveArchive(
+  archive: string,
+  archived: Map<string, string>,
+  pendingDirectory: string,
+  pending: Map<string, string>,
+): Promise<void> {
+  const directory = await mkdtemp(path.join(path.dirname(archive), '.replays-pack-'));
+  const temporaryArchive = path.join(directory, ARCHIVE_NAME);
+  const files = new Map([...archived, ...pending]);
+
+  try {
+    for (const [heat, name] of files) {
+      const file = path.join(directory, name);
+      if (pending.has(heat)) {
+        await copyFile(path.join(pendingDirectory, name), file);
+      } else {
+        const { stdout: data } = await runTar('tar', ['-xOzf', archive, '--', name], {
+          encoding: 'buffer', maxBuffer: Infinity, windowsHide: true,
+        });
+        if (!data.length) throw new Error(`Pusta powtórka w archiwum (${name})`);
+        await writeFile(file, data, { flag: 'wx' });
+      }
+    }
+
+    const names = [...files.values()].sort();
+    await runTar('tar', ['-czf', temporaryArchive, '-C', directory, '--', ...names], { windowsHide: true });
+    await rename(temporaryArchive, archive);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+}
+
+async function clearPendingReplays(directory: string, pending: Map<string, string>): Promise<void> {
+  await Promise.all([...pending.values()].map((name) => rm(path.join(directory, name), { force: true })));
+  try {
+    await rmdir(directory);
+  } catch (error) {
+    const code = (error as NodeJS.ErrnoException).code;
+    if (code !== 'ENOENT' && code !== 'ENOTEMPTY' && code !== 'EEXIST') throw error;
   }
 }
 
@@ -209,47 +301,88 @@ async function main(): Promise<void> {
     console.log('Brak linków do powtórek dla wybranego zakresu');
     return;
   }
+  try {
+    await runTar('tar', ['--version'], { windowsHide: true });
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
+    throw new Error('Do tworzenia archiwów powtórek potrzebne jest polecenie tar.', { cause: error });
+  }
+
+  const matches = new Map<string, ReplayTarget[]>();
+  for (const target of targets) {
+    const key = `${target.season}/${target.matchId}`;
+    const group = matches.get(key) ?? [];
+    group.push(target);
+    matches.set(key, group);
+  }
 
   let downloaded = 0;
   let skipped = 0;
-  let currentMatch = '';
-  let matchDirectory = '';
-  let existing = new Set<string>();
   const errors: (ReplayTarget & { error: string })[] = [];
 
-  for (const [index, target] of targets.entries()) {
-    const legacyDirectory = path.join(values.out, `season-${target.season}`, `match-${target.matchId}`);
-    const filename = `heat-${String(target.heat).padStart(2, '0')}`;
-    if (legacyDirectory !== currentMatch) {
-      const home = teamFolderPart(target.homeTeam, 'home');
-      const away = teamFolderPart(target.awayTeam, 'away');
-      matchDirectory = `${legacyDirectory}-${home}_vs_${away}`;
-      const [namedHeats, legacyHeats] = await Promise.all([
-        downloadedHeats(matchDirectory),
-        downloadedHeats(legacyDirectory),
-      ]);
-      existing = new Set([...namedHeats, ...legacyHeats]);
-      currentMatch = legacyDirectory;
-    }
-    if (existing.has(filename)) {
-      skipped++;
-      continue;
+  for (const group of matches.values()) {
+    const [match] = group;
+    const legacyDirectory = path.resolve(values.out, `season-${match.season}`, `match-${match.matchId}`);
+    const home = teamFolderPart(match.homeTeam, 'home');
+    const away = teamFolderPart(match.awayTeam, 'away');
+    const matchDirectory = `${legacyDirectory}-${home}_vs_${away}`;
+    const archive = path.join(matchDirectory, ARCHIVE_NAME);
+    const pendingDirectory = path.join(matchDirectory, '.replays-pending');
+    const [archived, pending, namedHeats, legacyHeats] = await Promise.all([
+      archivedHeats(archive),
+      downloadedHeats(pendingDirectory),
+      downloadedHeats(matchDirectory),
+      downloadedHeats(legacyDirectory),
+    ]);
+    let complete = true;
+    let rateLimited = false;
+
+    for (const target of group) {
+      const heat = `heat-${String(target.heat).padStart(2, '0')}`;
+      if (archived.has(heat) || pending.has(heat)) {
+        skipped++;
+        continue;
+      }
+
+      const savedName = namedHeats.get(heat) ?? legacyHeats.get(heat);
+      const savedDirectory = namedHeats.has(heat) ? matchDirectory : legacyDirectory;
+      const localFile = savedName && path.join(savedDirectory, savedName);
+      const index = downloaded + skipped + errors.length + 1;
+      const progress = `[${index}/${targets.length}] sezon ${target.season}, mecz ${target.matchId}, bieg ${target.heat}`;
+      try {
+        const replay = localFile
+          ? await unpackReplay(await readFile(localFile), path.extname(localFile).toLowerCase())
+          : await downloadReplay(target.replayUrl, delay);
+        const name = heat + replay.extension;
+        await saveReplay(path.join(pendingDirectory, name), replay.data);
+        pending.set(heat, name);
+        if (localFile) {
+          skipped++;
+        } else {
+          downloaded++;
+          console.log(progress);
+        }
+      } catch (error) {
+        const message = error instanceof Error ? error.message : String(error);
+        errors.push({ ...target, error: message });
+        console.warn(`${progress} – ${message}`);
+        complete = false;
+        if (error instanceof RateLimitError) {
+          rateLimited = true;
+          break;
+        }
+      }
     }
 
-    const progress = `[${index + 1}/${targets.length}] sezon ${target.season}, mecz ${target.matchId}, bieg ${target.heat}`;
-    let replay: Awaited<ReturnType<typeof downloadReplay>>;
-    try {
-      replay = await downloadReplay(target.replayUrl, delay);
-    } catch (error) {
-      const message = error instanceof Error ? error.message : String(error);
-      errors.push({ ...target, error: message });
-      console.warn(`${progress} – ${message}`);
-      if (error instanceof RateLimitError) break;
-      continue;
+    if (complete && pending.size > 0) {
+      const additions = new Map([...pending].filter(([heat]) => !archived.has(heat)));
+      if (additions.size > 0) {
+        await saveArchive(archive, archived, pendingDirectory, additions);
+        console.log(`Zapisano archiwum meczu ${match.matchId} w ${archive}`);
+      }
+      await clearPendingReplays(pendingDirectory, pending);
     }
-    await saveReplay(path.join(matchDirectory, filename + replay.extension), replay.data);
-    downloaded++;
-    console.log(progress);
+    if (rateLimited) break;
   }
 
   const report = await writeJson(path.join(values.out, 'download-report.json'), {

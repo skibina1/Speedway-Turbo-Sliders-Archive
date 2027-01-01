@@ -312,17 +312,24 @@ the command without options displays the help message.
 ## Download heat replays
 
 ```bash
-pnpm download:replays
+# Download replays for one season
+pnpm download:replays --season 18
 
 # Download replays for one match
 pnpm download:replays --season 18 --match 3119
+
+# Download replays for all seasons
+pnpm download:replays
 ```
 
-The script reads `replayUrl` links from `data/programs/` and saves a file for each available heat
-under `data/replays/season-<season>/match-<matchId>-<homeTeam>_vs_<awayTeam>/`, using the heat
-number in the filename. Team names retain their letters and use underscores between words.
-Run the same command again to resume. The script also recognizes files in the original
-`match-<matchId>` folders and records failed downloads in `data/replays/download-report.json`.
+The script reads `replayUrl` links from `data/programs/` and writes one `replays.tar.gz` per match to
+`data/replays/season-<season>/match-<matchId>-<homeTeam>_vs_<awayTeam>/`. The archive contains replay
+files named by heat, such as `heat-01.tsr`. The script unpacks gzip downloads from STS before adding
+their contents to the archive. Run `tar -xzf replays.tar.gz` in the match folder to extract the files.
+
+The script uses the system `tar` command. Run the same download command again to resume. The script
+reuses archived heats, downloads saved during an interrupted run, and previously downloaded files
+in both match folder formats. It records failed downloads in `data/replays/download-report.json`.
 
 The script waits 500 ms between requests by default. Use `--delay` to change the wait in milliseconds
 and `--out` to choose another output directory. If the server responds with HTTP 429, the script
