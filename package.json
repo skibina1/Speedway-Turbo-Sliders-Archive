@@ -11,7 +11,8 @@
     "scrape": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts",
     "scrape:all": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts --all",
     "scrape:stats": "node --use-system-ca --experimental-strip-types scripts/scrape-stats.ts",
-    "scrape:programs": "node --use-system-ca --experimental-strip-types scripts/scrape-programs.ts"
+    "scrape:programs": "node --use-system-ca --experimental-strip-types scripts/scrape-programs.ts",
+    "download:replays": "node --use-system-ca --experimental-strip-types scripts/download-replays.ts"
   },
   "dependencies": {
     "react": "^19.2.8",

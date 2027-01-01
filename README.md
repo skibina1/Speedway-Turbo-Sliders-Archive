@@ -28,6 +28,7 @@ pnpm dev
 | `pnpm scrape:all` | scrape **all** seasons and divisions to JSON |
 | `pnpm scrape:stats` | scrape rider statistics for competitions in `data/all-matches.json` |
 | `pnpm scrape:programs` | scrape race programs from `detailsUrl` links |
+| `pnpm download:replays` | download heat replays from the archived race programs |
 
 ---
 
@@ -305,6 +306,27 @@ in milliseconds, and `--input` and `--out` set the input and output file paths. 
 accepts a `{season}` placeholder; without one, `-season-<number>` is added before the file extension.
 Failed requests or parsing errors are added to `errors`, and the script then exits with code 1. Running
 the command without options displays the help message.
+
+---
+
+## Download heat replays
+
+```bash
+pnpm download:replays
+
+# Download replays for one match
+pnpm download:replays --season 18 --match 3119
+```
+
+The script reads `replayUrl` links from `data/programs/` and saves a file for each available heat
+under `data/replays/season-<season>/match-<matchId>-<homeTeam>_vs_<awayTeam>/`, using the heat
+number in the filename. Team names retain their letters and use underscores between words.
+Run the same command again to resume. The script also recognizes files in the original
+`match-<matchId>` folders and records failed downloads in `data/replays/download-report.json`.
+
+The script waits 500 ms between requests by default. Use `--delay` to change the wait in milliseconds
+and `--out` to choose another output directory. If the server responds with HTTP 429, the script
+writes the report and stops so you can resume after the rate limit resets.
 
 ---
 

@@ -51,5 +51,54 @@ export interface PlayedMatch {
   awayTeam: string
   homeScore: number
   awayScore: number
-  detailsUrl: string | null
+  matchId: number | null
+}
+
+export interface LineupRider {
+  number: number | null
+  rider: string | null
+  results: (string | null)[]
+  total: string | null
+  averagePerHeat: number | null
+}
+
+export interface ProgramTeam {
+  name: string | null
+  score: number | null
+  riders: LineupRider[]
+}
+
+export type HelmetColor = 'red' | 'blue' | 'white' | 'yellow'
+
+export interface HeatRider {
+  number: number | null
+  helmet?: HelmetColor
+  rider: string | null
+  substitute: string | null
+  result: string | null
+}
+
+export interface ProgramHeat {
+  number: number
+  timeSeconds: number | null
+  homeScore: number | null
+  awayScore: number | null
+  homeTotal: number | null
+  awayTotal: number | null
+  riders: HeatRider[]
+}
+
+export interface MatchProgramEntry extends Match {
+  season: number
+  divisionId: number
+  program: {
+    title: string | null
+    referees: string[]
+    date: string | null
+    track: string | null
+    bestTime: string | null
+    home: ProgramTeam
+    away: ProgramTeam
+    heats: ProgramHeat[]
+  }
 }

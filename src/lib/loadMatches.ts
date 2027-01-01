@@ -23,7 +23,7 @@ function flatten(file: MatchesFile): PlayedMatch[] {
         awayTeam: match.awayTeam,
         homeScore: match.homeScore,
         awayScore: match.awayScore,
-        detailsUrl: match.detailsUrl,
+        matchId: match.matchId,
       })
     }
   }

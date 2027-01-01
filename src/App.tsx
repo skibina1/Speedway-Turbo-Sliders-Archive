@@ -1,13 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
 import { ComparisonSummary } from './components/ComparisonSummary'
 import { MatchList } from './components/MatchList'
+import { MatchProgram } from './components/MatchProgram'
 import { SeasonTable } from './components/SeasonTable'
 import { TeamPicker } from './components/TeamPicker'
 import { headToHead, opponentsOf } from './lib/headToHead'
 import { loadDataset, type Dataset } from './lib/loadMatches'
 import './App.css'
 
-function App() {
+function TeamComparison({ active }: { active: boolean }) {
   const [dataset, setDataset] = useState<Dataset | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [teamA, setTeamA] = useState('')
@@ -15,6 +16,8 @@ function App() {
   const [onlyOpponents, setOnlyOpponents] = useState(true)
 
   useEffect(() => {
+    if (!active || dataset || error) return
+
     const controller = new AbortController()
 
     loadDataset(controller.signal)
@@ -25,7 +28,7 @@ function App() {
       })
 
     return () => controller.abort()
-  }, [])
+  }, [active, dataset, error])
 
   const teamsB = useMemo(() => {
     if (!dataset) return []
@@ -136,6 +139,35 @@ function App() {
         </>
       )}
     </main>
+  )
+}
+
+function App() {
+  const [hash, setHash] = useState(() => window.location.hash)
+  const programPath = /^#\/program\/(\d+)\/(\d+)$/.exec(hash)
+
+  useEffect(() => {
+    const updateHash = () => setHash(window.location.hash)
+    window.addEventListener('hashchange', updateHash)
+    return () => window.removeEventListener('hashchange', updateHash)
+  }, [])
+
+  useEffect(() => {
+    if (hash !== '#pojedynki') return
+    const matchList = document.getElementById('pojedynki')
+    if (matchList) matchList.focus()
+    else window.scrollTo(0, 0)
+  }, [hash])
+
+  return (
+    <>
+      <div hidden={programPath !== null}>
+        <TeamComparison active={programPath === null} />
+      </div>
+      {programPath && (
+        <MatchProgram key={hash} season={Number(programPath[1])} matchId={Number(programPath[2])} />
+      )}
+    </>
   )
 }
 
