@@ -1,17 +1,17 @@
 {
-    "scrapedAt":  "2027-01-01T16:56:06.527Z",
+    "scrapedAt":  "2027-01-01T18:12:44.776Z",
     "seasonRange":  [
                         0,
-                        36
+                        37
                     ],
     "divisionRange":  [
                           1,
                           30
                       ],
     "totals":  {
-                   "competitions":  238,
-                   "matches":  7480,
-                   "matchesWithResults":  7460
+                   "competitions":  240,
+                   "matches":  7508,
+                   "matchesWithResults":  7488
                },
     "competitions":  [
                          {
@@ -90522,6 +90522,360 @@
                                                  "awayScore":  43,
                                                  "matchId":  6258,
                                                  "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6258"
+                                             }
+                                         ]
+                         },
+                         {
+                             "season":  37,
+                             "divisionId":  1,
+                             "url":  "https://sts-pl.eu/ajax.php?mode=table&division_id=1",
+                             "standings":  [
+                                               {
+                                                   "position":  1,
+                                                   "team":  "Hungry Killers",
+                                                   "matches":  8,
+                                                   "points":  15,
+                                                   "bonus":  4,
+                                                   "wins":  5,
+                                                   "draws":  1,
+                                                   "losses":  2,
+                                                   "balance":  120
+                                               },
+                                               {
+                                                   "position":  2,
+                                                   "team":  "Biting Lizards",
+                                                   "matches":  8,
+                                                   "points":  14,
+                                                   "bonus":  3,
+                                                   "wins":  5,
+                                                   "draws":  1,
+                                                   "losses":  2,
+                                                   "balance":  110
+                                               },
+                                               {
+                                                   "position":  3,
+                                                   "team":  "Oszukani Renciści",
+                                                   "matches":  8,
+                                                   "points":  14,
+                                                   "bonus":  2,
+                                                   "wins":  6,
+                                                   "draws":  0,
+                                                   "losses":  2,
+                                                   "balance":  8
+                                               },
+                                               {
+                                                   "position":  4,
+                                                   "team":  "Włókniarz Forum Team",
+                                                   "matches":  8,
+                                                   "points":  3,
+                                                   "bonus":  1,
+                                                   "wins":  1,
+                                                   "draws":  0,
+                                                   "losses":  7,
+                                                   "balance":  -142
+                                               },
+                                               {
+                                                   "position":  5,
+                                                   "team":  "Kaskaderzy Apokalipsy",
+                                                   "matches":  8,
+                                                   "points":  3,
+                                                   "bonus":  0,
+                                                   "wins":  2,
+                                                   "draws":  0,
+                                                   "losses":  6,
+                                                   "balance":  -96
+                                               }
+                                           ],
+                             "matches":  [
+                                             {
+                                                 "round":  1,
+                                                 "roundLabel":  "1. KOLEJKA",
+                                                 "homeTeam":  "Kaskaderzy Apokalipsy",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  56,
+                                                 "awayScore":  34,
+                                                 "matchId":  6259,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6259"
+                                             },
+                                             {
+                                                 "round":  1,
+                                                 "roundLabel":  "1. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  47,
+                                                 "awayScore":  43,
+                                                 "matchId":  6260,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6260"
+                                             },
+                                             {
+                                                 "round":  2,
+                                                 "roundLabel":  "2. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  41,
+                                                 "awayScore":  49,
+                                                 "matchId":  6261,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6261"
+                                             },
+                                             {
+                                                 "round":  2,
+                                                 "roundLabel":  "2. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Kaskaderzy Apokalipsy",
+                                                 "homeScore":  57,
+                                                 "awayScore":  33,
+                                                 "matchId":  6262,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6262"
+                                             },
+                                             {
+                                                 "round":  3,
+                                                 "roundLabel":  "3. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Kaskaderzy Apokalipsy",
+                                                 "homeScore":  51,
+                                                 "awayScore":  39,
+                                                 "matchId":  6263,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6263"
+                                             },
+                                             {
+                                                 "round":  3,
+                                                 "roundLabel":  "3. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  69,
+                                                 "awayScore":  21,
+                                                 "matchId":  6264,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6264"
+                                             },
+                                             {
+                                                 "round":  4,
+                                                 "roundLabel":  "4. KOLEJKA",
+                                                 "homeTeam":  "Kaskaderzy Apokalipsy",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  47,
+                                                 "awayScore":  43,
+                                                 "matchId":  6265,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6265"
+                                             },
+                                             {
+                                                 "round":  4,
+                                                 "roundLabel":  "4. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  54,
+                                                 "awayScore":  36,
+                                                 "matchId":  6266,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6266"
+                                             },
+                                             {
+                                                 "round":  5,
+                                                 "roundLabel":  "5. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  37,
+                                                 "awayScore":  53,
+                                                 "matchId":  6267,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6267"
+                                             },
+                                             {
+                                                 "round":  5,
+                                                 "roundLabel":  "5. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  48,
+                                                 "awayScore":  42,
+                                                 "matchId":  6268,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6268"
+                                             },
+                                             {
+                                                 "round":  6,
+                                                 "roundLabel":  "6. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  66,
+                                                 "awayScore":  24,
+                                                 "matchId":  6269,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6269"
+                                             },
+                                             {
+                                                 "round":  6,
+                                                 "roundLabel":  "6. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  69,
+                                                 "awayScore":  21,
+                                                 "matchId":  6270,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6270"
+                                             },
+                                             {
+                                                 "round":  7,
+                                                 "roundLabel":  "7. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Kaskaderzy Apokalipsy",
+                                                 "homeScore":  56,
+                                                 "awayScore":  34,
+                                                 "matchId":  6271,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6271"
+                                             },
+                                             {
+                                                 "round":  7,
+                                                 "roundLabel":  "7. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  47,
+                                                 "awayScore":  43,
+                                                 "matchId":  6272,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6272"
+                                             },
+                                             {
+                                                 "round":  8,
+                                                 "roundLabel":  "8. KOLEJKA",
+                                                 "homeTeam":  "Kaskaderzy Apokalipsy",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  39,
+                                                 "awayScore":  51,
+                                                 "matchId":  6273,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6273"
+                                             },
+                                             {
+                                                 "round":  8,
+                                                 "roundLabel":  "8. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  38,
+                                                 "awayScore":  52,
+                                                 "matchId":  6274,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6274"
+                                             },
+                                             {
+                                                 "round":  9,
+                                                 "roundLabel":  "9. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  58,
+                                                 "awayScore":  32,
+                                                 "matchId":  6275,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6275"
+                                             },
+                                             {
+                                                 "round":  9,
+                                                 "roundLabel":  "9. KOLEJKA",
+                                                 "homeTeam":  "Kaskaderzy Apokalipsy",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  39,
+                                                 "awayScore":  51,
+                                                 "matchId":  6276,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6276"
+                                             },
+                                             {
+                                                 "round":  10,
+                                                 "roundLabel":  "10. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Kaskaderzy Apokalipsy",
+                                                 "homeScore":  40,
+                                                 "awayScore":  0,
+                                                 "matchId":  6277,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6277"
+                                             },
+                                             {
+                                                 "round":  10,
+                                                 "roundLabel":  "10. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  45,
+                                                 "awayScore":  45,
+                                                 "matchId":  6278,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6278"
+                                             }
+                                         ]
+                         },
+                         {
+                             "season":  37,
+                             "divisionId":  10,
+                             "url":  "https://sts-pl.eu/ajax.php?mode=table&division_id=10",
+                             "standings":  [
+
+                                           ],
+                             "matches":  [
+                                             {
+                                                 "round":  11,
+                                                 "roundLabel":  "11. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  46,
+                                                 "awayScore":  44,
+                                                 "matchId":  6279,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6279"
+                                             },
+                                             {
+                                                 "round":  11,
+                                                 "roundLabel":  "11. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  37,
+                                                 "awayScore":  53,
+                                                 "matchId":  6280,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6280"
+                                             },
+                                             {
+                                                 "round":  12,
+                                                 "roundLabel":  "12. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  54,
+                                                 "awayScore":  36,
+                                                 "matchId":  6281,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6281"
+                                             },
+                                             {
+                                                 "round":  12,
+                                                 "roundLabel":  "12. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  56,
+                                                 "awayScore":  34,
+                                                 "matchId":  6282,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6282"
+                                             },
+                                             {
+                                                 "round":  13,
+                                                 "roundLabel":  "13. KOLEJKA",
+                                                 "homeTeam":  "Biting Lizards",
+                                                 "awayTeam":  "Hungry Killers",
+                                                 "homeScore":  50,
+                                                 "awayScore":  40,
+                                                 "matchId":  6283,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6283"
+                                             },
+                                             {
+                                                 "round":  13,
+                                                 "roundLabel":  "13. KOLEJKA",
+                                                 "homeTeam":  "Włókniarz Forum Team",
+                                                 "awayTeam":  "Oszukani Renciści",
+                                                 "homeScore":  41,
+                                                 "awayScore":  49,
+                                                 "matchId":  6284,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6284"
+                                             },
+                                             {
+                                                 "round":  14,
+                                                 "roundLabel":  "14. KOLEJKA",
+                                                 "homeTeam":  "Hungry Killers",
+                                                 "awayTeam":  "Biting Lizards",
+                                                 "homeScore":  46,
+                                                 "awayScore":  44,
+                                                 "matchId":  6285,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6285"
+                                             },
+                                             {
+                                                 "round":  14,
+                                                 "roundLabel":  "14. KOLEJKA",
+                                                 "homeTeam":  "Oszukani Renciści",
+                                                 "awayTeam":  "Włókniarz Forum Team",
+                                                 "homeScore":  55,
+                                                 "awayScore":  35,
+                                                 "matchId":  6286,
+                                                 "detailsUrl":  "https://sts-pl.eu/stsprog/lo?id=6286"
                                              }
                                          ]
                          }

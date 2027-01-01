@@ -18,7 +18,7 @@ pnpm scrape:programs --season 10 --division 1
 pnpm scrape:programs --match 331
 
 --input <plik>     plik z meczami (${DEFAULT_INPUT})
---out <plik>       ścieżka zapisu JSON
+--out <plik>       ścieżka zapisu; dla --all użyj wzorca {season}
 --delay <ms>       odstęp między pobraniami (${DEFAULT_DELAY} ms)
 --help             wyświetla tę instrukcję`;
 
@@ -227,20 +227,25 @@ async function main(): Promise<void> {
     throw new Error('Wybierz jeden tryb: --all, --season N (opcjonalnie --division D) lub --match ID');
   }
 
-  let defaultOut = 'data/all-programs.json';
-  if (matchId !== undefined) defaultOut = `data/program-${matchId}.json`;
+  let defaultOut = 'data/programs/programs-season-{season}.json';
+  if (matchId !== undefined) defaultOut = `data/programs/program-${matchId}.json`;
   if (season !== undefined) {
     const divisionSuffix = divisionId === undefined ? '' : `-division-${divisionId}`;
-    defaultOut = `data/programs-season-${season}${divisionSuffix}.json`;
+    defaultOut = `data/programs/programs-season-${season}${divisionSuffix}.json`;
   }
   const output = values.out ?? defaultOut;
-  if ([values.input, DEFAULT_INPUT].some((input) => path.relative(input, output) === '')) {
-    throw new Error('Podaj osobną ścieżkę zapisu JSON dla programów zawodów');
-  }
 
   const targets = await loadTargets(values.input, { season, divisionId, matchId });
   if (targets.length === 0) {
     throw new Error(`Brak pasujących meczów z detailsUrl w sezonach od ${MIN_SEASON}`);
+  }
+  const outputPaths = values.all
+    ? [...new Set(targets.map(({ season: targetSeason }) => targetSeason))]
+      .map((targetSeason) => seasonOutputPath(output, targetSeason))
+    : [output];
+  if ([values.input, DEFAULT_INPUT].some((input) =>
+    outputPaths.some((outputPath) => path.resolve(input) === path.resolve(outputPath)))) {
+    throw new Error('Podaj osobną ścieżkę zapisu JSON dla programów zawodów');
   }
 
   const programs: (ProgramTarget & { program: ReturnType<typeof parseProgram> })[] = [];
@@ -259,15 +264,41 @@ async function main(): Promise<void> {
     }
   }
 
-  const outPath = await writeJson(output, {
-    source: values.input,
-    scrapedAt: new Date().toISOString(),
-    totals: { requested: targets.length, programs: programs.length, errors: errors.length },
-    programs,
-    errors,
-  });
-  console.log(`Zapisano ${programs.length}/${targets.length} programów do ${outPath}`);
+  const scrapedAt = new Date().toISOString();
+  if (values.all) {
+    const seasons = [...new Set([...programs, ...errors].map(({ season: itemSeason }) => itemSeason))]
+      .sort((a, b) => a - b);
+    for (const currentSeason of seasons) {
+      const seasonPrograms = programs.filter(({ season: itemSeason }) => itemSeason === currentSeason);
+      const seasonErrors = errors.filter(({ season: itemSeason }) => itemSeason === currentSeason);
+      const requested = seasonPrograms.length + seasonErrors.length;
+      const outPath = await writeJson(seasonOutputPath(output, currentSeason), {
+        source: values.input,
+        scrapedAt,
+        totals: { requested, programs: seasonPrograms.length, errors: seasonErrors.length },
+        programs: seasonPrograms,
+        errors: seasonErrors,
+      });
+      console.log(`Zapisano ${seasonPrograms.length}/${requested} programów sezonu ${currentSeason} do ${outPath}`);
+    }
+  } else {
+    const outPath = await writeJson(output, {
+      source: values.input,
+      scrapedAt,
+      totals: { requested: targets.length, programs: programs.length, errors: errors.length },
+      programs,
+      errors,
+    });
+    console.log(`Zapisano ${programs.length}/${targets.length} programów do ${outPath}`);
+  }
   if (errors.length > 0) process.exitCode = 1;
+}
+
+function seasonOutputPath(output: string, season: number): string {
+  if (output.includes('{season}')) return output.replaceAll('{season}', String(season));
+  const extension = path.extname(output);
+  const stem = extension ? output.slice(0, -extension.length) : output;
+  return `${stem}-season-${season}${extension || '.json'}`;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

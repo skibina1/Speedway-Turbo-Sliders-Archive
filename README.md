@@ -1,11 +1,11 @@
 # program_zuzlowy
 
-Aplikacja React + TypeScript (Vite) do porównywania historii pojedynków między zespołami
-żużlowymi, wraz ze scraperem wyników z serwisu [sts-pl.eu](https://sts-pl.eu).
+A React + TypeScript (Vite) app for comparing head-to-head histories between speedway teams,
+with a results scraper for [sts-pl.eu](https://sts-pl.eu).
 
-## Wymagania
+## Requirements
 
-- Node.js **22.18+** (skrypt korzysta z natywnego wykonywania plików `.ts` oraz `fetch`)
+- Node.js **22.18+** (the scraper uses native `.ts` execution and `fetch`)
 - pnpm
 
 ```bash
@@ -13,104 +13,104 @@ pnpm install
 pnpm dev
 ```
 
-## Skrypty
+## Scripts
 
-| Komenda | Opis |
+| Command | Description |
 | --- | --- |
-| `pnpm dev` | serwer deweloperski Vite |
-| `pnpm build` | type-check (`tsc -b`) + build produkcyjny |
-| `pnpm preview` | podgląd zbudowanej aplikacji |
-| `pnpm lint` | ESLint |
-| `pnpm scrape` | pobranie jednego sezonu/dywizji do JSON |
-| `pnpm scrape:all` | pobranie **wszystkich** sezonów i dywizji do JSON |
-| `pnpm scrape:stats` | pobranie statystyk zawodników dla rozgrywek z `data/all-matches.json` |
-| `pnpm scrape:programs` | pobranie programów zawodów z adresów `detailsUrl` |
+| `pnpm dev` | start the Vite development server |
+| `pnpm build` | type-check (`tsc -b`) and create a production build |
+| `pnpm preview` | preview the production build |
+| `pnpm lint` | run ESLint |
+| `pnpm scrape` | scrape one season and division to JSON |
+| `pnpm scrape:all` | scrape **all** seasons and divisions to JSON |
+| `pnpm scrape:stats` | scrape rider statistics for competitions in `data/all-matches.json` |
+| `pnpm scrape:programs` | scrape race programs from `detailsUrl` links |
 
 ---
 
-## Aplikacja — historia pojedynków
+## App: head-to-head history
 
-Użytkownik wybiera dwa zespoły, a aplikacja liczy statystyki ich bezpośrednich spotkań
-na podstawie [data/all-matches.json](data/all-matches.json).
+Choose two teams to compare their head-to-head statistics based on
+[data/all-matches.json](data/all-matches.json).
 
-### Funkcje
+### Features
 
-- dwie listy zespołów z filtrem tekstowym i przyciskiem **Zamień**
-- lista drugiego zespołu domyślnie zawężona do faktycznych rywali pierwszego (można wyłączyć)
-- bilans zwycięstw / remisów wraz z paskiem proporcji
-- porównanie: skuteczność, zdobyte punkty, średnia punktów na mecz, bilans małych punktów,
-  wygrane u siebie i na wyjeździe, najdłuższa seria zwycięstw, najwyższe zwycięstwo
-- forma z pięciu ostatnich pojedynków (W / R / P)
-- tabela sezon po sezonie
-- pełna lista meczów z linkami do szczegółów w serwisie źródłowym
+- two team pickers with text filtering and a **Swap** button
+- the second team's list is limited to the first team's actual opponents by default (this can be disabled)
+- wins and draws summary with a proportional bar
+- comparison of win rate, points scored, average points per match, heat points difference,
+  home and away wins, longest winning streak, and biggest win
+- form from the five most recent head-to-head matches (W = win, R = draw, P = loss; labels are in Polish)
+- season-by-season table
+- full match list with links to details on the source site
 
-### Struktura kodu
+### Code structure
 
-| Plik | Rola |
+| File | Purpose |
 | --- | --- |
-| [src/types.ts](src/types.ts) | typy danych wejściowych oraz spłaszczony `PlayedMatch` |
-| [src/lib/loadMatches.ts](src/lib/loadMatches.ts) | wczytanie i spłaszczenie JSON-a, lista zespołów |
-| [src/lib/headToHead.ts](src/lib/headToHead.ts) | obliczanie statystyk pojedynków (`headToHead`, `opponentsOf`) |
-| [src/components/TeamPicker.tsx](src/components/TeamPicker.tsx) | wybór zespołu z filtrowaniem |
-| [src/components/ComparisonSummary.tsx](src/components/ComparisonSummary.tsx) | podsumowanie i porównanie statystyk |
-| [src/components/SeasonTable.tsx](src/components/SeasonTable.tsx) | zestawienie sezon po sezonie |
-| [src/components/MatchList.tsx](src/components/MatchList.tsx) | lista wszystkich pojedynków |
-| [src/App.tsx](src/App.tsx) | stan wyboru zespołów i złożenie widoku |
+| [src/types.ts](src/types.ts) | input data types and flattened `PlayedMatch` type |
+| [src/lib/loadMatches.ts](src/lib/loadMatches.ts) | load and flatten JSON, then collect teams |
+| [src/lib/headToHead.ts](src/lib/headToHead.ts) | calculate head-to-head statistics (`headToHead`, `opponentsOf`) |
+| [src/components/TeamPicker.tsx](src/components/TeamPicker.tsx) | filtered team picker |
+| [src/components/ComparisonSummary.tsx](src/components/ComparisonSummary.tsx) | statistics summary and comparison |
+| [src/components/SeasonTable.tsx](src/components/SeasonTable.tsx) | season-by-season summary |
+| [src/components/MatchList.tsx](src/components/MatchList.tsx) | list of all head-to-head matches |
+| [src/App.tsx](src/App.tsx) | team selection state and view composition |
 
-Dane ładowane są przez `import matchesUrl from '../../data/all-matches.json?url'` i `fetch`,
-przez co Vite emituje JSON jako osobny plik zamiast wciągać ~2 MB do bundla JS.
-Uwzględniane są wyłącznie mecze z kompletnym wynikiem.
+Data is loaded with `import matchesUrl from '../../data/all-matches.json?url'` and `fetch`,
+so Vite emits the JSON as a separate file instead of bundling about 2 MB into the JavaScript.
+Only matches with complete scores are included.
 
-### Odświeżenie danych
+### Refresh the data
 
 ```bash
-pnpm scrape:all   # nadpisuje data/all-matches.json
+pnpm scrape:all   # overwrites data/all-matches.json
 ```
 
 ---
 
-## Scraper wyników
+## Results scraper
 
-Źródło danych: `https://sts-pl.eu/ajax.php?mode=table_history&season=<season>&division_id=<division_id>`
+Data source: `https://sts-pl.eu/ajax.php?mode=table_history&season=<season>&division_id=<division_id>`
 
-Endpoint zwraca fragment HTML zawierający tabelę ligową oraz terminarz z wynikami.
-Scraper parsuje go bez dodatkowych zależności i zapisuje ustrukturyzowany JSON.
+The endpoint returns an HTML fragment containing the standings table and match schedule with results.
+The scraper parses it without additional dependencies and saves structured JSON.
 
-Kod: [scripts/scrape-matches.ts](scripts/scrape-matches.ts)
+Source: [scripts/scrape-matches.ts](scripts/scrape-matches.ts)
 
-### Użycie
+### Usage
 
 ```bash
-# domyślnie: season=34, division=1, out=data/matches.json
+# defaults: season=34, division=1, out=data/matches.json
 pnpm scrape
 
-# inny sezon / dywizja / plik wyjściowy
+# another season, division, or output file
 pnpm scrape --season 33 --division 2 --out data/sezon-33-dyw-2.json
 
-# wszystkie dywizje jednego sezonu, zebrane w jednym pliku
+# all divisions in one season, saved to one file
 pnpm scrape --season 34 --all-divisions --out data/sezon-34-dywizje.json
 ```
 
-### Parametry
+### Options
 
-| Flaga | Domyślnie | Opis |
+| Option | Default | Description |
 | --- | --- | --- |
-| `--season` | `34` | numer sezonu (parametr `season` w URL) |
-| `--division` | `1` | identyfikator dywizji (parametr `division_id` w URL) |
-| `--all-divisions` | wyłączona | pobiera dywizje `1..30` dla sezonu podanego przez `--season` |
-| `--out` | `data/matches.json` | ścieżka pliku wyjściowego (katalogi tworzone automatycznie) |
+| `--season` | `34` | season number (the `season` URL parameter) |
+| `--division` | `1` | division ID (the `division_id` URL parameter) |
+| `--all-divisions` | off | scrape divisions `1..30` for the season specified by `--season` |
+| `--out` | `data/matches.json` | output file path (directories are created automatically) |
 
-W trybie `--all-divisions` wynik ma format zbiorczy z polami `seasonRange`, `divisionRange`,
-`totals`, `competitions` i `errors`. Domyślnie zapisuje się do
-`data/sezon-<numer>-dywizje.json`.
+In `--all-divisions` mode, the output is an aggregate object with `seasonRange`, `divisionRange`,
+`totals`, `competitions`, and `errors` fields. By default, it is saved to
+`data/sezon-<number>-dywizje.json`.
 
-Po zakończeniu skrypt wypisuje podsumowanie, np.:
+When it finishes, the scraper prints a summary, for example:
 
 ```
 Saved 56 matches (56 with results) and 8 standings rows to /.../data/matches.json
 ```
 
-### Format wyjściowy
+### Output format
 
 ```jsonc
 {
@@ -122,13 +122,13 @@ Saved 56 matches (56 with results) and 8 standings rows to /.../data/matches.jso
     {
       "position": 1,
       "team": "Biting Lizards",
-      "matches": 14,   // rozegrane mecze (M)
-      "points": 28,    // punkty w tabeli (Pkt)
-      "bonus": 6,      // punkty bonusowe (Bon.)
-      "wins": 11,      // Z
-      "draws": 0,      // R
-      "losses": 3,     // P
-      "balance": 176   // bilans małych punktów
+      "matches": 14,   // matches ridden (M)
+      "points": 28,    // league table points (Pts)
+      "bonus": 6,      // bonus points (Bon.)
+      "wins": 11,      // W
+      "draws": 0,      // D
+      "losses": 3,     // L
+      "balance": 176   // heat points difference
     }
   ],
   "matches": [
@@ -146,12 +146,12 @@ Saved 56 matches (56 with results) and 8 standings rows to /.../data/matches.jso
 }
 ```
 
-Mecze jeszcze nierozegrane mają `homeScore`, `awayScore`, `matchId` i `detailsUrl` równe `null`,
-dzięki czemu scraper działa również dla trwających sezonów.
+Matches that have not yet been ridden have `homeScore`, `awayScore`, `matchId`, and `detailsUrl` set to `null`,
+so the scraper also works with ongoing seasons.
 
-### Użycie programistyczne
+### Programmatic usage
 
-Scraper eksportuje funkcje i typy, więc można go wywołać z innego skryptu:
+The scraper exports functions and types, so you can call it from another script:
 
 ```ts
 import { scrape, parseMatches } from './scripts/scrape-matches.ts'
@@ -160,37 +160,37 @@ const result = await scrape(34, 1)
 console.log(result.matches.length)
 ```
 
-Eksportowane typy: `Match`, `StandingsRow`, `ScrapeResult`.
+Exported types: `Match`, `StandingsRow`, `ScrapeResult`.
 
-### Rozwiązywanie problemów
+### Troubleshooting
 
 **`TypeError: fetch failed` / `UNABLE_TO_GET_ISSUER_CERT_LOCALLY` / `SELF_SIGNED_CERT_IN_CHAIN`**
 
-Błąd oznacza, że Node.js nie mógł zweryfikować łańcucha certyfikatów TLS.
-Polecenia `pnpm scrape`, `pnpm scrape:all`, `pnpm scrape:stats` i `pnpm scrape:programs` używają flagi `--use-system-ca`, która
-uzupełnia wbudowaną listę zaufanych CA o certyfikaty z systemu, w tym z magazynu Windows.
-Jeśli Twoja sieć korzysta z firmowego proxy TLS i błąd nadal występuje, ustaw
-`NODE_EXTRA_CA_CERTS` na ścieżkę do zaufanego certyfikatu firmowego CA w formacie PEM.
+This error means Node.js could not verify the TLS certificate chain.
+The `pnpm scrape`, `pnpm scrape:all`, `pnpm scrape:stats`, and `pnpm scrape:programs` commands use
+`--use-system-ca` to add certificates from the system store, including the Windows certificate store,
+to Node.js's built-in list of trusted CAs. If your network uses a corporate TLS proxy and the error
+continues, set `NODE_EXTRA_CA_CERTS` to the path of a trusted corporate CA certificate in PEM format.
 
-W PowerShellu:
+In PowerShell:
 
 ```powershell
-$env:NODE_EXTRA_CA_CERTS = 'C:\certyfikaty\firmowe-ca.pem'
+$env:NODE_EXTRA_CA_CERTS = 'C:\certificates\company-ca.pem'
 pnpm scrape
 ```
 
-W Bashu:
+In Bash:
 
 ```bash
-NODE_EXTRA_CA_CERTS=/sciezka/do/firmowe-ca.crt pnpm scrape
+NODE_EXTRA_CA_CERTS=/path/to/company-ca.crt pnpm scrape
 ```
 
-> Nie używaj `NODE_TLS_REJECT_UNAUTHORIZED=0` — wyłącza weryfikację certyfikatów i naraża połączenie na atak MITM.
+> Do not use `NODE_TLS_REJECT_UNAUTHORIZED=0`: it disables certificate verification and exposes the connection to MITM attacks.
 
-**Puste `matches` / `standings`**
+**Empty `matches` / `standings`**
 
-Oznacza najczęściej zmianę struktury HTML po stronie serwisu albo nieistniejącą kombinację
-`season` / `division`. Sprawdź surową odpowiedź endpointu:
+This usually means the site's HTML structure changed or the `season` / `division` combination does not exist.
+Check the raw endpoint response:
 
 ```bash
 curl -s "https://sts-pl.eu/ajax.php?mode=table_history&season=34&division_id=1" | head -50
@@ -198,28 +198,28 @@ curl -s "https://sts-pl.eu/ajax.php?mode=table_history&season=34&division_id=1" 
 
 ---
 
-## Pobranie wszystkich sezonów i dywizji
+## Scrape all seasons and divisions
 
 ```bash
 pnpm scrape:all
 ```
 
-Przechodzi po sezonach `0..36` i dywizjach `1..30`, pomijając kombinacje, dla których endpoint
-nie zwraca tabeli ani terminarza. Zapisuje też rozgrywki, w których mecze nie mają jeszcze wyników.
-Wynik trafia domyślnie do `data/all-matches.json`.
+The scraper checks seasons `0..36` and divisions `1..30`, skipping combinations for which the endpoint
+returns neither standings nor a schedule. It also saves competitions whose matches do not have results yet.
+By default, the output is written to `data/all-matches.json`.
 
-### Parametry
+### Options
 
-| Flaga | Domyślnie | Opis |
+| Option | Default | Description |
 | --- | --- | --- |
-| `--out` | `data/all-matches.json` | ścieżka pliku wyjściowego |
-| `--max-season` | `36` | najwyższy sprawdzany numer sezonu |
-| `--max-division` | `30` | najwyższy sprawdzany identyfikator dywizji |
-| `--delay` | `300` | odstęp między żądaniami w ms |
-| `--canary-every` | `25` | co ile żądań sprawdzać kondycję serwera |
-| `--cooldown` | `60000` | długość przerwy po wykryciu degradacji (ms) |
+| `--out` | `data/all-matches.json` | output file path |
+| `--max-season` | `36` | highest season number to check |
+| `--max-division` | `30` | highest division ID to check |
+| `--delay` | `300` | delay between requests in milliseconds |
+| `--canary-every` | `25` | check the server health after this many requests |
+| `--cooldown` | `60000` | pause length after degraded responses are detected (ms) |
 
-### Format wyjściowy
+### Output format
 
 ```jsonc
 {
@@ -232,78 +232,82 @@ Wynik trafia domyślnie do `data/all-matches.json`.
       "season": 1,
       "divisionId": 1,
       "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=1&division_id=1",
-      "standings": [ /* jak wyżej */ ],
-      "matches": [ /* jak wyżej */ ]
+      "standings": [ /* as above */ ],
+      "matches": [ /* as above */ ]
     }
   ],
-  "errors": [] // kombinacje, których nie udało się pobrać mimo ponowień
+  "errors": [] // combinations that could not be fetched after retries
 }
 ```
 
-### Dlaczego pobieranie trwa długo
+### Why scraping takes a while
 
-Endpoint jest niestabilny i wymaga ostrożnego traktowania:
+The endpoint is unstable and needs to be queried carefully:
 
-- **Nie znosi równoległych żądań** — przy kilku połączeniach naraz odpowiada `500` albo, co groźniejsze,
-  zwraca `200` z pustym ciałem. Dlatego żądania są wysyłane sekwencyjnie z odstępem `--delay`.
-- **Puste `200` są nieodróżnialne od „brak danych”** — serwer okresowo przestaje serwować archiwalne
-  sezony. Scraper co `--canary-every` żądań odświeża *kanarka*: najstarszą kombinację, która już
-  zwróciła dane. Jeśli kanarek zwróci pustkę, scraper czeka `--cooldown` i ponawia wszystkie
-  podejrzane kombinacje z ostatniego okna zamiast uznać je za puste.
+- **It does not handle parallel requests well.** Multiple simultaneous connections can cause `500` responses
+  or, more seriously, `200` responses with empty bodies. Requests are therefore sent sequentially with the
+  `--delay` interval.
+- **An empty `200` response looks like “no data.”** The server periodically stops serving archived seasons.
+  Every `--canary-every` requests, the scraper refreshes a *canary*: the oldest combination that has already
+  returned data. If the canary response is empty, the scraper waits for `--cooldown` and retries all suspect
+  combinations from the latest window instead of treating them as empty.
 
-Dzięki temu sezony archiwalne nie znikają po cichu z wyniku. Zwiększenie `--delay` i zmniejszenie
-`--canary-every` daje pełniejsze dane kosztem czasu.
+This prevents archived seasons from silently disappearing from the results. Increasing `--delay` and
+decreasing `--canary-every` can produce more complete data at the cost of extra time.
 
 ---
 
-## Scraper statystyk zawodników
+## Rider statistics scraper
 
 ```bash
 pnpm scrape:stats
 ```
 
-Skrypt [scrape-stats.ts](scripts/scrape-stats.ts) pobiera statystyki `stats_history` dla unikalnych
-par `season` i `divisionId` z `competitions` w `data/all-matches.json`. Uwzględnia również wpisy,
-które mają samą tabelę ligową. Skrypt pobiera kolejne tabele z domyślną przerwą trzech sekund.
-Gdy serwer zaczyna zwracać puste tabele, skrypt sprawdza jedną z dostępnych już tabel. Jeśli i ona
-jest pusta, robi przerwę i ponawia pobranie po odzyskaniu dostępu do archiwum.
+The [scrape-stats.ts](scripts/scrape-stats.ts) script fetches `stats_history` statistics for each unique
+`season` and `divisionId` pair in `competitions` from `data/all-matches.json`. It also includes entries
+that only have standings. The script fetches tables sequentially with a default three-second delay.
+If the server starts returning empty tables, the script checks a table that previously returned data.
+If that table is empty too, it waits and retries after archive access is restored.
 
-Wynik zapisuje do `data/all-stats.json`. Każdy wpis w `competitions` zawiera sezon, dywizję, adres
-źródłowy i wiersze `players` z danymi zawodników, punktami, bonusami i średnimi. Puste komórki
-liczbowe mają wartość `null`. Pusta tabela daje `players: []`, a nieudane pobrania trafiają do `errors`.
+The output is written to `data/all-stats.json`. Each `competitions` entry contains a season, division,
+source URL, and `players` rows with rider data, points, bonuses, and averages. Empty numeric cells have
+the value `null`. An empty table produces `players: []`, and failed requests are recorded in `errors`.
 
-Opcja `--delay` zmienia odstęp między żądaniami w milisekundach. Opcje `--input` i `--out` zmieniają
-odpowiednio plik z listą rozgrywek i plik wyjściowy.
+The `--delay` option changes the interval between requests in milliseconds. The `--input` and `--out`
+options change the competitions input file and output file, respectively.
 
 ---
 
-## Pobranie programów zawodów
+## Race programs scraper
 
-Skrypt pobiera programy z adresów `detailsUrl` w `data/all-matches.json`, od sezonu 10 włącznie.
-Obsługuje adresy `/lo?id=ID` oraz `/stsprog/lo?id=ID`. Mecze bez adresu programu są pomijane.
+The script fetches race programs from `detailsUrl` links in `data/all-matches.json`, starting with season 10.
+It supports `/lo?id=ID` and `/stsprog/lo?id=ID` links. Matches without a program URL are skipped.
+By default, output files are saved in `data/programs/`.
 
-| Zakres | Polecenie | Domyślny plik JSON |
+| Scope | Command | Default JSON output |
 | --- | --- | --- |
-| Wszystkie sezony od 10 | `pnpm scrape:programs --all` | `data/all-programs.json` |
-| Wszystkie dywizje w sezonie 10 | `pnpm scrape:programs --season 10` | `data/programs-season-10.json` |
-| Dywizja 1 sezonu 10 | `pnpm scrape:programs --season 10 --division 1` | `data/programs-season-10-division-1.json` |
-| Mecz o `matchId` równym 331 | `pnpm scrape:programs --match 331` | `data/program-331.json` |
+| All seasons from 10 onward | `pnpm scrape:programs --all` | `data/programs/programs-season-<number>.json` (one file per season) |
+| All divisions in season 10 | `pnpm scrape:programs --season 10` | `data/programs/programs-season-10.json` |
+| Division 1 in season 10 | `pnpm scrape:programs --season 10 --division 1` | `data/programs/programs-season-10-division-1.json` |
+| Match with `matchId` 331 | `pnpm scrape:programs --match 331` | `data/programs/program-331.json` |
 
-Każda pozycja w `programs` zawiera dane meczu z listy wyników i odczytany `program` z metadanymi
-zawodów, składami i punktacją drużyn oraz biegami, czasami i dostępnymi adresami powtórek.
-Symbole punktacji, takie jak `2*` i `w`, są zachowane. Puste komórki mają wartość `null`.
-Pola `homeScore` i `awayScore` na poziomie meczu pochodzą z listy wyników.
-Pola `program.home.score` i `program.away.score` pochodzą z tabel programu.
+Each item in `programs` contains match data from the results list and the parsed `program`, including
+competition metadata, team lineups and scores, heats, times, and available replay URLs. Scoring symbols
+such as `2*` and `w` are preserved. Empty cells have the value `null`. The match-level `homeScore` and
+`awayScore` values come from the results list. `program.home.score` and `program.away.score` come from
+the program tables.
 
-Skrypt pobiera strony kolejno, z odstępem 500 ms. Opcja `--delay` zmienia odstęp w milisekundach,
-a opcje `--input` i `--out` ustawiają ścieżki plików. Nieudane pobrania lub odczyty trafiają
-do tablicy `errors`, a skrypt zwraca wtedy kod zakończenia 1. Polecenie bez opcji wyświetla pomoc.
+The scraper fetches pages sequentially with a 500 ms delay. The `--delay` option changes the interval
+in milliseconds, and `--input` and `--out` set the input and output file paths. With `--all`, `--out`
+accepts a `{season}` placeholder; without one, `-season-<number>` is added before the file extension.
+Failed requests or parsing errors are added to `errors`, and the script then exits with code 1. Running
+the command without options displays the help message.
 
 ---
 
-## Rozszerzanie konfiguracji ESLint
+## Extending the ESLint configuration
 
-W aplikacji produkcyjnej warto włączyć reguły świadome typów:
+For a production app, consider enabling type-aware rules:
 
 ```js
 export default defineConfig([
@@ -334,7 +338,9 @@ export default defineConfig([
 
 ```
 
-Można też zainstalować [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) oraz [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom), aby dodać reguły specyficzne dla Reacta:
+You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x)
+and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom)
+to add React-specific rules:
 
 ```js
 // eslint.config.js
