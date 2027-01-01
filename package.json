@@ -9,7 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "scrape": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts",
-    "scrape:all": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts --all"
+    "scrape:all": "node --use-system-ca --experimental-strip-types scripts/scrape-matches.ts --all",
+    "scrape:stats": "node --use-system-ca --experimental-strip-types scripts/scrape-stats.ts",
+    "scrape:programs": "node --use-system-ca --experimental-strip-types scripts/scrape-programs.ts"
   },
   "dependencies": {
     "react": "^19.2.8",

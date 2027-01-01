@@ -23,6 +23,8 @@ pnpm dev
 | `pnpm lint` | ESLint |
 | `pnpm scrape` | pobranie jednego sezonu/dywizji do JSON |
 | `pnpm scrape:all` | pobranie **wszystkich** sezonów i dywizji do JSON |
+| `pnpm scrape:stats` | pobranie statystyk zawodników dla rozgrywek z `data/all-matches.json` |
+| `pnpm scrape:programs` | pobranie programów zawodów z adresów `detailsUrl` |
 
 ---
 
@@ -165,7 +167,7 @@ Eksportowane typy: `Match`, `StandingsRow`, `ScrapeResult`.
 **`TypeError: fetch failed` / `UNABLE_TO_GET_ISSUER_CERT_LOCALLY` / `SELF_SIGNED_CERT_IN_CHAIN`**
 
 Błąd oznacza, że Node.js nie mógł zweryfikować łańcucha certyfikatów TLS.
-Polecenia `pnpm scrape` i `pnpm scrape:all` używają flagi `--use-system-ca`, która
+Polecenia `pnpm scrape`, `pnpm scrape:all`, `pnpm scrape:stats` i `pnpm scrape:programs` używają flagi `--use-system-ca`, która
 uzupełnia wbudowaną listę zaufanych CA o certyfikaty z systemu, w tym z magazynu Windows.
 Jeśli Twoja sieć korzysta z firmowego proxy TLS i błąd nadal występuje, ustaw
 `NODE_EXTRA_CA_CERTS` na ścieżkę do zaufanego certyfikatu firmowego CA w formacie PEM.
@@ -251,6 +253,51 @@ Endpoint jest niestabilny i wymaga ostrożnego traktowania:
 
 Dzięki temu sezony archiwalne nie znikają po cichu z wyniku. Zwiększenie `--delay` i zmniejszenie
 `--canary-every` daje pełniejsze dane kosztem czasu.
+
+---
+
+## Scraper statystyk zawodników
+
+```bash
+pnpm scrape:stats
+```
+
+Skrypt [scrape-stats.ts](scripts/scrape-stats.ts) pobiera statystyki `stats_history` dla unikalnych
+par `season` i `divisionId` z `competitions` w `data/all-matches.json`. Uwzględnia również wpisy,
+które mają samą tabelę ligową. Skrypt pobiera kolejne tabele z domyślną przerwą trzech sekund.
+Gdy serwer zaczyna zwracać puste tabele, skrypt sprawdza jedną z dostępnych już tabel. Jeśli i ona
+jest pusta, robi przerwę i ponawia pobranie po odzyskaniu dostępu do archiwum.
+
+Wynik zapisuje do `data/all-stats.json`. Każdy wpis w `competitions` zawiera sezon, dywizję, adres
+źródłowy i wiersze `players` z danymi zawodników, punktami, bonusami i średnimi. Puste komórki
+liczbowe mają wartość `null`. Pusta tabela daje `players: []`, a nieudane pobrania trafiają do `errors`.
+
+Opcja `--delay` zmienia odstęp między żądaniami w milisekundach. Opcje `--input` i `--out` zmieniają
+odpowiednio plik z listą rozgrywek i plik wyjściowy.
+
+---
+
+## Pobranie programów zawodów
+
+Skrypt pobiera programy z adresów `detailsUrl` w `data/all-matches.json`, od sezonu 10 włącznie.
+Obsługuje adresy `/lo?id=ID` oraz `/stsprog/lo?id=ID`. Mecze bez adresu programu są pomijane.
+
+| Zakres | Polecenie | Domyślny plik JSON |
+| --- | --- | --- |
+| Wszystkie sezony od 10 | `pnpm scrape:programs --all` | `data/all-programs.json` |
+| Wszystkie dywizje w sezonie 10 | `pnpm scrape:programs --season 10` | `data/programs-season-10.json` |
+| Dywizja 1 sezonu 10 | `pnpm scrape:programs --season 10 --division 1` | `data/programs-season-10-division-1.json` |
+| Mecz o `matchId` równym 331 | `pnpm scrape:programs --match 331` | `data/program-331.json` |
+
+Każda pozycja w `programs` zawiera dane meczu z listy wyników i odczytany `program` z metadanymi
+zawodów, składami i punktacją drużyn oraz biegami, czasami i dostępnymi adresami powtórek.
+Symbole punktacji, takie jak `2*` i `w`, są zachowane. Puste komórki mają wartość `null`.
+Pola `homeScore` i `awayScore` na poziomie meczu pochodzą z listy wyników.
+Pola `program.home.score` i `program.away.score` pochodzą z tabel programu.
+
+Skrypt pobiera strony kolejno, z odstępem 500 ms. Opcja `--delay` zmienia odstęp w milisekundach,
+a opcje `--input` i `--out` ustawiają ścieżki plików. Nieudane pobrania lub odczyty trafiają
+do tablicy `errors`, a skrypt zwraca wtedy kod zakończenia 1. Polecenie bez opcji wyświetla pomoc.
 
 ---
 
