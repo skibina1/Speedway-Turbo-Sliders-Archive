@@ -1,0 +1,1038 @@
+{
+  "scrapedAt": "2027-01-01T16:39:32.844Z",
+  "seasonRange": [
+    6,
+    6
+  ],
+  "divisionRange": [
+    1,
+    5
+  ],
+  "totals": {
+    "competitions": 1,
+    "matches": 90,
+    "matchesWithResults": 90
+  },
+  "competitions": [
+    {
+      "season": 6,
+      "divisionId": 1,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=6&division_id=1",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Team X-Treme",
+          "matches": 18,
+          "points": 37,
+          "bonus": 8,
+          "wins": 14,
+          "draws": 1,
+          "losses": 3,
+          "balance": 268
+        },
+        {
+          "position": 2,
+          "team": "Fantastisz Tempo",
+          "matches": 18,
+          "points": 36,
+          "bonus": 8,
+          "wins": 14,
+          "draws": 0,
+          "losses": 4,
+          "balance": 84
+        },
+        {
+          "position": 3,
+          "team": "Dangling Foreskins",
+          "matches": 18,
+          "points": 27,
+          "bonus": 5,
+          "wins": 10,
+          "draws": 2,
+          "losses": 6,
+          "balance": -7
+        },
+        {
+          "position": 4,
+          "team": "Speedway Manager Team",
+          "matches": 18,
+          "points": 25,
+          "bonus": 4,
+          "wins": 10,
+          "draws": 1,
+          "losses": 7,
+          "balance": 122
+        },
+        {
+          "position": 5,
+          "team": "Oszukani Renciści",
+          "matches": 18,
+          "points": 24,
+          "bonus": 6,
+          "wins": 9,
+          "draws": 0,
+          "losses": 9,
+          "balance": 86
+        },
+        {
+          "position": 6,
+          "team": "Patologia z #bukmacherzy",
+          "matches": 18,
+          "points": 24,
+          "bonus": 5,
+          "wins": 10,
+          "draws": 2,
+          "losses": 6,
+          "balance": 108
+        },
+        {
+          "position": 7,
+          "team": "Top Smokers Club Reprezentant",
+          "matches": 18,
+          "points": 22,
+          "bonus": 5,
+          "wins": 8,
+          "draws": 1,
+          "losses": 9,
+          "balance": 71
+        },
+        {
+          "position": 8,
+          "team": "KM Ostrów",
+          "matches": 18,
+          "points": 14,
+          "bonus": 1,
+          "wins": 6,
+          "draws": 1,
+          "losses": 11,
+          "balance": -188
+        },
+        {
+          "position": 9,
+          "team": "Falubaz Zielona Góra",
+          "matches": 18,
+          "points": 8,
+          "bonus": 2,
+          "wins": 3,
+          "draws": 0,
+          "losses": 15,
+          "balance": -138
+        },
+        {
+          "position": 10,
+          "team": "Lion Team Częstochowa",
+          "matches": 18,
+          "points": -2,
+          "bonus": 0,
+          "wins": 1,
+          "draws": 2,
+          "losses": 15,
+          "balance": -406
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-FZG.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-FT.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-SMT.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 41,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-TSCR.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-TX.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-OR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-LTC.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-PZB.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-KMO.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-TSCR.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-FT.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-TX.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 64,
+          "awayScore": 26,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-FZG.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-SMT.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-DF.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-TSCR.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 62,
+          "awayScore": 28,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-LTC.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-KMO.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-PZB.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-FZG.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-TX.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-OR.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-FT.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 34,
+          "awayScore": 56,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-DF.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-SMT.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-TSCR.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-FZG.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 64,
+          "awayScore": 26,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-KMO.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 67,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-LTC.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-TX.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-PZB.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-DF.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-SMT.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-FT.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-OR.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-LTC.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-FZG.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-TX.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-SMT.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-TSCR.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-DF.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-KMO.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 38,
+          "awayScore": 52,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-PZB.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-OR.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-FT.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-TX.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-LTC.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-FZG.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-SMT.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-TSCR.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-DF.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-PZB.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-FT.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/LTC-KMO.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-OR.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-TSCR.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-KMO.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-TX.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-FZG.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-DF.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-FT.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-PZB.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-SMT.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-PZB.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 51,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/DF-LTC.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-KMO.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-TSCR.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 64,
+          "awayScore": 26,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TX-FZG.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-DF.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-TX.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 41,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/PZB-OR.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-FT.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Top Smokers Club Reprezentant",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-TSCR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-OR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-KMO.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/TSCR-FT.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/KMO-TX.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/OR-DF.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/SMT-OR.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FZG-KMO.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Top Smokers Club Reprezentant",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/6/1/FT-DF.html"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

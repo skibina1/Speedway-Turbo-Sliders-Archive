@@ -1,0 +1,175 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=11",
+  "scrapedAt": "2027-01-01T16:31:35.693Z",
+  "season": 4,
+  "divisionId": 11,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=11",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Młodzi Gniewni Team",
+      "matches": 12,
+      "points": 31,
+      "bonus": 6,
+      "wins": 9,
+      "draws": 1,
+      "losses": 2,
+      "balance": 134
+    },
+    {
+      "position": 2,
+      "team": "40% Team",
+      "matches": 12,
+      "points": 16,
+      "bonus": 2,
+      "wins": 6,
+      "draws": 0,
+      "losses": 6,
+      "balance": -9
+    },
+    {
+      "position": 3,
+      "team": "Racing Dream Team",
+      "matches": 12,
+      "points": 15,
+      "bonus": 2,
+      "wins": 5,
+      "draws": 1,
+      "losses": 6,
+      "balance": 1
+    },
+    {
+      "position": 4,
+      "team": "Falubaz Squad",
+      "matches": 12,
+      "points": 10,
+      "bonus": 2,
+      "wins": 3,
+      "draws": 0,
+      "losses": 9,
+      "balance": -126
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 36,
+      "awayScore": 54,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/FS-MGT_2.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 45,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/40-RDT_2.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/RDT-FS_2.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "40% Team",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/MGT-40_2.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/40-FS_2.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "40% Team",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/FS-40_2.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/MGT-RDT_2.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/40-MGT_2.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 55,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/MGT-FS_2.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "40% Team",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/11/RDT-40_2.html"
+    }
+  ]
+}

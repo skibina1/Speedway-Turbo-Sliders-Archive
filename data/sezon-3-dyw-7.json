@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=3&division_id=7",
+  "scrapedAt": "2027-01-01T16:28:43.053Z",
+  "season": 3,
+  "divisionId": 7,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=3&division_id=7",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Młodzi Gniewni Team",
+      "matches": 14,
+      "points": 38,
+      "bonus": 7,
+      "wins": 12,
+      "draws": 0,
+      "losses": 2,
+      "balance": 260
+    },
+    {
+      "position": 2,
+      "team": "Team X-Treme",
+      "matches": 14,
+      "points": 31,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 1,
+      "losses": 3,
+      "balance": 196
+    },
+    {
+      "position": 3,
+      "team": "Ghost Riders",
+      "matches": 14,
+      "points": 31,
+      "bonus": 6,
+      "wins": 9,
+      "draws": 1,
+      "losses": 4,
+      "balance": 172
+    },
+    {
+      "position": 4,
+      "team": "Young Lions",
+      "matches": 14,
+      "points": 20,
+      "bonus": 3,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
+      "balance": -19
+    },
+    {
+      "position": 5,
+      "team": "Black Widow",
+      "matches": 14,
+      "points": 18,
+      "bonus": 3,
+      "wins": 6,
+      "draws": 0,
+      "losses": 8,
+      "balance": -43
+    },
+    {
+      "position": 6,
+      "team": "DwR Team",
+      "matches": 14,
+      "points": 16,
+      "bonus": 1,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
+      "balance": -129
+    },
+    {
+      "position": 7,
+      "team": "Alpagi Racing Team",
+      "matches": 14,
+      "points": 12,
+      "bonus": 2,
+      "wins": 4,
+      "draws": 0,
+      "losses": 10,
+      "balance": -74
+    },
+    {
+      "position": 8,
+      "team": "Beer Brothers",
+      "matches": 14,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 14,
+      "balance": -363
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-MGT.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-ART.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Black Widow",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-BW.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Young Lions",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-YL.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-GR.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 66,
+      "awayScore": 24,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-BB.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-TX.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "DwR Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-DWR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-MGT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Young Lions",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-YL.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-ART.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "DwR Team",
+      "homeScore": 44,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-DWR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 28,
+      "awayScore": 62,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-TX.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-GR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Black Widow",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-BW.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-ART.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "DwR Team",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-DWR.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-BB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-MGT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Young Lions",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-YL.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Black Widow",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-BW.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 74,
+      "awayScore": 16,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-ART.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-GR.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Young Lions",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-YL.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "DwR Team",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-DWR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 37,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-TX.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-MGT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 65,
+      "awayScore": 25,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-BB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 45,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-GR.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Black Widow",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-BW.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Young Lions",
+      "homeScore": 67,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-YL.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 25,
+      "awayScore": 65,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-ART.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-BB.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-MGT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-TX.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "DwR Team",
+      "homeScore": 67,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-DWR.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-TX.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 25,
+      "awayScore": 65,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-GR.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Black Widow",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-BW.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-ART.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "DwR Team",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-DWR.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Young Lions",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-YL.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-MGT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-BB.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-BB.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Black Widow",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-BW.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-GR.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-TX.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Black Widow",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/DWR-BW.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Young Lions",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/TX-YL.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BB-MGT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Ghost Riders",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/GR-ART.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/YL-BB.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Ghost Riders",
+      "homeScore": 47,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/BW-GR.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/ART-TX.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "DwR Team",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/7/MGT-DWR.html"
+    }
+  ]
+}

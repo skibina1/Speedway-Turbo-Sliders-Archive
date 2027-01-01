@@ -1,0 +1,399 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=10",
+  "scrapedAt": "2027-01-01T16:31:30.360Z",
+  "season": 4,
+  "divisionId": 10,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=10",
+  "standings": [
+    {
+      "position": 1,
+      "team": "KM Ostrów",
+      "matches": 14,
+      "points": 30,
+      "bonus": 6,
+      "wins": 9,
+      "draws": 0,
+      "losses": 5,
+      "balance": 140
+    },
+    {
+      "position": 2,
+      "team": "Oszukani Renciści",
+      "matches": 14,
+      "points": 27,
+      "bonus": 5,
+      "wins": 8,
+      "draws": 1,
+      "losses": 5,
+      "balance": 48
+    },
+    {
+      "position": 3,
+      "team": "The Super Crazy Riders",
+      "matches": 14,
+      "points": 23,
+      "bonus": 3,
+      "wins": 8,
+      "draws": 1,
+      "losses": 5,
+      "balance": 90
+    },
+    {
+      "position": 4,
+      "team": "Falubaz Zielona Góra",
+      "matches": 14,
+      "points": 23,
+      "bonus": 4,
+      "wins": 7,
+      "draws": 1,
+      "losses": 6,
+      "balance": 52
+    },
+    {
+      "position": 5,
+      "team": "Fast Bullets",
+      "matches": 12,
+      "points": 22,
+      "bonus": 3,
+      "wins": 8,
+      "draws": 0,
+      "losses": 4,
+      "balance": 89
+    },
+    {
+      "position": 6,
+      "team": "Lion Team Częstochowa",
+      "matches": 12,
+      "points": 21,
+      "bonus": 4,
+      "wins": 6,
+      "draws": 1,
+      "losses": 5,
+      "balance": 70
+    },
+    {
+      "position": 7,
+      "team": "Fantastisz Tempo",
+      "matches": 14,
+      "points": 13,
+      "bonus": 2,
+      "wins": 4,
+      "draws": 1,
+      "losses": 9,
+      "balance": -87
+    },
+    {
+      "position": 8,
+      "team": "Lunar Racing",
+      "matches": 14,
+      "points": 3,
+      "bonus": 0,
+      "wins": 1,
+      "draws": 1,
+      "losses": 12,
+      "balance": -402
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Lunar Racing",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Oszukani Renciści",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/TSCR-OR.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FT-FZG.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 46,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FB-KMO.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Oszukani Renciści",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/OR-LTC.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/KMO-FT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FZG-FB.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Lunar Racing",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Oszukani Renciści",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/OR-FZG.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Lunar Racing",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 31,
+      "awayScore": 59,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FT-TSCR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Oszukani Renciści",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/KMO-OR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 53,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/LTC-FT.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Lunar Racing",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/TSCR-FB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 48,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Oszukani Renciści",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/OR-KMO.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Lunar Racing",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FT-LTC.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Lunar Racing",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/TSCR-FT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Oszukani Renciści",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FZG-OR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Lunar Racing",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/TSCR-LR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Oszukani Renciści",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/LTC-OR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Fantastisz Tempo",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FT-KMO.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 46,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/FB-FZG.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 53,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/10/KMO-FB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Lunar Racing",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Oszukani Renciści",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 46,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Fantastisz Tempo",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": null
+    }
+  ]
+}

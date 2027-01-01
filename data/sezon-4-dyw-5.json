@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=5",
+  "scrapedAt": "2027-01-01T16:32:15.764Z",
+  "season": 4,
+  "divisionId": 5,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=5",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Włókniarz Częstochowa",
+      "matches": 14,
+      "points": 30,
+      "bonus": 7,
+      "wins": 11,
+      "draws": 1,
+      "losses": 2,
+      "balance": 139
+    },
+    {
+      "position": 2,
+      "team": "Unia Leszno",
+      "matches": 14,
+      "points": 28,
+      "bonus": 6,
+      "wins": 11,
+      "draws": 0,
+      "losses": 3,
+      "balance": 219
+    },
+    {
+      "position": 3,
+      "team": "GKM Grudziądz",
+      "matches": 14,
+      "points": 22,
+      "bonus": 4,
+      "wins": 9,
+      "draws": 0,
+      "losses": 5,
+      "balance": 74
+    },
+    {
+      "position": 4,
+      "team": "Wybrzeże Gdańsk",
+      "matches": 14,
+      "points": 19,
+      "bonus": 3,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": -40
+    },
+    {
+      "position": 5,
+      "team": "KM Ostrów Wlkp.",
+      "matches": 14,
+      "points": 16,
+      "bonus": 4,
+      "wins": 6,
+      "draws": 0,
+      "losses": 8,
+      "balance": -9
+    },
+    {
+      "position": 6,
+      "team": "ROW Rybnik",
+      "matches": 13,
+      "points": 10,
+      "bonus": 1,
+      "wins": 4,
+      "draws": 1,
+      "losses": 8,
+      "balance": -94
+    },
+    {
+      "position": 7,
+      "team": "WTS Sparta Wrocław",
+      "matches": 14,
+      "points": 8,
+      "bonus": 2,
+      "wins": 3,
+      "draws": 0,
+      "losses": 11,
+      "balance": -78
+    },
+    {
+      "position": 8,
+      "team": "KSM Krosno",
+      "matches": 13,
+      "points": 4,
+      "bonus": 0,
+      "wins": 2,
+      "draws": 0,
+      "losses": 11,
+      "balance": -211
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 47,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Rybnik-Ostrow.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Grudziadz.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Krosno.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 43,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Gdansk.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 36,
+      "awayScore": 54,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Wroclaw.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Czewa.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Leszno.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Rybnik.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Ostrow.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Gdansk.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 34,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Grudziadz.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Rybnik.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Leszno.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Wroclaw.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Krosno.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Rybnik-Grudziadz.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Rybnik.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Czewa.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Ostrow.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Gdansk.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Krosno.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 37,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Grudziadz.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Wroclaw.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Rybnik-Gdansk.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Rybnik.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 33,
+      "awayScore": 57,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Leszno.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Ostrow.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Czewa.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Rybnik-Wroclaw.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 66,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Krosno.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Grudziadz.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 34,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Czewa.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Ostrow.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 34,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Leszno.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Rybnik.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Wroclaw.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Krosno.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 40,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Grudziadz.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 48,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Rybnik.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Gdansk.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Ostrow.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Czewa.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Rybnik-Czewa.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Gdansk-Wroclaw.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 33,
+      "awayScore": 57,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Leszno.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "ROW Rybnik",
+      "awayTeam": "KSM Krosno",
+      "homeScore": 0,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Unia Leszno",
+      "awayTeam": "Wybrzeże Gdańsk",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Leszno-Gdansk.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Włókniarz Częstochowa",
+      "awayTeam": "KM Ostrów Wlkp.",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Czewa-Ostrow.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "WTS Sparta Wrocław",
+      "awayTeam": "GKM Grudziądz",
+      "homeScore": 29,
+      "awayScore": 61,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Wroclaw-Grudziadz.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Wybrzeże Gdańsk",
+      "awayTeam": "Włókniarz Częstochowa",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "KSM Krosno",
+      "awayTeam": "WTS Sparta Wrocław",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Krosno-Wroclaw.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "GKM Grudziądz",
+      "awayTeam": "Unia Leszno",
+      "homeScore": 31,
+      "awayScore": 59,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Grudziadz-Leszno.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "KM Ostrów Wlkp.",
+      "awayTeam": "ROW Rybnik",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/5/Ostrow-Rybnik.html"
+    }
+  ]
+}

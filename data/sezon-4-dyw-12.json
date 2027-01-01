@@ -1,0 +1,419 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=12",
+  "scrapedAt": "2027-01-01T16:31:41.196Z",
+  "season": 4,
+  "divisionId": 12,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=12",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Team X-Treme",
+      "matches": 14,
+      "points": 38,
+      "bonus": 7,
+      "wins": 12,
+      "draws": 0,
+      "losses": 2,
+      "balance": 295
+    },
+    {
+      "position": 2,
+      "team": "Speedway Manager Team",
+      "matches": 14,
+      "points": 30,
+      "bonus": 4,
+      "wins": 11,
+      "draws": 0,
+      "losses": 3,
+      "balance": 106
+    },
+    {
+      "position": 3,
+      "team": "DwR Team",
+      "matches": 14,
+      "points": 30,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 0,
+      "losses": 4,
+      "balance": 164
+    },
+    {
+      "position": 4,
+      "team": "Game Masters",
+      "matches": 14,
+      "points": 26,
+      "bonus": 4,
+      "wins": 9,
+      "draws": 0,
+      "losses": 5,
+      "balance": 58
+    },
+    {
+      "position": 5,
+      "team": "Dangerously Fast Bees",
+      "matches": 14,
+      "points": 16,
+      "bonus": 3,
+      "wins": 5,
+      "draws": 0,
+      "losses": 9,
+      "balance": -5
+    },
+    {
+      "position": 6,
+      "team": "Young Lions",
+      "matches": 14,
+      "points": 12,
+      "bonus": 2,
+      "wins": 4,
+      "draws": 0,
+      "losses": 10,
+      "balance": -149
+    },
+    {
+      "position": 7,
+      "team": "Beer Brothers",
+      "matches": 14,
+      "points": 8,
+      "bonus": 1,
+      "wins": 3,
+      "draws": 0,
+      "losses": 11,
+      "balance": -153
+    },
+    {
+      "position": 8,
+      "team": "The Wild",
+      "matches": 14,
+      "points": 6,
+      "bonus": 1,
+      "wins": 2,
+      "draws": 0,
+      "losses": 12,
+      "balance": -316
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Young Lions",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DFB-YL.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Game Masters",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TW-GM.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/SMT-BB.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 34,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DWR-TX.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "The Wild",
+      "homeScore": 70,
+      "awayScore": 20,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TX-TW.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/YL-SMT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "DwR Team",
+      "homeScore": 41,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/GM-DWR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DWR-SMT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Game Masters",
+      "homeScore": 41,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/YL-GM.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 32,
+      "awayScore": 58,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TW-DFB.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/GM-BB.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "DwR Team",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DFB-DWR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "The Wild",
+      "homeScore": 72,
+      "awayScore": 18,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/SMT-TW.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Young Lions",
+      "homeScore": 65,
+      "awayScore": 25,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TX-YL.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 30,
+      "awayScore": 60,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TW-SMT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Game Masters",
+      "homeScore": 42,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/BB-GM.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DWR-DFB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 36,
+      "awayScore": 54,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/YL-TX.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TX-BB.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Young Lions",
+      "homeScore": 70,
+      "awayScore": 20,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/GM-YL.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "The Wild",
+      "homeScore": 59,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DFB-TW.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "DwR Team",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/SMT-DWR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Game Masters",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DWR-GM.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Young Lions",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/SMT-YL.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 35,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TW-TX.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/DFB-BB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/BB-SMT.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "DwR Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/TX-DWR.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 62,
+      "awayScore": 26,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/12/YL-DFB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "The Wild",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": null
+    }
+  ]
+}

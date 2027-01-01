@@ -1,0 +1,649 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=7",
+  "scrapedAt": "2027-01-01T16:30:25.918Z",
+  "season": 4,
+  "divisionId": 7,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=7",
+  "standings": [
+    {
+      "position": 1,
+      "team": "DwR Team",
+      "matches": 14,
+      "points": 40,
+      "bonus": 7,
+      "wins": 13,
+      "draws": 0,
+      "losses": 1,
+      "balance": 358
+    },
+    {
+      "position": 2,
+      "team": "Young Lions",
+      "matches": 14,
+      "points": 30,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 0,
+      "losses": 4,
+      "balance": 107
+    },
+    {
+      "position": 3,
+      "team": "The Wild",
+      "matches": 14,
+      "points": 24,
+      "bonus": 4,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": -2
+    },
+    {
+      "position": 4,
+      "team": "Beer Brothers",
+      "matches": 13,
+      "points": 24,
+      "bonus": 4,
+      "wins": 8,
+      "draws": 0,
+      "losses": 5,
+      "balance": 114
+    },
+    {
+      "position": 5,
+      "team": "Waleczne Byki Riders",
+      "matches": 14,
+      "points": 20,
+      "bonus": 4,
+      "wins": 6,
+      "draws": 0,
+      "losses": 8,
+      "balance": -44
+    },
+    {
+      "position": 6,
+      "team": "Młode Pszczoły",
+      "matches": 14,
+      "points": 10,
+      "bonus": 1,
+      "wins": 4,
+      "draws": 0,
+      "losses": 10,
+      "balance": -167
+    },
+    {
+      "position": 7,
+      "team": "Kozacy z Wybrzeża",
+      "matches": 13,
+      "points": 10,
+      "bonus": 1,
+      "wins": 4,
+      "draws": 0,
+      "losses": 9,
+      "balance": -124
+    },
+    {
+      "position": 8,
+      "team": "Mościce Tarnów",
+      "matches": 14,
+      "points": 6,
+      "bonus": 1,
+      "wins": 2,
+      "draws": 0,
+      "losses": 12,
+      "balance": -242
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-WBR.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 33,
+      "awayScore": 57,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-KZW.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "DwR Team",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-DWR.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "The Wild",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-TW.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "Young Lions",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/KZW-YL.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-MT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-MP.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-BB.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-KZW.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "DwR Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-DWR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "The Wild",
+      "homeScore": 36,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-TW.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-MP.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "DwR Team",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-DWR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/KZW-WBR.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "Young Lions",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-YL.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-BB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 66,
+      "awayScore": 24,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-KZW.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-MT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "The Wild",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-TW.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-MP.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-KZW.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-BB.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-WBR.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "DwR Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-DWR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "The Wild",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/KZW-TW.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "Young Lions",
+      "homeScore": 34,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-YL.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 68,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-MT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-MP.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "DwR Team",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-BB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-WBR.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 64,
+      "awayScore": 26,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-KZW.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/KZW-MP.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "The Wild",
+      "homeScore": 69,
+      "awayScore": 21,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-TW.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "Young Lions",
+      "homeScore": 43,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-YL.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-MT.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-WBR.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 29,
+      "awayScore": 61,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-BB.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "DwR Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/KZW-DWR.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "Young Lions",
+      "homeScore": 43,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-YL.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "The Wild",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-TW.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-KZW.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-MT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 68,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-MP.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-WBR.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Young Lions",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-YL.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-MT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Beer Brothers",
+      "awayTeam": "DwR Team",
+      "homeScore": 32,
+      "awayScore": 58,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/BB-DWR.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Young Lions",
+      "awayTeam": "Kozacy z Wybrzeża",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/YL-KZW.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Młode Pszczoły",
+      "awayTeam": "Waleczne Byki Riders",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MP-WBR.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Mościce Tarnów",
+      "awayTeam": "The Wild",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/MT-TW.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Waleczne Byki Riders",
+      "awayTeam": "Beer Brothers",
+      "homeScore": 50,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/WBR-BB.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Młode Pszczoły",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/TW-MP.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "DwR Team",
+      "awayTeam": "Young Lions",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/7/DWR-YL.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Kozacy z Wybrzeża",
+      "awayTeam": "Mościce Tarnów",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    }
+  ]
+}

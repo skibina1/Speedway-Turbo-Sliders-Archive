@@ -1,0 +1,4471 @@
+{
+  "scrapedAt": "2027-01-01T16:40:56.051Z",
+  "seasonRange": [
+    5,
+    5
+  ],
+  "divisionRange": [
+    1,
+    5
+  ],
+  "totals": {
+    "competitions": 5,
+    "matches": 389,
+    "matchesWithResults": 389
+  },
+  "competitions": [
+    {
+      "season": 5,
+      "divisionId": 1,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=5&division_id=1",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Dangling Foreskins",
+          "matches": 17,
+          "points": 33,
+          "bonus": 8,
+          "wins": 12,
+          "draws": 1,
+          "losses": 4,
+          "balance": 178
+        },
+        {
+          "position": 2,
+          "team": "Oszukani Renciści",
+          "matches": 17,
+          "points": 30,
+          "bonus": 6,
+          "wins": 11,
+          "draws": 2,
+          "losses": 4,
+          "balance": 116
+        },
+        {
+          "position": 3,
+          "team": "Patologia z #bukmacherzy",
+          "matches": 17,
+          "points": 27,
+          "bonus": 3,
+          "wins": 12,
+          "draws": 0,
+          "losses": 5,
+          "balance": 90
+        },
+        {
+          "position": 4,
+          "team": "No Name",
+          "matches": 17,
+          "points": 23,
+          "bonus": 6,
+          "wins": 8,
+          "draws": 1,
+          "losses": 8,
+          "balance": 66
+        },
+        {
+          "position": 5,
+          "team": "Lion Team Częstochowa",
+          "matches": 17,
+          "points": 19,
+          "bonus": 3,
+          "wins": 8,
+          "draws": 0,
+          "losses": 9,
+          "balance": -31
+        },
+        {
+          "position": 6,
+          "team": "The Super Crazy Riders",
+          "matches": 17,
+          "points": 15,
+          "bonus": 4,
+          "wins": 5,
+          "draws": 1,
+          "losses": 11,
+          "balance": -82
+        },
+        {
+          "position": 7,
+          "team": "Młodzi Gniewni Team",
+          "matches": 17,
+          "points": 15,
+          "bonus": 3,
+          "wins": 6,
+          "draws": 0,
+          "losses": 11,
+          "balance": 6
+        },
+        {
+          "position": 8,
+          "team": "Falubaz Zielona Góra",
+          "matches": 17,
+          "points": 12,
+          "bonus": 1,
+          "wins": 5,
+          "draws": 1,
+          "losses": 11,
+          "balance": -191
+        },
+        {
+          "position": 9,
+          "team": "Fantastisz Tempo",
+          "matches": 17,
+          "points": 6,
+          "bonus": 0,
+          "wins": 3,
+          "draws": 0,
+          "losses": 14,
+          "balance": -268
+        },
+        {
+          "position": 10,
+          "team": "Fast Bullets",
+          "matches": 9,
+          "points": 0,
+          "bonus": 0,
+          "wins": 8,
+          "draws": 0,
+          "losses": 1,
+          "balance": 116
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-LTC.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-FZG.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-FT.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-MGT.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Fast Bullets",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FB-TSCR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "No Name",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-NN.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-OR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Fast Bullets",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-FB.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-TSCR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 52,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-PZB.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-LTC.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-FT.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-DF.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Fast Bullets",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FB-FZG.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-MGT.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-LTC.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-OR.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-TSCR.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Fast Bullets",
+          "homeScore": 34,
+          "awayScore": 56,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-FB.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "No Name",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-NN.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-PZB.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Fast Bullets",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FB-DF.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-MGT.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-FT.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-FZG.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 62,
+          "awayScore": 28,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-FZG.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-TSCR.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Fast Bullets",
+          "homeScore": 36,
+          "awayScore": 54,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-FB.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-LTC.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-OR.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Fast Bullets",
+          "awayTeam": "No Name",
+          "homeScore": 49,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FB-NN.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-MGT.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-FT.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-DF.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-PZB.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 67,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-FT.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-TSCR.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-LTC.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-FZG.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Fast Bullets",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-FB.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-OR.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 28,
+          "awayScore": 62,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-PZB.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-DF.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "No Name",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-NN.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Fast Bullets",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FB-MGT.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-FT.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-LTC.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-FZG.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-TSCR.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "No Name",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-NN.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-PZB.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-MGT.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-DF.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-FZG.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-LTC.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-OR.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-TSCR.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-MGT.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 65,
+          "awayScore": 25,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-FT.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-DF.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "No Name",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-NN.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-TSCR.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Lion Team Częstochowa",
+          "homeScore": 46,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-LTC.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-OR.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "No Name",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-NN.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-PZB.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-FZG.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-MGT.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-DF.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-OR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "The Super Crazy Riders",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-TSCR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-PZB.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Dangling Foreskins",
+          "awayTeam": "No Name",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/DF-NN.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Oszukani Renciści",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/OR-FZG.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "No Name",
+          "awayTeam": "Fantastisz Tempo",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/NN-FT.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Patologia z #bukmacherzy",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/PZB-DF.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "The Super Crazy Riders",
+          "awayTeam": "Młodzi Gniewni Team",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/TSCR-MGT.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "No Name",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FZG-NN.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Młodzi Gniewni Team",
+          "awayTeam": "Dangling Foreskins",
+          "homeScore": 28,
+          "awayScore": 62,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/MGT-DF.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Fantastisz Tempo",
+          "awayTeam": "Patologia z #bukmacherzy",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/FT-PZB.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Lion Team Częstochowa",
+          "awayTeam": "Oszukani Renciści",
+          "homeScore": 46,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/1/LTC-OR.html"
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "divisionId": 2,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=5&division_id=2",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Team X-Treme",
+          "matches": 18,
+          "points": 45,
+          "bonus": 9,
+          "wins": 18,
+          "draws": 0,
+          "losses": 0,
+          "balance": 456
+        },
+        {
+          "position": 2,
+          "team": "Speedway Manager Team",
+          "matches": 18,
+          "points": 36,
+          "bonus": 7,
+          "wins": 14,
+          "draws": 1,
+          "losses": 3,
+          "balance": 192
+        },
+        {
+          "position": 3,
+          "team": "40% Team",
+          "matches": 18,
+          "points": 28,
+          "bonus": 6,
+          "wins": 10,
+          "draws": 2,
+          "losses": 6,
+          "balance": 58
+        },
+        {
+          "position": 4,
+          "team": "Young Lions",
+          "matches": 18,
+          "points": 24,
+          "bonus": 5,
+          "wins": 9,
+          "draws": 1,
+          "losses": 8,
+          "balance": -7
+        },
+        {
+          "position": 5,
+          "team": "DwR Team",
+          "matches": 18,
+          "points": 23,
+          "bonus": 6,
+          "wins": 9,
+          "draws": 0,
+          "losses": 9,
+          "balance": 59
+        },
+        {
+          "position": 6,
+          "team": "Racing Dream Team",
+          "matches": 18,
+          "points": 20,
+          "bonus": 4,
+          "wins": 7,
+          "draws": 2,
+          "losses": 9,
+          "balance": -24
+        },
+        {
+          "position": 7,
+          "team": "The Wild",
+          "matches": 18,
+          "points": 16,
+          "bonus": 3,
+          "wins": 6,
+          "draws": 1,
+          "losses": 11,
+          "balance": -64
+        },
+        {
+          "position": 8,
+          "team": "Dangerously Fast Bees",
+          "matches": 18,
+          "points": 12,
+          "bonus": 2,
+          "wins": 5,
+          "draws": 1,
+          "losses": 12,
+          "balance": -275
+        },
+        {
+          "position": 9,
+          "team": "Game Masters",
+          "matches": 18,
+          "points": 10,
+          "bonus": 1,
+          "wins": 5,
+          "draws": 1,
+          "losses": 12,
+          "balance": -184
+        },
+        {
+          "position": 10,
+          "team": "Beer Brothers",
+          "matches": 18,
+          "points": 4,
+          "bonus": 1,
+          "wins": 2,
+          "draws": 1,
+          "losses": 15,
+          "balance": -211
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Young Lions",
+          "homeScore": 71,
+          "awayScore": 19,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-YL.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-BB.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "The Wild",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-TW.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Game Masters",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-GM.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 65,
+          "awayScore": 25,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-DFB.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Game Masters",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-GM.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "DwR Team",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-DWR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-RDT.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-SMT.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Young Lions",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-YL.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "The Wild",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-TW.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-DFB.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-BB.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "40% Team",
+          "homeScore": 65,
+          "awayScore": 25,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-40.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-TX.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-SMT.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Game Masters",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-GM.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "DwR Team",
+          "homeScore": 40,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-DWR.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-DFB.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-BB.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "40% Team",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-40.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-RDT.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Young Lions",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-YL.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "The Wild",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-TW.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-SMT.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Young Lions",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-YL.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Game Masters",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-GM.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-DFB.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "DwR Team",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-DWR.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-RDT.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "40% Team",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-40.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-BB.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "The Wild",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-TW.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-TX.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-BB.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Game Masters",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-GM.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "DwR Team",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-DWR.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 59,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-DFB.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Young Lions",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-YL.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "40% Team",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-40.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 32,
+          "awayScore": 58,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-TX.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-RDT.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-SMT.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "The Wild",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Young Lions",
+          "homeScore": 22,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-YL.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Game Masters",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-GM.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "DwR Team",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-DWR.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-DFB.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-BB.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "40% Team",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-40.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-TX.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-SMT.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 33,
+          "awayScore": 57,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-RDT.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "The Wild",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-DFB.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "DwR Team",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-DWR.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Game Masters",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-GM.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 36,
+          "awayScore": 54,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-SMT.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Young Lions",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-YL.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-BB.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-TX.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-RDT.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "The Wild",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-TW.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "40% Team",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "DwR Team",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-DWR.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-SMT.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 31,
+          "awayScore": 59,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-TX.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-DFB.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Game Masters",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-GM.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "40% Team",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-40.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "The Wild",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-TW.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-BB.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "Young Lions",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "DwR Team",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-DWR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-RDT.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-SMT.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Game Masters",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "40% Team",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/40-TX.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Racing Dream Team",
+          "awayTeam": "40% Team",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/RDT-40.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "DwR Team",
+          "awayTeam": "Dangerously Fast Bees",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DWR-DFB.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "The Wild",
+          "homeScore": 31,
+          "awayScore": 59,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-TW.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Speedway Manager Team",
+          "awayTeam": "Young Lions",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/SMT-YL.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Team X-Treme",
+          "awayTeam": "Beer Brothers",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TX-BB.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Beer Brothers",
+          "awayTeam": "Racing Dream Team",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/BB-RDT.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Dangerously Fast Bees",
+          "awayTeam": "Speedway Manager Team",
+          "homeScore": 30,
+          "awayScore": 60,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/DFB-SMT.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Young Lions",
+          "awayTeam": "Team X-Treme",
+          "homeScore": 30,
+          "awayScore": 60,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/YL-TX.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Game Masters",
+          "awayTeam": "DwR Team",
+          "homeScore": 28,
+          "awayScore": 62,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/GM-DWR.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "The Wild",
+          "awayTeam": "40% Team",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/2/TW-40.html"
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "divisionId": 3,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=5&division_id=3",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Black Widow",
+          "matches": 18,
+          "points": 41,
+          "bonus": 9,
+          "wins": 16,
+          "draws": 0,
+          "losses": 2,
+          "balance": 381
+        },
+        {
+          "position": 2,
+          "team": "Speedway Racing",
+          "matches": 18,
+          "points": 34,
+          "bonus": 7,
+          "wins": 14,
+          "draws": 0,
+          "losses": 4,
+          "balance": 254
+        },
+        {
+          "position": 3,
+          "team": "Hungry Hippos",
+          "matches": 18,
+          "points": 28,
+          "bonus": 6,
+          "wins": 11,
+          "draws": 0,
+          "losses": 7,
+          "balance": 197
+        },
+        {
+          "position": 4,
+          "team": "Brave Deers",
+          "matches": 18,
+          "points": 27,
+          "bonus": 7,
+          "wins": 10,
+          "draws": 0,
+          "losses": 8,
+          "balance": 84
+        },
+        {
+          "position": 5,
+          "team": "Yankees Team",
+          "matches": 18,
+          "points": 27,
+          "bonus": 5,
+          "wins": 11,
+          "draws": 0,
+          "losses": 7,
+          "balance": 42
+        },
+        {
+          "position": 6,
+          "team": "Demonterzy Azbestu",
+          "matches": 18,
+          "points": 22,
+          "bonus": 4,
+          "wins": 9,
+          "draws": 0,
+          "losses": 9,
+          "balance": -18
+        },
+        {
+          "position": 7,
+          "team": "Fast Wolves",
+          "matches": 18,
+          "points": 21,
+          "bonus": 3,
+          "wins": 9,
+          "draws": 0,
+          "losses": 9,
+          "balance": -92
+        },
+        {
+          "position": 8,
+          "team": "Wypite Cykory",
+          "matches": 18,
+          "points": 13,
+          "bonus": 1,
+          "wins": 7,
+          "draws": 0,
+          "losses": 11,
+          "balance": -189
+        },
+        {
+          "position": 9,
+          "team": "Lions Fire",
+          "matches": 18,
+          "points": 4,
+          "bonus": 1,
+          "wins": 2,
+          "draws": 0,
+          "losses": 16,
+          "balance": -270
+        },
+        {
+          "position": 10,
+          "team": "ICU Riders",
+          "matches": 18,
+          "points": 0,
+          "bonus": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 17,
+          "balance": -389
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Lions Fire",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-LF.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-FW.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "ICU Riders",
+          "homeScore": 67,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-ICU.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-DA.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-WC.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-SR.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-HH.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-FW.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Brave Deers",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-BD.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Yankees Team",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-YN.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 64,
+          "awayScore": 26,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-WC.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Black Widow",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-BW.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Lions Fire",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-LF.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-DA.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "ICU Riders",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-ICU.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-FW.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-HH.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Brave Deers",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Yankees Team",
+          "homeScore": 64,
+          "awayScore": 26,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-YN.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "ICU Riders",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-ICU.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-SR.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 65,
+          "awayScore": 25,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-WC.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Black Widow",
+          "homeScore": 38,
+          "awayScore": 52,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-BW.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-DA.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Lions Fire",
+          "homeScore": 55,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-LF.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-FW.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "ICU Riders",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-ICU.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 38,
+          "awayScore": 52,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-DA.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Yankees Team",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-YN.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Brave Deers",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-WC.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-HH.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Black Widow",
+          "homeScore": 27,
+          "awayScore": 63,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-BW.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Lions Fire",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-LF.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-SR.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Lions Fire",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-LF.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Brave Deers",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-BD.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "ICU Riders",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-ICU.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-FW.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 67,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-DA.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 62,
+          "awayScore": 28,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-WC.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-SR.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Yankees Team",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-YN.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-HH.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Black Widow",
+          "homeScore": 30,
+          "awayScore": 60,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-BW.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Brave Deers",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-BD.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-DA.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Lions Fire",
+          "homeScore": 58,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-LF.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "ICU Riders",
+          "homeScore": 66,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-ICU.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-FW.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-HH.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Black Widow",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-BW.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Yankees Team",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-YN.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-WC.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Yankees Team",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-YN.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Brave Deers",
+          "homeScore": 65,
+          "awayScore": 25,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-BD.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "ICU Riders",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-ICU.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 32,
+          "awayScore": 58,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-DA.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-FW.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Black Widow",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-BW.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-WC.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Lions Fire",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-HH.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-SR.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/WC-HH.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Yankees Team",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-YN.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "ICU Riders",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-ICU.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-FW.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Brave Deers",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-BD.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-DA.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "Lions Fire",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-LF.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-WC.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Black Widow",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-BW.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-SR.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Black Widow",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BW-HH.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Yankees Team",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-YN.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Fast Wolves",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/ICU-FW.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Brave Deers",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-BD.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Hungry Hippos",
+          "awayTeam": "Lions Fire",
+          "homeScore": 66,
+          "awayScore": 24,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/HH-LF.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Speedway Racing",
+          "awayTeam": "Black Widow",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/SR-BW.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Brave Deers",
+          "awayTeam": "ICU Riders",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/BD-ICU.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Yankees Team",
+          "awayTeam": "Demonterzy Azbestu",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/YN-DA.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Wypite Cykory",
+          "homeScore": 55,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-WC.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "ICU Riders",
+          "awayTeam": "Yankees Team",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Wypite Cykory",
+          "awayTeam": "Black Widow",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Fast Wolves",
+          "awayTeam": "Brave Deers",
+          "homeScore": 38,
+          "awayScore": 52,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/FW-BD.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Lions Fire",
+          "awayTeam": "Speedway Racing",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/LF-SR.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Demonterzy Azbestu",
+          "awayTeam": "Hungry Hippos",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/3/DA-HH.html"
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "divisionId": 4,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=5&division_id=4",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Unia Leszno",
+          "matches": 14,
+          "points": 33,
+          "bonus": 7,
+          "wins": 13,
+          "draws": 0,
+          "losses": 1,
+          "balance": 148
+        },
+        {
+          "position": 2,
+          "team": "Polonia Bydgoszcz",
+          "matches": 14,
+          "points": 22,
+          "bonus": 4,
+          "wins": 9,
+          "draws": 0,
+          "losses": 5,
+          "balance": 48
+        },
+        {
+          "position": 3,
+          "team": "Włókniarz Częstochowa",
+          "matches": 14,
+          "points": 18,
+          "bonus": 4,
+          "wins": 7,
+          "draws": 0,
+          "losses": 7,
+          "balance": 44
+        },
+        {
+          "position": 4,
+          "team": "Unia Tarnów",
+          "matches": 14,
+          "points": 17,
+          "bonus": 3,
+          "wins": 7,
+          "draws": 0,
+          "losses": 7,
+          "balance": 20
+        },
+        {
+          "position": 5,
+          "team": "Stal Rzeszów",
+          "matches": 14,
+          "points": 14,
+          "bonus": 2,
+          "wins": 6,
+          "draws": 0,
+          "losses": 8,
+          "balance": -58
+        },
+        {
+          "position": 6,
+          "team": "Start Gniezno",
+          "matches": 14,
+          "points": 13,
+          "bonus": 2,
+          "wins": 5,
+          "draws": 1,
+          "losses": 8,
+          "balance": -38
+        },
+        {
+          "position": 7,
+          "team": "Falubaz Zielona Góra",
+          "matches": 14,
+          "points": 12,
+          "bonus": 3,
+          "wins": 4,
+          "draws": 1,
+          "losses": 9,
+          "balance": -58
+        },
+        {
+          "position": 8,
+          "team": "Motor Lublin",
+          "matches": 14,
+          "points": 11,
+          "bonus": 3,
+          "wins": 4,
+          "draws": 0,
+          "losses": 10,
+          "balance": -106
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Rzeszow.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Lublin.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 30,
+          "awayScore": 60,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-ZG.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Bydgoszcz.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Czewa.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-Tarnow.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-Gniezno.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Leszno.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Rzeszow.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Gniezno.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-Lublin.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-ZG.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Tarnow.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Leszno.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Lublin.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Bydgoszcz.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Czewa.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-Rzeszow.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Gniezno.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-ZG.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Bydgoszcz.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Rzeszow.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Lublin.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 57,
+          "awayScore": 33,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Tarnow.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-ZG.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Gniezno.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-Czewa.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-Leszno.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Rzeszow.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Tarnow.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Bydgoszcz.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Lublin.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-ZG.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-Czewa.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Leszno.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Gniezno.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 46,
+          "awayScore": 44,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Leszno.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-Tarnow.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Lublin.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Bydgoszcz.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 52,
+          "awayScore": 38,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-ZG.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Bydgoszcz-Rzeszow.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Czewa.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Czewa.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 33,
+          "awayScore": 57,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-Bydgoszcz.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Tarnow.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Leszno.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Unia Tarnów",
+          "awayTeam": "Motor Lublin",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Tarnow-Lublin.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Włókniarz Częstochowa",
+          "awayTeam": "Falubaz Zielona Góra",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Czewa-ZG.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Unia Leszno",
+          "awayTeam": "Stal Rzeszów",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Leszno-Rzeszow.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Start Gniezno",
+          "awayTeam": "Polonia Bydgoszcz",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Gniezno-Bydgoszcz.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Stal Rzeszów",
+          "awayTeam": "Włókniarz Częstochowa",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Rzeszow-Czewa.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Falubaz Zielona Góra",
+          "awayTeam": "Start Gniezno",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/ZG-Gniezno.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Motor Lublin",
+          "awayTeam": "Unia Leszno",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/4/Lublin-Leszno.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Polonia Bydgoszcz",
+          "awayTeam": "Unia Tarnów",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        }
+      ]
+    },
+    {
+      "season": 5,
+      "divisionId": 5,
+      "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=5&division_id=5",
+      "standings": [
+        {
+          "position": 1,
+          "team": "Apator Toruń",
+          "matches": 16,
+          "points": 35,
+          "bonus": 7,
+          "wins": 13,
+          "draws": 2,
+          "losses": 1,
+          "balance": 248
+        },
+        {
+          "position": 2,
+          "team": "GKM Grudziądz",
+          "matches": 16,
+          "points": 32,
+          "bonus": 6,
+          "wins": 13,
+          "draws": 0,
+          "losses": 3,
+          "balance": 124
+        },
+        {
+          "position": 3,
+          "team": "Stal Gorzów",
+          "matches": 16,
+          "points": 25,
+          "bonus": 6,
+          "wins": 9,
+          "draws": 1,
+          "losses": 6,
+          "balance": 132
+        },
+        {
+          "position": 4,
+          "team": "Sparta Wrocław",
+          "matches": 16,
+          "points": 22,
+          "bonus": 5,
+          "wins": 8,
+          "draws": 1,
+          "losses": 7,
+          "balance": 71
+        },
+        {
+          "position": 5,
+          "team": "KM Ostrów",
+          "matches": 16,
+          "points": 20,
+          "bonus": 3,
+          "wins": 8,
+          "draws": 1,
+          "losses": 7,
+          "balance": 5
+        },
+        {
+          "position": 6,
+          "team": "Wybrzeże Gdańsk",
+          "matches": 16,
+          "points": 14,
+          "bonus": 1,
+          "wins": 6,
+          "draws": 1,
+          "losses": 9,
+          "balance": -57
+        },
+        {
+          "position": 7,
+          "team": "Kolejarz Opole",
+          "matches": 16,
+          "points": 14,
+          "bonus": 3,
+          "wins": 5,
+          "draws": 1,
+          "losses": 10,
+          "balance": -70
+        },
+        {
+          "position": 8,
+          "team": "Polonia Piła",
+          "matches": 16,
+          "points": 10,
+          "bonus": 2,
+          "wins": 4,
+          "draws": 0,
+          "losses": 12,
+          "balance": -164
+        },
+        {
+          "position": 9,
+          "team": "ROW Rybnik",
+          "matches": 16,
+          "points": 5,
+          "bonus": 0,
+          "wins": 2,
+          "draws": 1,
+          "losses": 13,
+          "balance": -289
+        }
+      ],
+      "matches": [
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 59,
+          "awayScore": 31,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Opole.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Wroclaw.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 63,
+          "awayScore": 27,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Pila.html"
+        },
+        {
+          "round": 1,
+          "roundLabel": "1. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Rybnik.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Torun.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Ostrow.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Grudziadz.html"
+        },
+        {
+          "round": 2,
+          "roundLabel": "2. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Gdansk.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Pila.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Opole.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Gorzow.html"
+        },
+        {
+          "round": 3,
+          "roundLabel": "3. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Wroclaw.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Gdansk.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Grudziadz.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Rybnik.html"
+        },
+        {
+          "round": 4,
+          "roundLabel": "4. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 34,
+          "awayScore": 56,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Ostrow.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Opole.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Pila.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Gorzow.html"
+        },
+        {
+          "round": 5,
+          "roundLabel": "5. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Torun.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 48,
+          "awayScore": 42,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Gdansk.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 36,
+          "awayScore": 54,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Wroclaw.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Ostrow.html"
+        },
+        {
+          "round": 6,
+          "roundLabel": "6. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Gorzow.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Grudziadz.html"
+        },
+        {
+          "round": 7,
+          "roundLabel": "7. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Pila.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 46,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Ostrow.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Rybnik.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 49,
+          "awayScore": 41,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Wroclaw.html"
+        },
+        {
+          "round": 8,
+          "roundLabel": "8. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 53,
+          "awayScore": 37,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Opole.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 45,
+          "awayScore": 45,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Torun.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Grudziadz.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Gorzow.html"
+        },
+        {
+          "round": 9,
+          "roundLabel": "9. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 25,
+          "awayScore": 64,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Gdansk.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 64,
+          "awayScore": 23,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Rybnik.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Pila.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Opole.html"
+        },
+        {
+          "round": 10,
+          "roundLabel": "10. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 56,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Wroclaw.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Torun.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 47,
+          "awayScore": 43,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Gorzow.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 35,
+          "awayScore": 55,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Grudziadz.html"
+        },
+        {
+          "round": 11,
+          "roundLabel": "11. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 0,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 42,
+          "awayScore": 48,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Opole.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Wroclaw.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Ostrow.html"
+        },
+        {
+          "round": 12,
+          "roundLabel": "12. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Rybnik.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 61,
+          "awayScore": 29,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Pila.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 60,
+          "awayScore": 30,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gdansk-Grudziadz.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 37,
+          "awayScore": 53,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Torun.html"
+        },
+        {
+          "round": 13,
+          "roundLabel": "13. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Gorzow.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 51,
+          "awayScore": 39,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Gdansk.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Wroclaw.html"
+        },
+        {
+          "round": 14,
+          "roundLabel": "14. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 55,
+          "awayScore": 35,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Ostrow.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 44,
+          "awayScore": 46,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Pila.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Torun.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 40,
+          "awayScore": 50,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Opole.html"
+        },
+        {
+          "round": 15,
+          "roundLabel": "15. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 40,
+          "awayScore": 0,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "ROW Rybnik",
+          "homeScore": 55,
+          "awayScore": 34,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Rybnik.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Stal Gorzów",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Gorzow-Grudziadz.html"
+        },
+        {
+          "round": 16,
+          "roundLabel": "16. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 38,
+          "awayScore": 52,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Ostrow.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Wybrzeże Gdańsk",
+          "awayTeam": "Kolejarz Opole",
+          "homeScore": 0,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": null
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "GKM Grudziądz",
+          "awayTeam": "Polonia Piła",
+          "homeScore": 58,
+          "awayScore": 32,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Grudziadz-Pila.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "Apator Toruń",
+          "awayTeam": "Stal Gorzów",
+          "homeScore": 50,
+          "awayScore": 40,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Torun-Gorzow.html"
+        },
+        {
+          "round": 17,
+          "roundLabel": "17. KOLEJKA",
+          "homeTeam": "KM Ostrów",
+          "awayTeam": "Sparta Wrocław",
+          "homeScore": 41,
+          "awayScore": 49,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Ostrow-Wroclaw.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Kolejarz Opole",
+          "awayTeam": "GKM Grudziądz",
+          "homeScore": 43,
+          "awayScore": 47,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Opole-Grudziadz.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "ROW Rybnik",
+          "awayTeam": "KM Ostrów",
+          "homeScore": 39,
+          "awayScore": 51,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Rybnik-Ostrow.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Sparta Wrocław",
+          "awayTeam": "Wybrzeże Gdańsk",
+          "homeScore": 54,
+          "awayScore": 36,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Wroclaw-Gdansk.html"
+        },
+        {
+          "round": 18,
+          "roundLabel": "18. KOLEJKA",
+          "homeTeam": "Polonia Piła",
+          "awayTeam": "Apator Toruń",
+          "homeScore": 27,
+          "awayScore": 63,
+          "matchId": null,
+          "detailsUrl": "https://sts-pl.eu/history/5/5/Pila-Torun.html"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

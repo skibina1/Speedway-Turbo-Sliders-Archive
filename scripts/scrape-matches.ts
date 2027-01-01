@@ -1,8 +1,9 @@
 /**
  * Scraper for sts-pl.eu league schedules/results.
  *
- * Run: pnpm scrape      - single season/division
- *      pnpm scrape:all  - every season x division combination
+ * Run: pnpm scrape --season N --division D        - single season/division
+ *      pnpm scrape --season N --all-divisions    - every division in one season
+ *      pnpm scrape:all                           - every season x division combination
  */
 
 import { mkdir, writeFile } from 'node:fs/promises';
@@ -13,7 +14,7 @@ const ORIGIN = 'https://sts-pl.eu';
 const BASE_URL = `${ORIGIN}/ajax.php`;
 
 const MAX_SEASON = 36;
-const MAX_DIVISION = 30;
+const MAX_DIVISION = 5;
 const MAX_ATTEMPTS = 3;
 const MAX_COOLDOWNS = 5;
 
@@ -220,6 +221,7 @@ function sleep(ms: number): Promise<void> {
 }
 
 export interface ScrapeAllOptions {
+  minSeason?: number;
   maxSeason?: number;
   maxDivision?: number;
   delayMs?: number;
@@ -237,6 +239,7 @@ interface Target {
 const targetKey = (target: Target): string => `${target.season}/${target.divisionId}`;
 
 export async function scrapeAll(options: ScrapeAllOptions = {}): Promise<ScrapeAllResult> {
+  const minSeason = options.minSeason ?? 0;
   const maxSeason = options.maxSeason ?? MAX_SEASON;
   const maxDivision = options.maxDivision ?? MAX_DIVISION;
   const delayMs = options.delayMs ?? 300;
@@ -244,7 +247,7 @@ export async function scrapeAll(options: ScrapeAllOptions = {}): Promise<ScrapeA
   const cooldownMs = options.cooldownMs ?? 60_000;
 
   const queue: Target[] = [];
-  for (let season = 0; season <= maxSeason; season++) {
+  for (let season = minSeason; season <= maxSeason; season++) {
     for (let divisionId = 1; divisionId <= maxDivision; divisionId++) {
       queue.push({ season, divisionId });
     }
@@ -338,7 +341,7 @@ export async function scrapeAll(options: ScrapeAllOptions = {}): Promise<ScrapeA
 
   return {
     scrapedAt: new Date().toISOString(),
-    seasonRange: [0, maxSeason],
+    seasonRange: [minSeason, maxSeason],
     divisionRange: [1, maxDivision],
     totals: {
       competitions: found.length,
@@ -369,9 +372,11 @@ async function writeJson(outPath: string, data: unknown): Promise<string> {
   return resolved;
 }
 
-async function scrapeAllToFile(): Promise<void> {
+async function scrapeAllToFile(season?: number): Promise<void> {
+  const maxSeason = season ?? Number(getArg('max-season', String(MAX_SEASON)));
   const result = await scrapeAll({
-    maxSeason: Number(getArg('max-season', String(MAX_SEASON))),
+    minSeason: season ?? 0,
+    maxSeason,
     maxDivision: Number(getArg('max-division', String(MAX_DIVISION))),
     delayMs: Number(getArg('delay', '300')),
     canaryEvery: Number(getArg('canary-every', '25')),
@@ -389,7 +394,8 @@ async function scrapeAllToFile(): Promise<void> {
     onNotice: (message) => console.log(message),
   });
 
-  const resolved = await writeJson(getArg('out', 'data/all-matches.json'), result);
+  const defaultOut = season === undefined ? 'data/all-matches.json' : `data/sezon-${season}-dywizje.json`;
+  const resolved = await writeJson(getArg('out', defaultOut), result);
   console.log(
     `Saved ${result.totals.competitions} competitions, ${result.totals.matches} matches ` +
       `(${result.totals.matchesWithResults} with results) to ${resolved}`,
@@ -400,6 +406,15 @@ async function scrapeAllToFile(): Promise<void> {
 }
 
 async function main(): Promise<void> {
+  if (getFlag('all-divisions')) {
+    const season = Number(getArg('season', '34'));
+    if (!Number.isInteger(season) || season < 0 || season > MAX_SEASON) {
+      throw new Error(`Season must be an integer from 0 to ${MAX_SEASON}`);
+    }
+    await scrapeAllToFile(season);
+    return;
+  }
+
   if (getFlag('all')) {
     await scrapeAllToFile();
     return;

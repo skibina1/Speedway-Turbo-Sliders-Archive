@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=2&division_id=8",
+  "scrapedAt": "2027-01-01T16:25:50.408Z",
+  "season": 2,
+  "divisionId": 8,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=2&division_id=8",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Racing Dream Team",
+      "matches": 14,
+      "points": 38,
+      "bonus": 7,
+      "wins": 12,
+      "draws": 0,
+      "losses": 2,
+      "balance": 196
+    },
+    {
+      "position": 2,
+      "team": "Młodzi Gniewni Team",
+      "matches": 14,
+      "points": 34,
+      "bonus": 6,
+      "wins": 11,
+      "draws": 0,
+      "losses": 3,
+      "balance": 132
+    },
+    {
+      "position": 3,
+      "team": "Broncos Squad",
+      "matches": 14,
+      "points": 30,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 0,
+      "losses": 4,
+      "balance": 156
+    },
+    {
+      "position": 4,
+      "team": "The Wild",
+      "matches": 14,
+      "points": 20,
+      "bonus": 3,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
+      "balance": 14
+    },
+    {
+      "position": 5,
+      "team": "Alpagi Racing Team",
+      "matches": 14,
+      "points": 17,
+      "bonus": 3,
+      "wins": 5,
+      "draws": 1,
+      "losses": 8,
+      "balance": -152
+    },
+    {
+      "position": 6,
+      "team": "Insuperable JDW",
+      "matches": 14,
+      "points": 12,
+      "bonus": 1,
+      "wins": 5,
+      "draws": 0,
+      "losses": 9,
+      "balance": -44
+    },
+    {
+      "position": 7,
+      "team": "Giuseppe Marzotto",
+      "matches": 14,
+      "points": 10,
+      "bonus": 2,
+      "wins": 2,
+      "draws": 2,
+      "losses": 10,
+      "balance": -77
+    },
+    {
+      "position": 8,
+      "team": "MenInt Squad",
+      "matches": 14,
+      "points": 7,
+      "bonus": 1,
+      "wins": 2,
+      "draws": 1,
+      "losses": 11,
+      "balance": -225
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-MGT.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-GMRT.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-MS.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-IJT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-ART.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-BS.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "The Wild",
+      "homeScore": 31,
+      "awayScore": 59,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-TW.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 32,
+      "awayScore": 58,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-RDT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-MGT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-IJT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-GMRT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-RDT.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "The Wild",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-TW.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-ART.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-MS.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-GMRT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-RDT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 34,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-BS.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-MGT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-IJT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-MS.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-GMRT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-ART.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-IJT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 45,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-RDT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "The Wild",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-TW.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-MGT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 36,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-BS.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 67,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-ART.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-MS.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-GMRT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-BS.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-MGT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "The Wild",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-TW.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-RDT.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "The Wild",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-TW.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 67,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-ART.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-MS.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-GMRT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-RDT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-IJT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-MGT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-BS.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-BS.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-MS.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-ART.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "The Wild",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-TW.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "MenInt Squad",
+      "homeScore": 71,
+      "awayScore": 18,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/RDT-MS.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Insuperable JDW",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/TW-IJT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Broncos Squad",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/BS-MGT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Giuseppe Marzotto",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/ART-GMRT.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Insuperable JDW",
+      "awayTeam": "Broncos Squad",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/IJT-BS.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "MenInt Squad",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MS-ART.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Giuseppe Marzotto",
+      "awayTeam": "The Wild",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/GMRT-TW.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/2/8/MGT-RDT.html"
+    }
+  ]
+}

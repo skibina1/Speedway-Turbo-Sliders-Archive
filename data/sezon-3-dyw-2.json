@@ -1,0 +1,699 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=3&division_id=2",
+  "scrapedAt": "2027-01-01T16:28:34.221Z",
+  "season": 3,
+  "divisionId": 2,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=3&division_id=2",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Fast Bullets",
+      "matches": 14,
+      "points": 37,
+      "bonus": 6,
+      "wins": 12,
+      "draws": 1,
+      "losses": 1,
+      "balance": 225
+    },
+    {
+      "position": 2,
+      "team": "Patologia z #bukmacherzy",
+      "matches": 14,
+      "points": 28,
+      "bonus": 4,
+      "wins": 10,
+      "draws": 0,
+      "losses": 4,
+      "balance": 48
+    },
+    {
+      "position": 3,
+      "team": "Pomorze Racing Team",
+      "matches": 14,
+      "points": 28,
+      "bonus": 5,
+      "wins": 9,
+      "draws": 0,
+      "losses": 5,
+      "balance": 38
+    },
+    {
+      "position": 4,
+      "team": "Racing Dream Team",
+      "matches": 14,
+      "points": 24,
+      "bonus": 4,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": 104
+    },
+    {
+      "position": 5,
+      "team": "KM Ostrów",
+      "matches": 14,
+      "points": 21,
+      "bonus": 2,
+      "wins": 8,
+      "draws": 1,
+      "losses": 5,
+      "balance": 78
+    },
+    {
+      "position": 6,
+      "team": "Falubaz Zielona Góra",
+      "matches": 14,
+      "points": 16,
+      "bonus": 3,
+      "wins": 5,
+      "draws": 0,
+      "losses": 9,
+      "balance": -14
+    },
+    {
+      "position": 7,
+      "team": "Perła Orange Lublin",
+      "matches": 14,
+      "points": 8,
+      "bonus": 2,
+      "wins": 2,
+      "draws": 0,
+      "losses": 12,
+      "balance": -112
+    },
+    {
+      "position": 8,
+      "team": "Anarchy Collective",
+      "matches": 14,
+      "points": 2,
+      "bonus": 0,
+      "wins": 1,
+      "draws": 0,
+      "losses": 13,
+      "balance": -367
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-PZB.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-FZG.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 40,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-FB.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 64,
+      "awayScore": 26,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-PRT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-AC.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-RDT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-KMO.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-POL.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-PZB.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 37,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-PRT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-FZG.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-POL.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-KMO.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-AC.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 31,
+      "awayScore": 59,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-FB.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-FZG.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-POL.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-RDT.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-PZB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-PRT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 37,
+      "awayScore": 53,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-FB.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-FZG.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 65,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-AC.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 43,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-PRT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 47,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-POL.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-KMO.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-PZB.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-RDT.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-AC.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-FB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-PRT.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-FZG.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-RDT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-PZB.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 29,
+      "awayScore": 60,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-KMO.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-POL.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-KMO.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 70,
+      "awayScore": 18,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-AC.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-FB.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 66,
+      "awayScore": 24,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-FZG.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-RDT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/AC-PZB.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-PRT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-POL.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-KMO.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 66,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-AC.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-FB.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 33,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/POL-RDT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Anarchy Collective",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/RDT-PZB.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/KMO-PRT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Perła Orange Lublin",
+      "awayTeam": "Fast Bullets",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Perła Orange Lublin",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PZB-POL.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-KMO.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Fast Bullets",
+      "awayTeam": "Anarchy Collective",
+      "homeScore": 68,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FB-AC.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/PRT-RDT.html"
+    },
+    {
+      "round": 15,
+      "roundLabel": "15. KOLEJKA",
+      "homeTeam": "The Wild",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 36,
+      "awayScore": 54,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/TW-TX.html"
+    },
+    {
+      "round": 15,
+      "roundLabel": "15. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "The Wild",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/TX-TW.html"
+    },
+    {
+      "round": 15,
+      "roundLabel": "15. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/TX-FZG.html"
+    },
+    {
+      "round": 15,
+      "roundLabel": "15. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/3/2/FZG-TX.html"
+    }
+  ]
+}

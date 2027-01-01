@@ -1,0 +1,98 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=4",
+  "scrapedAt": "2027-01-01T16:32:08.884Z",
+  "season": 4,
+  "divisionId": 4,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=4",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Stal Rzeszów",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 2,
+      "team": "Polonia Bydgoszcz",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 3,
+      "team": "Unia Tarnów",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 4,
+      "team": "Start Gniezno",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 5,
+      "team": "Falubaz Zielona Góra",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 6,
+      "team": "Motor Lublin",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 7,
+      "team": "Stal Gorzów",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    },
+    {
+      "position": 8,
+      "team": "Apator Toruń",
+      "matches": 0,
+      "points": 0,
+      "bonus": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "balance": 0
+    }
+  ],
+  "matches": []
+}

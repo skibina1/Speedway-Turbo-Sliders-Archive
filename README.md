@@ -84,6 +84,9 @@ pnpm scrape
 
 # inny sezon / dywizja / plik wyjściowy
 pnpm scrape --season 33 --division 2 --out data/sezon-33-dyw-2.json
+
+# wszystkie dywizje jednego sezonu, zebrane w jednym pliku
+pnpm scrape --season 34 --all-divisions --out data/sezon-34-dywizje.json
 ```
 
 ### Parametry
@@ -92,7 +95,12 @@ pnpm scrape --season 33 --division 2 --out data/sezon-33-dyw-2.json
 | --- | --- | --- |
 | `--season` | `34` | numer sezonu (parametr `season` w URL) |
 | `--division` | `1` | identyfikator dywizji (parametr `division_id` w URL) |
+| `--all-divisions` | wyłączona | pobiera dywizje `1..30` dla sezonu podanego przez `--season` |
 | `--out` | `data/matches.json` | ścieżka pliku wyjściowego (katalogi tworzone automatycznie) |
+
+W trybie `--all-divisions` wynik ma format zbiorczy z polami `seasonRange`, `divisionRange`,
+`totals`, `competitions` i `errors`. Domyślnie zapisuje się do
+`data/sezon-<numer>-dywizje.json`.
 
 Po zakończeniu skrypt wypisuje podsumowanie, np.:
 

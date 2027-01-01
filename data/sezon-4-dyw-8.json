@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=8",
+  "scrapedAt": "2027-01-01T16:30:31.987Z",
+  "season": 4,
+  "divisionId": 8,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=8",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Team X-Treme",
+      "matches": 14,
+      "points": 36,
+      "bonus": 7,
+      "wins": 11,
+      "draws": 0,
+      "losses": 3,
+      "balance": 233
+    },
+    {
+      "position": 2,
+      "team": "Dangerously Fast Bees",
+      "matches": 14,
+      "points": 26,
+      "bonus": 5,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": 86
+    },
+    {
+      "position": 3,
+      "team": "Game Masters",
+      "matches": 14,
+      "points": 26,
+      "bonus": 5,
+      "wins": 8,
+      "draws": 0,
+      "losses": 6,
+      "balance": 72
+    },
+    {
+      "position": 4,
+      "team": "Speedway Manager Team",
+      "matches": 14,
+      "points": 24,
+      "bonus": 3,
+      "wins": 9,
+      "draws": 0,
+      "losses": 5,
+      "balance": 32
+    },
+    {
+      "position": 5,
+      "team": "Black Widow",
+      "matches": 14,
+      "points": 22,
+      "bonus": 4,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
+      "balance": 60
+    },
+    {
+      "position": 6,
+      "team": "Speedway Racing",
+      "matches": 14,
+      "points": 18,
+      "bonus": 2,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
+      "balance": -60
+    },
+    {
+      "position": 7,
+      "team": "Alpagi Racing Team",
+      "matches": 14,
+      "points": 14,
+      "bonus": 2,
+      "wins": 5,
+      "draws": 0,
+      "losses": 9,
+      "balance": -20
+    },
+    {
+      "position": 8,
+      "team": "Hungry Hippos",
+      "matches": 14,
+      "points": 2,
+      "bonus": 0,
+      "wins": 1,
+      "draws": 0,
+      "losses": 13,
+      "balance": -403
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-SR.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Black Widow",
+      "homeScore": 34,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-BW.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-DFB.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-SMT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-ART.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Game Masters",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-GM.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-TX.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 68,
+      "awayScore": 22,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-HH.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-SR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-DFB.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-TX.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Black Widow",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-BW.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-SMT.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-HH.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Black Widow",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-BW.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-ART.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 32,
+      "awayScore": 58,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-TX.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-SR.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-DFB.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Game Masters",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-GM.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Black Widow",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-BW.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-ART.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-SMT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-SR.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Game Masters",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-GM.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-TX.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-HH.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 30,
+      "awayScore": 60,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-DFB.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-SMT.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-SR.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Black Widow",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-BW.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-ART.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-HH.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-TX.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-DFB.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Game Masters",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-GM.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 69,
+      "awayScore": 21,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-HH.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Black Widow",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-BW.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-ART.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-SMT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-DFB.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-SR.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Game Masters",
+      "homeScore": 32,
+      "awayScore": 58,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-GM.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 41,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-TX.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Game Masters",
+      "homeScore": 66,
+      "awayScore": 24,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-GM.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-SMT.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-ART.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-HH.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Game Masters",
+      "awayTeam": "Dangerously Fast Bees",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/GM-DFB.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Team X-Treme",
+      "awayTeam": "Speedway Manager Team",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/TX-SMT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Hungry Hippos",
+      "awayTeam": "Speedway Racing",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/HH-SR.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Alpagi Racing Team",
+      "awayTeam": "Black Widow",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/ART-BW.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Speedway Racing",
+      "awayTeam": "Game Masters",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SR-GM.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Speedway Manager Team",
+      "awayTeam": "Alpagi Racing Team",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/SMT-ART.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Dangerously Fast Bees",
+      "awayTeam": "Team X-Treme",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/DFB-TX.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Black Widow",
+      "awayTeam": "Hungry Hippos",
+      "homeScore": 67,
+      "awayScore": 23,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/8/BW-HH.html"
+    }
+  ]
+}

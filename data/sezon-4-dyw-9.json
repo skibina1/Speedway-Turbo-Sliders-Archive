@@ -1,0 +1,175 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=9",
+  "scrapedAt": "2027-01-01T16:30:37.458Z",
+  "season": 4,
+  "divisionId": 9,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=9",
+  "standings": [
+    {
+      "position": 1,
+      "team": "Dangling Foreskins",
+      "matches": 12,
+      "points": 30,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 0,
+      "losses": 2,
+      "balance": 142
+    },
+    {
+      "position": 2,
+      "team": "Pomorze Racing Team",
+      "matches": 12,
+      "points": 24,
+      "bonus": 5,
+      "wins": 7,
+      "draws": 0,
+      "losses": 5,
+      "balance": 100
+    },
+    {
+      "position": 3,
+      "team": "Metanol Drinkers",
+      "matches": 12,
+      "points": 13,
+      "bonus": 2,
+      "wins": 4,
+      "draws": 1,
+      "losses": 7,
+      "balance": -34
+    },
+    {
+      "position": 4,
+      "team": "Patologia z #bukmacherzy",
+      "matches": 12,
+      "points": 5,
+      "bonus": 0,
+      "wins": 2,
+      "draws": 1,
+      "losses": 9,
+      "balance": -208
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 48,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/MD-PZB2.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/PRT-DF2.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 54,
+      "awayScore": 9,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/DF-MD2.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 0,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 43,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/MD-PRT2.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/PZB-DF2.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/DF-PZB2.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 46,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/PRT-MD2.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Pomorze Racing Team",
+      "awayTeam": "Patologia z #bukmacherzy",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Metanol Drinkers",
+      "awayTeam": "Dangling Foreskins",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/MD-DF2.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Dangling Foreskins",
+      "awayTeam": "Pomorze Racing Team",
+      "homeScore": 36,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/DF-PRT2.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Patologia z #bukmacherzy",
+      "awayTeam": "Metanol Drinkers",
+      "homeScore": 44,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/9/PZB-MD2.html"
+    }
+  ]
+}

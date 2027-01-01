@@ -1,0 +1,659 @@
+{
+  "source": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=2",
+  "scrapedAt": "2027-01-01T16:30:15.858Z",
+  "season": 4,
+  "divisionId": 2,
+  "url": "https://sts-pl.eu/ajax.php?mode=table_history&season=4&division_id=2",
+  "standings": [
+    {
+      "position": 1,
+      "team": "KM Ostrów",
+      "matches": 14,
+      "points": 31,
+      "bonus": 6,
+      "wins": 9,
+      "draws": 1,
+      "losses": 4,
+      "balance": 116
+    },
+    {
+      "position": 2,
+      "team": "The Super Crazy Riders",
+      "matches": 14,
+      "points": 30,
+      "bonus": 5,
+      "wins": 10,
+      "draws": 0,
+      "losses": 4,
+      "balance": 66
+    },
+    {
+      "position": 3,
+      "team": "Falubaz Zielona Góra",
+      "matches": 14,
+      "points": 29,
+      "bonus": 5,
+      "wins": 9,
+      "draws": 1,
+      "losses": 4,
+      "balance": 131
+    },
+    {
+      "position": 4,
+      "team": "Lion Team Częstochowa",
+      "matches": 14,
+      "points": 28,
+      "bonus": 5,
+      "wins": 8,
+      "draws": 2,
+      "losses": 4,
+      "balance": 48
+    },
+    {
+      "position": 5,
+      "team": "Młodzi Gniewni Team",
+      "matches": 14,
+      "points": 23,
+      "bonus": 4,
+      "wins": 7,
+      "draws": 1,
+      "losses": 6,
+      "balance": 29
+    },
+    {
+      "position": 6,
+      "team": "Falubaz Squad",
+      "matches": 15,
+      "points": 11,
+      "bonus": 2,
+      "wins": 3,
+      "draws": 1,
+      "losses": 11,
+      "balance": -179
+    },
+    {
+      "position": 7,
+      "team": "40% Team",
+      "matches": 15,
+      "points": 10,
+      "bonus": 1,
+      "wins": 4,
+      "draws": 0,
+      "losses": 11,
+      "balance": -107
+    },
+    {
+      "position": 8,
+      "team": "Racing Dream Team",
+      "matches": 14,
+      "points": 8,
+      "bonus": 0,
+      "wins": 3,
+      "draws": 2,
+      "losses": 9,
+      "balance": -104
+    }
+  ],
+  "matches": [
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 57,
+      "awayScore": 33,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-RDT.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-LTC.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-FS.html"
+    },
+    {
+      "round": 1,
+      "roundLabel": "1. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 49,
+      "awayScore": 41,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-FZG.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 40,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-MGT.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "40% Team",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-40.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-KMO.html"
+    },
+    {
+      "round": 2,
+      "roundLabel": "2. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 63,
+      "awayScore": 27,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-TSCR.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "40% Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-40.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 65,
+      "awayScore": 25,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-LTC.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-RDT.html"
+    },
+    {
+      "round": 3,
+      "roundLabel": "3. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 56,
+      "awayScore": 34,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-FS.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 35,
+      "awayScore": 55,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-KMO.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 62,
+      "awayScore": 28,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-RDT.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-FZG.html"
+    },
+    {
+      "round": 4,
+      "roundLabel": "4. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-TSCR.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-LTC.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 40,
+      "awayScore": 0,
+      "matchId": null,
+      "detailsUrl": null
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "40% Team",
+      "homeScore": 59,
+      "awayScore": 31,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-40.html"
+    },
+    {
+      "round": 5,
+      "roundLabel": "5. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 60,
+      "awayScore": 30,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-MGT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-KMO.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 48,
+      "awayScore": 42,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-RDT.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 33,
+      "awayScore": 56,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-LTC.html"
+    },
+    {
+      "round": 6,
+      "roundLabel": "6. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 39,
+      "awayScore": 51,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-FZG.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-MGT.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "40% Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-40.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-FS.html"
+    },
+    {
+      "round": 7,
+      "roundLabel": "7. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-TSCR.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 38,
+      "awayScore": 52,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-KMO.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-FZG.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 45,
+      "awayScore": 45,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-LTC.html"
+    },
+    {
+      "round": 8,
+      "roundLabel": "8. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-RDT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-FS.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-TSCR.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 51,
+      "awayScore": 39,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-MGT.html"
+    },
+    {
+      "round": 9,
+      "roundLabel": "9. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "40% Team",
+      "homeScore": 46,
+      "awayScore": 44,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-40.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 36,
+      "awayScore": 54,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-FZG.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-KMO.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 44,
+      "awayScore": 46,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-TSCR.html"
+    },
+    {
+      "round": 10,
+      "roundLabel": "10. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 55,
+      "awayScore": 35,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-RDT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 41,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-LTC.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-MGT.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 58,
+      "awayScore": 32,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-FS.html"
+    },
+    {
+      "round": 11,
+      "roundLabel": "11. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "40% Team",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-40.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 40,
+      "awayScore": 50,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-MGT.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 43,
+      "awayScore": 47,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-FZG.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-KMO.html"
+    },
+    {
+      "round": 12,
+      "roundLabel": "12. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 42,
+      "awayScore": 48,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-TSCR.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "KM Ostrów",
+      "awayTeam": "Racing Dream Team",
+      "homeScore": 50,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/KMO-RDT.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "The Super Crazy Riders",
+      "awayTeam": "Lion Team Częstochowa",
+      "homeScore": 53,
+      "awayScore": 37,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/TSCR-LTC.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "40% Team",
+      "awayTeam": "Falubaz Zielona Góra",
+      "homeScore": 47,
+      "awayScore": 43,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/40-FZG.html"
+    },
+    {
+      "round": 13,
+      "roundLabel": "13. KOLEJKA",
+      "homeTeam": "Młodzi Gniewni Team",
+      "awayTeam": "Falubaz Squad",
+      "homeScore": 54,
+      "awayScore": 36,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/MGT-FS.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Falubaz Squad",
+      "awayTeam": "40% Team",
+      "homeScore": 52,
+      "awayScore": 38,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FS-40.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Lion Team Częstochowa",
+      "awayTeam": "Młodzi Gniewni Team",
+      "homeScore": 41,
+      "awayScore": 49,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/LTC-MGT.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Falubaz Zielona Góra",
+      "awayTeam": "KM Ostrów",
+      "homeScore": 61,
+      "awayScore": 29,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/FZG-KMO.html"
+    },
+    {
+      "round": 14,
+      "roundLabel": "14. KOLEJKA",
+      "homeTeam": "Racing Dream Team",
+      "awayTeam": "The Super Crazy Riders",
+      "homeScore": 42,
+      "awayScore": 40,
+      "matchId": null,
+      "detailsUrl": "https://sts-pl.eu/history/4/2/RDT-TSCR.html"
+    }
+  ]
+}

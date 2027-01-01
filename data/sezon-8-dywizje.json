@@ -1,0 +1,18 @@
+{
+  "scrapedAt": "2027-01-01T16:40:26.632Z",
+  "seasonRange": [
+    8,
+    8
+  ],
+  "divisionRange": [
+    1,
+    5
+  ],
+  "totals": {
+    "competitions": 0,
+    "matches": 0,
+    "matchesWithResults": 0
+  },
+  "competitions": [],
+  "errors": []
+}
