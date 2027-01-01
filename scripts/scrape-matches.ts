@@ -6,12 +6,10 @@
  *      pnpm scrape:all                           - every season x division combination
  */
 
-import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { setTimeout as sleep } from 'node:timers/promises';
 import { fileURLToPath } from 'node:url';
-
-const ORIGIN = 'https://sts-pl.eu';
-const BASE_URL = `${ORIGIN}/ajax.php`;
+import { BASE_URL, ORIGIN, fetchHtml, htmlText as text, writeJson } from './scrape-utils.ts';
 
 const MAX_SEASON = 36;
 const MAX_DIVISION = 5;
@@ -70,29 +68,6 @@ export interface ScrapeAllResult {
   totals: { competitions: number; matches: number; matchesWithResults: number };
   competitions: Competition[];
   errors: ScrapeFailure[];
-}
-
-const ENTITIES: Record<string, string> = {
-  nbsp: ' ',
-  amp: '&',
-  lt: '<',
-  gt: '>',
-  quot: '"',
-  apos: "'",
-  '#039': "'",
-};
-
-function decodeEntities(input: string): string {
-  return input.replace(/&(#?\w+);/g, (match, name: string) => ENTITIES[name] ?? match);
-}
-
-function stripTags(input: string): string {
-  return input.replace(/<[^>]*>/g, ' ');
-}
-
-/** Turns a raw HTML chunk into a trimmed, single-spaced plain-text string. */
-function text(html: string): string {
-  return decodeEntities(stripTags(html)).replace(/\s+/g, ' ').trim();
 }
 
 function toInt(value: string): number {
@@ -174,21 +149,6 @@ export function parseMatches(html: string): Match[] {
   return matches;
 }
 
-async function fetchHtml(url: string, retries = 3): Promise<string> {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      const response = await fetch(url, {
-        headers: { 'User-Agent': 'Mozilla/5.0 (compatible; program-zuzlowy-scraper/1.0)' },
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status} ${response.statusText}`);
-      return await response.text();
-    } catch (error) {
-      if (attempt >= retries) throw error;
-      await new Promise((resolve) => setTimeout(resolve, 500 * 2 ** attempt));
-    }
-  }
-}
-
 export async function scrapeCompetition(season: number, divisionId: number): Promise<Competition> {
   const url = buildUrl(season, divisionId);
   const html = await fetchHtml(url);
@@ -210,10 +170,6 @@ export async function scrape(season: number, divisionId: number): Promise<Scrape
 /** The endpoint answers 200 with an empty body both for unused slots and when it is overloaded. */
 function isEmpty(competition: Competition): boolean {
   return competition.matches.length === 0 && competition.standings.length === 0;
-}
-
-function sleep(ms: number): Promise<void> {
-  return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
 export interface ScrapeAllOptions {
@@ -359,13 +315,6 @@ function getFlag(name: string): boolean {
 function getArg(name: string, fallback: string): string {
   const index = process.argv.indexOf(`--${name}`);
   return index !== -1 && process.argv[index + 1] ? process.argv[index + 1] : fallback;
-}
-
-async function writeJson(outPath: string, data: unknown): Promise<string> {
-  const resolved = path.resolve(outPath);
-  await mkdir(path.dirname(resolved), { recursive: true });
-  await writeFile(resolved, `${JSON.stringify(data, null, 2)}\n`, 'utf8');
-  return resolved;
 }
 
 async function scrapeAllToFile(season?: number): Promise<void> {
