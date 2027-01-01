@@ -1,0 +1,4178 @@
+{
+  "scrapedAt": "2027-01-01T18:12:42.424Z",
+  "tournaments": [
+    {
+      "tournamentId": 1,
+      "name": "Liga oficjalna",
+      "url": "https://sts-pl.eu/medale.php?tourid=1",
+      "medalists": [
+        {
+          "season": 0,
+          "gold": "Patologia z #bukmacherzy",
+          "silver": "Falubaz Squad",
+          "bronze": "Fantastisz Tempo"
+        },
+        {
+          "season": 1,
+          "gold": "Fantastisz Tempo",
+          "silver": "Zelu Puszek Racing Team",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 2,
+          "gold": "Dangling Foreskins",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Metanol Drinkers"
+        },
+        {
+          "season": 3,
+          "gold": "Oszukani Renciści",
+          "silver": "Metanol Drinkers",
+          "bronze": "Lunar Racing"
+        },
+        {
+          "season": 4,
+          "gold": "Dangling Foreskins",
+          "silver": "Pomorze Racing Team",
+          "bronze": "Metanol Drinkers"
+        },
+        {
+          "season": 5,
+          "gold": "Dangling Foreskins",
+          "silver": "Oszukani Renciści",
+          "bronze": "Patologia z #bukmacherzy"
+        },
+        {
+          "season": 6,
+          "gold": "Team X-Treme",
+          "silver": "Fantastisz Tempo",
+          "bronze": "Dangling Foreskins"
+        },
+        {
+          "season": 7,
+          "gold": "Team X-Treme",
+          "silver": "Oszukani Renciści",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 8,
+          "gold": "Oszukani Renciści",
+          "silver": "Team X-Treme",
+          "bronze": "Speedway Manager Team"
+        },
+        {
+          "season": 9,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 10,
+          "gold": "Black Widow",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Speedway Manager Team"
+        },
+        {
+          "season": 11,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 12,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Black Widow",
+          "bronze": "Dangerously Fast Bees"
+        },
+        {
+          "season": 13,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Dangerously Fast Bees"
+        },
+        {
+          "season": 14,
+          "gold": "Black Widow",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 15,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Szpryca Złotych Szyszek",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 16,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Szpryca Złotych Szyszek"
+        },
+        {
+          "season": 17,
+          "gold": "Black Widow",
+          "silver": "Szpryca Złotych Szyszek",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 18,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Dangerously Fast Bees",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 19,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 20,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Black Widow",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 21,
+          "gold": "Rycerze Speedwaya",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 22,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Team X-Treme",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 23,
+          "gold": "MatiMowe Myszy",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 24,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Kaskaderzy Apokalipsy"
+        },
+        {
+          "season": 25,
+          "gold": "Biting Lizards",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 26,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Biting Lizards",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 27,
+          "gold": "Biting Lizards",
+          "silver": "Black Widow",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 28,
+          "gold": "Biting Lizards",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 29,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Team X-Treme",
+          "bronze": "Fuksiarze"
+        },
+        {
+          "season": 30,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Biting Lizards",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 31,
+          "gold": "Biting Lizards",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Włókniarz Forum Team"
+        },
+        {
+          "season": 32,
+          "gold": "Włókniarz Forum Team",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Skazane Węże"
+        },
+        {
+          "season": 33,
+          "gold": "Skazane Węże",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Kaskaderzy Apokalipsy"
+        },
+        {
+          "season": 34,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Kolesiostwo Speedwaya",
+          "bronze": "Biting Lizards"
+        },
+        {
+          "season": 35,
+          "gold": "Hungry Killers",
+          "silver": "Biting Lizards",
+          "bronze": "Skazane Węże"
+        },
+        {
+          "season": 36,
+          "gold": "Biting Lizards",
+          "silver": "Hungry Killers",
+          "bronze": "Kaskaderzy Apokalipsy"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Black Widow",
+          "gold": 8,
+          "silver": 3,
+          "bronze": 5
+        },
+        {
+          "name": "Top Smokers Club Reprezentant",
+          "gold": 7,
+          "silver": 10,
+          "bronze": 5
+        },
+        {
+          "name": "Biting Lizards",
+          "gold": 5,
+          "silver": 3,
+          "bronze": 1
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 3,
+          "silver": 6,
+          "bronze": 6
+        },
+        {
+          "name": "Dangling Foreskins",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Team X-Treme",
+          "gold": 2,
+          "silver": 3,
+          "bronze": 0
+        },
+        {
+          "name": "Oszukani Renciści",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 2
+        },
+        {
+          "name": "Fantastisz Tempo",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Hungry Killers",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Skazane Węże",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Patologia z #bukmacherzy",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Włókniarz Forum Team",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Rycerze Speedwaya",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "MatiMowe Myszy",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Szpryca Złotych Szyszek",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "Metanol Drinkers",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Dangerously Fast Bees",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Falubaz Squad",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Zelu Puszek Racing Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Pomorze Racing Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Kolesiostwo Speedwaya",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Kaskaderzy Apokalipsy",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 3
+        },
+        {
+          "name": "Speedway Manager Team",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Lunar Racing",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Fuksiarze",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 2,
+      "name": "Liga miast",
+      "url": "https://sts-pl.eu/medale.php?tourid=2",
+      "medalists": [
+        {
+          "season": 2,
+          "gold": "Apator Toruń",
+          "silver": "Start Gniezno",
+          "bronze": "GKS Wybrzeże Gdańsk"
+        },
+        {
+          "season": 3,
+          "gold": "Stal Rzeszów",
+          "silver": "Apator Toruń",
+          "bronze": "Motor Lublin"
+        },
+        {
+          "season": 4,
+          "gold": "Stal Rzeszów",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 5,
+          "gold": "Unia Leszno",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "CKM Włókniarz Częstochowa"
+        },
+        {
+          "season": 6,
+          "gold": "Unia Leszno",
+          "silver": "Stal Rzeszów",
+          "bronze": "CKM Włókniarz Częstochowa"
+        },
+        {
+          "season": 7,
+          "gold": "Unia Leszno",
+          "silver": "Unia Tarnów",
+          "bronze": "GKM Grudziądz"
+        },
+        {
+          "season": 8,
+          "gold": "Apator Toruń",
+          "silver": "CKM Włókniarz Częstochowa",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 9,
+          "gold": "Unia Leszno",
+          "silver": "CKM Włókniarz Częstochowa",
+          "bronze": "Apator Toruń"
+        },
+        {
+          "season": 10,
+          "gold": "Unia Leszno",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Stal Rzeszów"
+        },
+        {
+          "season": 11,
+          "gold": "Polonia Bydgoszcz",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Stal Rzeszów"
+        },
+        {
+          "season": 12,
+          "gold": "Unia Leszno",
+          "silver": "Apator Toruń",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 13,
+          "gold": "CKM Włókniarz Częstochowa",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 14,
+          "gold": "CKM Włókniarz Częstochowa",
+          "silver": "Unia Leszno",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 15,
+          "gold": "CKM Włókniarz Częstochowa",
+          "silver": "KS Stal Gorzów",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 16,
+          "gold": "Unia Leszno",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "GKM Grudziądz"
+        },
+        {
+          "season": 17,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "GKM Grudziądz",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 18,
+          "gold": "GKM Grudziądz",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "KS Stal Gorzów"
+        },
+        {
+          "season": 19,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Stal Rzeszów",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 20,
+          "gold": "Apator Toruń",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 21,
+          "gold": "Apator Toruń",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 22,
+          "gold": "Start Gniezno",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Apator Toruń"
+        },
+        {
+          "season": 23,
+          "gold": "Apator Toruń",
+          "silver": "Start Gniezno",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 24,
+          "gold": "Start Gniezno",
+          "silver": "Unia Tarnów",
+          "bronze": "Apator Toruń"
+        },
+        {
+          "season": 25,
+          "gold": "Start Gniezno",
+          "silver": "Unia Tarnów",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 26,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Unia Tarnów",
+          "bronze": "CKM Włókniarz Częstochowa"
+        },
+        {
+          "season": 27,
+          "gold": "Start Gniezno",
+          "silver": "GKM Grudziądz",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 28,
+          "gold": "Start Gniezno",
+          "silver": "Stal Rzeszów",
+          "bronze": "GKM Grudziądz"
+        },
+        {
+          "season": 29,
+          "gold": "CKM Włókniarz Częstochowa",
+          "silver": "KS Stal Gorzów",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 30,
+          "gold": "Stal Rzeszów",
+          "silver": "GKM Grudziądz",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 31,
+          "gold": "Unia Leszno",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "WTS Sparta Wrocław"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Unia Leszno",
+          "gold": 8,
+          "silver": 1,
+          "bronze": 4
+        },
+        {
+          "name": "Apator Toruń",
+          "gold": 5,
+          "silver": 2,
+          "bronze": 3
+        },
+        {
+          "name": "Start Gniezno",
+          "gold": 5,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "CKM Włókniarz Częstochowa",
+          "gold": 4,
+          "silver": 2,
+          "bronze": 3
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 3,
+          "silver": 3,
+          "bronze": 4
+        },
+        {
+          "name": "Stal Rzeszów",
+          "gold": 3,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "Polonia Bydgoszcz",
+          "gold": 1,
+          "silver": 8,
+          "bronze": 4
+        },
+        {
+          "name": "GKM Grudziądz",
+          "gold": 1,
+          "silver": 3,
+          "bronze": 3
+        },
+        {
+          "name": "Unia Tarnów",
+          "gold": 0,
+          "silver": 4,
+          "bronze": 3
+        },
+        {
+          "name": "KS Stal Gorzów",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "GKS Wybrzeże Gdańsk",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Motor Lublin",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "WTS Sparta Wrocław",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 3,
+      "name": "Grand Prix",
+      "url": "https://sts-pl.eu/medale.php?tourid=3",
+      "medalists": [
+        {
+          "season": 1,
+          "gold": "Marcin Rempala",
+          "silver": "Valus",
+          "bronze": "Richardson"
+        },
+        {
+          "season": 3,
+          "gold": "Richardson",
+          "silver": "Easy_rider",
+          "bronze": "Osiak"
+        },
+        {
+          "season": 5,
+          "gold": "Richardson",
+          "silver": "Easy Rider",
+          "bronze": "Ricky"
+        },
+        {
+          "season": 6,
+          "gold": "Ricky",
+          "silver": "Dom_ino",
+          "bronze": "Gelo"
+        },
+        {
+          "season": 7,
+          "gold": "Barnej",
+          "silver": "Irek",
+          "bronze": "Arektom"
+        },
+        {
+          "season": 8,
+          "gold": "Irek",
+          "silver": "Zaba",
+          "bronze": "ArT"
+        },
+        {
+          "season": 9,
+          "gold": "Bobek",
+          "silver": "Bryan",
+          "bronze": "Artyr"
+        },
+        {
+          "season": 10,
+          "gold": "Ricky",
+          "silver": "Piotraseczek",
+          "bronze": "Machu"
+        },
+        {
+          "season": 11,
+          "gold": "Ricky",
+          "silver": "Piotraseczek",
+          "bronze": "MaciasBDG"
+        },
+        {
+          "season": 12,
+          "gold": "Ricky",
+          "silver": "Adam",
+          "bronze": "MaciasBDG"
+        },
+        {
+          "season": 13,
+          "gold": "Ricky",
+          "silver": "MaciasBDG",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 14,
+          "gold": "Spiker",
+          "silver": "Barnej",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 15,
+          "gold": "Amber Mouse",
+          "silver": "Barnej",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 16,
+          "gold": "Piotraseczek",
+          "silver": "Amber Mouse",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 17,
+          "gold": "Puszek",
+          "silver": "Ergonix",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 18,
+          "gold": "Barnej",
+          "silver": "Amber Mouse",
+          "bronze": "Ergonix"
+        },
+        {
+          "season": 19,
+          "gold": "Puszek",
+          "silver": "Amber Mouse",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 20,
+          "gold": "Puszek",
+          "silver": "Amber Mouse",
+          "bronze": "Spiker"
+        },
+        {
+          "season": 21,
+          "gold": "Zaba",
+          "silver": "Amber Mouse",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 22,
+          "gold": "AdamusKST",
+          "silver": "Amber Mouse",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 23,
+          "gold": "Amber Mouse",
+          "silver": "Zaba",
+          "bronze": "LUqq"
+        },
+        {
+          "season": 24,
+          "gold": "Machu",
+          "silver": "Zaba",
+          "bronze": "Amber Mouse"
+        },
+        {
+          "season": 25,
+          "gold": "Zaba",
+          "silver": "Piotraseczek",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 26,
+          "gold": "Piotraseczek",
+          "silver": "Zaba",
+          "bronze": "Machu"
+        },
+        {
+          "season": 27,
+          "gold": "Piotraseczek",
+          "silver": "Amber Mouse",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 28,
+          "gold": "AdamusKST",
+          "silver": "Pikey",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 29,
+          "gold": "Pikey",
+          "silver": "Barnej",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 30,
+          "gold": "Amber Mouse",
+          "silver": "Sensity",
+          "bronze": "Vodecka"
+        },
+        {
+          "season": 31,
+          "gold": "Amber Mouse",
+          "silver": "Sensity",
+          "bronze": "Vodecka"
+        },
+        {
+          "season": 32,
+          "gold": "Dawid",
+          "silver": "Amber Mouse",
+          "bronze": "Vodecka"
+        },
+        {
+          "season": 33,
+          "gold": "Amber Mouse",
+          "silver": "Barnej",
+          "bronze": "Dawid"
+        },
+        {
+          "season": 34,
+          "gold": "Amber Mouse",
+          "silver": "Dawid",
+          "bronze": "ppysio"
+        },
+        {
+          "season": 35,
+          "gold": "Papa",
+          "silver": "Irek",
+          "bronze": "Dawid"
+        },
+        {
+          "season": 36,
+          "gold": "Papa",
+          "silver": "Piotraseczek",
+          "bronze": "volf95"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Amber Mouse",
+          "gold": 6,
+          "silver": 8,
+          "bronze": 1
+        },
+        {
+          "name": "Ricky",
+          "gold": 5,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Piotraseczek",
+          "gold": 3,
+          "silver": 4,
+          "bronze": 5
+        },
+        {
+          "name": "Puszek",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Zaba",
+          "gold": 2,
+          "silver": 4,
+          "bronze": 2
+        },
+        {
+          "name": "Barnej",
+          "gold": 2,
+          "silver": 4,
+          "bronze": 1
+        },
+        {
+          "name": "AdamusKST",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Richardson",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Papa",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Irek",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Dawid",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Pikey",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Machu",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Spiker",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Bobek",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Marcin Rempala",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Sensity",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "MaciasBDG",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Ergonix",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Adam",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Dom_ino",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Easy Rider",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Bryan",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Valus",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Easy_rider",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Vodecka",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 3
+        },
+        {
+          "name": "Arektom",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Gelo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "ArT",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Artyr",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Osiak",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "LUqq",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "ppysio",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "volf95",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 4,
+      "name": "Indywidualne mistrzostwa Polski",
+      "url": "https://sts-pl.eu/medale.php?tourid=4",
+      "medalists": [
+        {
+          "season": 1,
+          "gold": "Lubina",
+          "silver": "Marcin Rempala",
+          "bronze": "Marcel"
+        },
+        {
+          "season": 2,
+          "gold": "Osiak",
+          "silver": "Marcin Rempala",
+          "bronze": "Richardson"
+        },
+        {
+          "season": 3,
+          "gold": "Richardson",
+          "silver": "Valus",
+          "bronze": "Baju"
+        },
+        {
+          "season": 4,
+          "gold": "Matviej",
+          "silver": "Blood",
+          "bronze": "Richardson"
+        },
+        {
+          "season": 5,
+          "gold": "Irek",
+          "silver": "Rudolf",
+          "bronze": "Dudzin"
+        },
+        {
+          "season": 6,
+          "gold": "Adam",
+          "silver": "Zaba",
+          "bronze": "Irek"
+        },
+        {
+          "season": 7,
+          "gold": "Dom_ino",
+          "silver": "Moto",
+          "bronze": "FighteR"
+        },
+        {
+          "season": 8,
+          "gold": "DeJoT",
+          "silver": "Rudolf",
+          "bronze": "Adam"
+        },
+        {
+          "season": 9,
+          "gold": "Rudolf",
+          "silver": "Ricky",
+          "bronze": "Atens"
+        },
+        {
+          "season": 10,
+          "gold": "Ricky",
+          "silver": "Piotraseczek",
+          "bronze": "Atens"
+        },
+        {
+          "season": 11,
+          "gold": "Arektom",
+          "silver": "Zaba",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 12,
+          "gold": "Puszek",
+          "silver": "Piotraseczek",
+          "bronze": "Ricky"
+        },
+        {
+          "season": 13,
+          "gold": "Ricky",
+          "silver": "Piotraseczek",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 14,
+          "gold": "LUqq",
+          "silver": "PePe",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 15,
+          "gold": "Nice",
+          "silver": "Amber Mouse",
+          "bronze": "Machu"
+        },
+        {
+          "season": 16,
+          "gold": "Piotraseczek",
+          "silver": "Machu",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 17,
+          "gold": "Zaba",
+          "silver": "Piotraseczek",
+          "bronze": "m4te0"
+        },
+        {
+          "season": 18,
+          "gold": "Radi",
+          "silver": "Bobek",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 19,
+          "gold": "Speed",
+          "silver": "Domin",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 20,
+          "gold": "Zaba",
+          "silver": "Spiker",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 21,
+          "gold": "Adam",
+          "silver": "LUqq",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 22,
+          "gold": "Barnej",
+          "silver": "Bullet",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 23,
+          "gold": "Ageroth",
+          "silver": "Barnej",
+          "bronze": "Spiker"
+        },
+        {
+          "season": 24,
+          "gold": "Pikey",
+          "silver": "Machu",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 25,
+          "gold": "Pikey",
+          "silver": "Ivan",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 26,
+          "gold": "Amber Mouse",
+          "silver": "Zaba",
+          "bronze": "Norbas"
+        },
+        {
+          "season": 27,
+          "gold": "Puszek",
+          "silver": "Pikey",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 28,
+          "gold": "Piotraseczek",
+          "silver": "Adam",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 29,
+          "gold": "LUqq",
+          "silver": "Pikey",
+          "bronze": "Liban"
+        },
+        {
+          "season": 30,
+          "gold": "Pikey",
+          "silver": "Machu",
+          "bronze": "ppysio"
+        },
+        {
+          "season": 31,
+          "gold": "Sensity",
+          "silver": "Barnej",
+          "bronze": "Amber Mouse"
+        },
+        {
+          "season": 32,
+          "gold": "Barnej",
+          "silver": "AdamusKST",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 33,
+          "gold": "LeiTo",
+          "silver": "Adam",
+          "bronze": "Sensity"
+        },
+        {
+          "season": 34,
+          "gold": "Dawid",
+          "silver": "Ageroth",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 35,
+          "gold": "Pikey",
+          "silver": "Piotraseczek",
+          "bronze": "Adam"
+        },
+        {
+          "season": 36,
+          "gold": "Speed",
+          "silver": "Papa",
+          "bronze": "Ipaq"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Pikey",
+          "gold": 4,
+          "silver": 2,
+          "bronze": 4
+        },
+        {
+          "name": "Piotraseczek",
+          "gold": 2,
+          "silver": 5,
+          "bronze": 1
+        },
+        {
+          "name": "Zaba",
+          "gold": 2,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "Adam",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 2
+        },
+        {
+          "name": "Barnej",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 2
+        },
+        {
+          "name": "Ricky",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "LUqq",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Puszek",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 3
+        },
+        {
+          "name": "Speed",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Rudolf",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Amber Mouse",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Ageroth",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Richardson",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Irek",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Sensity",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Nice",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Arektom",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "DeJoT",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Dom_ino",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Matviej",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Osiak",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Lubina",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Radi",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "LeiTo",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Dawid",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Machu",
+          "gold": 0,
+          "silver": 3,
+          "bronze": 1
+        },
+        {
+          "name": "Marcin Rempala",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "AdamusKST",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 3
+        },
+        {
+          "name": "Spiker",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "PePe",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Moto",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Blood",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Valus",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Bobek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Domin",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Bullet",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Ivan",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Papa",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Atens",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "m4te0",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "FighteR",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Dudzin",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Baju",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Marcel",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Norbas",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Liban",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "ppysio",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Ipaq",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 5,
+      "name": "Mistrzostwa Polski par klubowych",
+      "url": "https://sts-pl.eu/medale.php?tourid=5",
+      "medalists": [
+        {
+          "season": 1,
+          "gold": "Zelu Puszek Racing Team",
+          "silver": "Polish Bulls",
+          "bronze": "Fantastisz Tempo"
+        },
+        {
+          "season": 2,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Dangling Foreskins",
+          "bronze": "Metanol Drinkers"
+        },
+        {
+          "season": 3,
+          "gold": "Oszukani Renciści",
+          "silver": "Dangling Foreskins",
+          "bronze": "Team X-Treme"
+        },
+        {
+          "season": 4,
+          "gold": "Dangling Foreskins",
+          "silver": "Pomorze Racing Team",
+          "bronze": "Waleczne Byki Riders"
+        },
+        {
+          "season": 5,
+          "gold": "Team X-Treme",
+          "silver": "Oszukani Renciści",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 6,
+          "gold": "Team X-Treme",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Hungry Hippos"
+        },
+        {
+          "season": 7,
+          "gold": "Oszukani Renciści",
+          "silver": "Speedway Manager Team",
+          "bronze": "Team X-Treme"
+        },
+        {
+          "season": 8,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Speedway Racing",
+          "bronze": "Kaskaderzy Apokalipsy"
+        },
+        {
+          "season": 9,
+          "gold": "The Wild",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 10,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Speedway Manager Team",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 11,
+          "gold": "Oszukani Renciści",
+          "silver": "Black Widow",
+          "bronze": "Black Panthers Squad"
+        },
+        {
+          "season": 12,
+          "gold": "Black Widow",
+          "silver": "For Fun Team",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 13,
+          "gold": "Black Widow",
+          "silver": "Dangerously Fast Bees",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 14,
+          "gold": "Miotacze Chomików Dżungarskich",
+          "silver": "Black Widow",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 15,
+          "gold": "Szpryca Złotych Szyszek",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 16,
+          "gold": "Black Widow",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Black Panthers Squad"
+        },
+        {
+          "season": 17,
+          "gold": "Dangerously Fast Bees",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 18,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Black Widow",
+          "bronze": "Ghost Riders"
+        },
+        {
+          "season": 19,
+          "gold": "Black Widow",
+          "silver": "Rycerze Speedwaya",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 20,
+          "gold": "Black Widow",
+          "silver": "Mechaniczna Pomarańcza",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 21,
+          "gold": "Team X-Treme",
+          "silver": "Black Widow",
+          "bronze": "Rycerze Speedwaya"
+        },
+        {
+          "season": 22,
+          "gold": "MatiMowe Myszy",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Rycerze Speedwaya"
+        },
+        {
+          "season": 23,
+          "gold": "MatiMowe Myszy",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 24,
+          "gold": "MatiMowe Myszy",
+          "silver": "Kaskaderzy Apokalipsy",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 25,
+          "gold": "Black Widow",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 26,
+          "gold": "Metanol Racing Team",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 27,
+          "gold": "Biting Lizards",
+          "silver": "Black Widow",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 28,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Biting Lizards",
+          "bronze": "Team X-Treme"
+        },
+        {
+          "season": 29,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Black Widow",
+          "bronze": "Team X-Treme"
+        },
+        {
+          "season": 30,
+          "gold": "Top Smokers Club Reprezentant",
+          "silver": "Biting Lizards",
+          "bronze": "Włókniarz Forum Team"
+        },
+        {
+          "season": 31,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Włókniarz Forum Team",
+          "bronze": "Skazane Węże"
+        },
+        {
+          "season": 32,
+          "gold": "Kaskaderzy Apokalipsy",
+          "silver": "Biting Lizards",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 33,
+          "gold": "Włókniarz Forum Team",
+          "silver": "Kaskaderzy Apokalipsy",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 34,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Kolesiostwo Speedwaya",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 35,
+          "gold": "Biting Lizards",
+          "silver": "Hungry Killers",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 36,
+          "gold": "Kaskaderzy Apokalipsy",
+          "silver": "Biting Lizards",
+          "bronze": "Hungry Killers"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Top Smokers Club Reprezentant",
+          "gold": 6,
+          "silver": 6,
+          "bronze": 7
+        },
+        {
+          "name": "Black Widow",
+          "gold": 6,
+          "silver": 6,
+          "bronze": 5
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 3,
+          "silver": 3,
+          "bronze": 4
+        },
+        {
+          "name": "Oszukani Renciści",
+          "gold": 3,
+          "silver": 1,
+          "bronze": 3
+        },
+        {
+          "name": "Team X-Treme",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 4
+        },
+        {
+          "name": "MatiMowe Myszy",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Biting Lizards",
+          "gold": 2,
+          "silver": 4,
+          "bronze": 0
+        },
+        {
+          "name": "Kaskaderzy Apokalipsy",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "Dangling Foreskins",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Włókniarz Forum Team",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Dangerously Fast Bees",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Szpryca Złotych Szyszek",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Miotacze Chomików Dżungarskich",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "The Wild",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Zelu Puszek Racing Team",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Metanol Racing Team",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Speedway Manager Team",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Rycerze Speedwaya",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Hungry Killers",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "For Fun Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Pomorze Racing Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Speedway Racing",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Polish Bulls",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Mechaniczna Pomarańcza",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Kolesiostwo Speedwaya",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Black Panthers Squad",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Waleczne Byki Riders",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Hungry Hippos",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Ghost Riders",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Fantastisz Tempo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Metanol Drinkers",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Skazane Węże",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 6,
+      "name": "Kryterium Asów",
+      "url": "https://sts-pl.eu/medale.php?tourid=6",
+      "medalists": [
+        {
+          "season": 0,
+          "gold": "FighteR",
+          "silver": "Skrzypek",
+          "bronze": "Lubina"
+        },
+        {
+          "season": 1,
+          "gold": "Sucharek",
+          "silver": "Osiak",
+          "bronze": "Dom_ino"
+        },
+        {
+          "season": 2,
+          "gold": "Skrzypek",
+          "silver": "pawełek",
+          "bronze": "blażejofo"
+        },
+        {
+          "season": 3,
+          "gold": "Richardson",
+          "silver": "Kalina",
+          "bronze": "oscp"
+        },
+        {
+          "season": 4,
+          "gold": "pharynx",
+          "silver": "Liwer",
+          "bronze": "Bomber"
+        },
+        {
+          "season": 5,
+          "gold": "pharynx",
+          "silver": "Piotraseczek",
+          "bronze": "OleY"
+        },
+        {
+          "season": 6,
+          "gold": "Barnej",
+          "silver": "Spiker",
+          "bronze": "Adam"
+        },
+        {
+          "season": 7,
+          "gold": "Zaba",
+          "silver": "Valus",
+          "bronze": "Dom_ino"
+        },
+        {
+          "season": 8,
+          "gold": "Zaba",
+          "silver": "Ricky",
+          "bronze": "Maczo"
+        },
+        {
+          "season": 10,
+          "gold": "Ricky",
+          "silver": "Atens",
+          "bronze": "DoMeL"
+        },
+        {
+          "season": 11,
+          "gold": "MaciasBDG",
+          "silver": "Barnej",
+          "bronze": "Ricky"
+        },
+        {
+          "season": 12,
+          "gold": "Ricky",
+          "silver": "MaciasBDG",
+          "bronze": "Bobek"
+        },
+        {
+          "season": 13,
+          "gold": "Piotraseczek",
+          "silver": "Ricky",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 14,
+          "gold": "Barnej",
+          "silver": "Bobek",
+          "bronze": "Ricky"
+        },
+        {
+          "season": 15,
+          "gold": "Dawid",
+          "silver": "Machu",
+          "bronze": "MaciasBDG"
+        },
+        {
+          "season": 16,
+          "gold": "Zaba",
+          "silver": "Nice",
+          "bronze": "Ergonix"
+        },
+        {
+          "season": 17,
+          "gold": "Piotraseczek",
+          "silver": "Amber Mouse",
+          "bronze": "Ergonix"
+        },
+        {
+          "season": 18,
+          "gold": "Amber Mouse",
+          "silver": "ZiGi",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 19,
+          "gold": "Amber Mouse",
+          "silver": "Adam",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 20,
+          "gold": "Pikey",
+          "silver": "Barnej",
+          "bronze": "Eric"
+        },
+        {
+          "season": 21,
+          "gold": "Barnej",
+          "silver": "Ipaq",
+          "bronze": "Puszek"
+        },
+        {
+          "season": 22,
+          "gold": "Piotraseczek",
+          "silver": "Puszek",
+          "bronze": "Ipaq"
+        },
+        {
+          "season": 23,
+          "gold": "Ipaq",
+          "silver": "Barnej",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 24,
+          "gold": "Zaba",
+          "silver": "Peti7",
+          "bronze": "AdamusKST"
+        },
+        {
+          "season": 25,
+          "gold": "AdamusKST",
+          "silver": "Barnej",
+          "bronze": "Adam"
+        },
+        {
+          "season": 26,
+          "gold": "Peti7",
+          "silver": "Zaba",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 27,
+          "gold": "Olly",
+          "silver": "Pikey",
+          "bronze": "Speed"
+        },
+        {
+          "season": 28,
+          "gold": "AdamusKST",
+          "silver": "Barnej",
+          "bronze": "Piotraseczek"
+        },
+        {
+          "season": 29,
+          "gold": "Barnej",
+          "silver": "Piotraseczek",
+          "bronze": "Arektom"
+        },
+        {
+          "season": 30,
+          "gold": "Machu",
+          "silver": "Norbas",
+          "bronze": "Papa"
+        },
+        {
+          "season": 31,
+          "gold": "Pikey",
+          "silver": "FaFur",
+          "bronze": "Dawid"
+        },
+        {
+          "season": 32,
+          "gold": "Barnej",
+          "silver": "Pikey",
+          "bronze": "Dawid"
+        },
+        {
+          "season": 33,
+          "gold": "AdamusKST",
+          "silver": "Amber Mouse",
+          "bronze": "Lars"
+        },
+        {
+          "season": 34,
+          "gold": "Eric",
+          "silver": "Amber Mouse",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 35,
+          "gold": "Hawk",
+          "silver": "Piotraseczek",
+          "bronze": "Dawid"
+        },
+        {
+          "season": 36,
+          "gold": "Dawid",
+          "silver": "Ipaq",
+          "bronze": "Papa"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Barnej",
+          "gold": 5,
+          "silver": 5,
+          "bronze": 3
+        },
+        {
+          "name": "Zaba",
+          "gold": 4,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Piotraseczek",
+          "gold": 3,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "AdamusKST",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Amber Mouse",
+          "gold": 2,
+          "silver": 3,
+          "bronze": 0
+        },
+        {
+          "name": "Ricky",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 2
+        },
+        {
+          "name": "Pikey",
+          "gold": 2,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Dawid",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 3
+        },
+        {
+          "name": "pharynx",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Ipaq",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "MaciasBDG",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Skrzypek",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Peti7",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Machu",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Eric",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Sucharek",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "FighteR",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Richardson",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Olly",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Hawk",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Adam",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Puszek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Bobek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Atens",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Nice",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Liwer",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Spiker",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "ZiGi",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Osiak",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "pawełek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Kalina",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Valus",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Norbas",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "FaFur",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Ergonix",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Dom_ino",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Papa",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "DoMeL",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Bomber",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "OleY",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Maczo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Lubina",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "blażejofo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "oscp",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Speed",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Arektom",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Lars",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 7,
+      "name": "Zloty Kask",
+      "url": "https://sts-pl.eu/medale.php?tourid=7",
+      "medalists": [
+        {
+          "season": 3,
+          "gold": "Osiak",
+          "silver": "Fifi",
+          "bronze": "DeJoT"
+        },
+        {
+          "season": 4,
+          "gold": "Kappa",
+          "silver": "Ricky",
+          "bronze": "Adorjan"
+        },
+        {
+          "season": 5,
+          "gold": "Adam",
+          "silver": "Spiker",
+          "bronze": "Gelo"
+        },
+        {
+          "season": 6,
+          "gold": "Ricky",
+          "silver": "Gelo",
+          "bronze": "art"
+        },
+        {
+          "season": 7,
+          "gold": "Barnej",
+          "silver": "Irek",
+          "bronze": "Moto"
+        },
+        {
+          "season": 8,
+          "gold": "Irek",
+          "silver": "?",
+          "bronze": "?"
+        },
+        {
+          "season": 9,
+          "gold": "MaciasBDG",
+          "silver": "Rudolf",
+          "bronze": "Norbas"
+        },
+        {
+          "season": 11,
+          "gold": "Bobek",
+          "silver": "Speed",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 12,
+          "gold": "Piotraseczek",
+          "silver": "MaciasBDG",
+          "bronze": "Ros"
+        },
+        {
+          "season": 13,
+          "gold": "Piotraseczek",
+          "silver": "Pikey",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 14,
+          "gold": "Ricky",
+          "silver": "Nice",
+          "bronze": "Ros"
+        },
+        {
+          "season": 15,
+          "gold": "LUqq",
+          "silver": "Amber Mouse",
+          "bronze": "Ricky"
+        },
+        {
+          "season": 16,
+          "gold": "Piwo",
+          "silver": "Zaba",
+          "bronze": "Amber Mouse"
+        },
+        {
+          "season": 17,
+          "gold": "Puszek",
+          "silver": "Machu",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 18,
+          "gold": "Puszek",
+          "silver": "Piotraseczek",
+          "bronze": "Ergonix"
+        },
+        {
+          "season": 19,
+          "gold": "Spiker",
+          "silver": "Zaba",
+          "bronze": "Amber Mouse"
+        },
+        {
+          "season": 20,
+          "gold": "Liban",
+          "silver": "MaciasBDG",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 21,
+          "gold": "Barnej",
+          "silver": "Spiker",
+          "bronze": "Zaba"
+        },
+        {
+          "season": 22,
+          "gold": "Amber Mouse",
+          "silver": "Adam",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 23,
+          "gold": "AdamusKST",
+          "silver": "Pikey",
+          "bronze": "Spiker"
+        },
+        {
+          "season": 24,
+          "gold": "Zaba",
+          "silver": "Puszek",
+          "bronze": "Peti7"
+        },
+        {
+          "season": 25,
+          "gold": "AdamusKST",
+          "silver": "Norbas",
+          "bronze": "Barnej"
+        },
+        {
+          "season": 26,
+          "gold": "Norbas",
+          "silver": "FaFur",
+          "bronze": "Sensity"
+        },
+        {
+          "season": 27,
+          "gold": "Barnej",
+          "silver": "Peti7",
+          "bronze": "Ipaq"
+        },
+        {
+          "season": 28,
+          "gold": "Pikey",
+          "silver": "Papa",
+          "bronze": "Billy"
+        },
+        {
+          "season": 29,
+          "gold": "Piotraseczek",
+          "silver": "Pikey",
+          "bronze": "Amber Mouse"
+        },
+        {
+          "season": 30,
+          "gold": "Papa",
+          "silver": "Skulek",
+          "bronze": "Pityk"
+        },
+        {
+          "season": 31,
+          "gold": "Barnej",
+          "silver": "Dawid",
+          "bronze": "Skulek"
+        },
+        {
+          "season": 32,
+          "gold": "Dawid",
+          "silver": "Ivan",
+          "bronze": "Ipaq"
+        },
+        {
+          "season": 35,
+          "gold": "Domin",
+          "silver": "Piotraseczek",
+          "bronze": "Animal"
+        },
+        {
+          "season": 36,
+          "gold": "Ipaq",
+          "silver": "Papa",
+          "bronze": "Piotraseczek"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Barnej",
+          "gold": 4,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Piotraseczek",
+          "gold": 3,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "Ricky",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Puszek",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "AdamusKST",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Pikey",
+          "gold": 1,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "Zaba",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 3
+        },
+        {
+          "name": "Spiker",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 1
+        },
+        {
+          "name": "MaciasBDG",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Papa",
+          "gold": 1,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Amber Mouse",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 3
+        },
+        {
+          "name": "Norbas",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Adam",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Irek",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Dawid",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Ipaq",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Bobek",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "LUqq",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Piwo",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Osiak",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Kappa",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Liban",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Domin",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Gelo",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "?",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Peti7",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Skulek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Machu",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Rudolf",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Speed",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Nice",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Fifi",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "FaFur",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Ivan",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Ros",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "art",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Moto",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Ergonix",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "DeJoT",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Adorjan",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Sensity",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Billy",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Pityk",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Animal",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 8,
+      "name": "Indywidualne mistrzostwa Polski juniorów",
+      "url": "https://sts-pl.eu/medale.php?tourid=8",
+      "medalists": [
+        {
+          "season": 6,
+          "gold": "Moto",
+          "silver": "AnioL",
+          "bronze": "Pikey"
+        },
+        {
+          "season": 10,
+          "gold": "Xysio",
+          "silver": "UglyDuck",
+          "bronze": "K3mp4"
+        },
+        {
+          "season": 12,
+          "gold": "m4te0",
+          "silver": "Anonimowy",
+          "bronze": "Mikkel"
+        },
+        {
+          "season": 13,
+          "gold": "Jampa",
+          "silver": "Gabriell",
+          "bronze": "Polandos"
+        },
+        {
+          "season": 14,
+          "gold": "Lare",
+          "silver": "WrobelKSUL",
+          "bronze": "Mrc"
+        },
+        {
+          "season": 15,
+          "gold": "Ageroth",
+          "silver": "YAL",
+          "bronze": "mumun"
+        },
+        {
+          "season": 16,
+          "gold": "kevin",
+          "silver": "Tamisek1932",
+          "bronze": "cyki27"
+        },
+        {
+          "season": 17,
+          "gold": "damiao",
+          "silver": "Rybniczanin",
+          "bronze": "Logan"
+        },
+        {
+          "season": 18,
+          "gold": "Balonik",
+          "silver": "YAL",
+          "bronze": "Rybniczanin"
+        },
+        {
+          "season": 19,
+          "gold": "spejson",
+          "silver": "bartos",
+          "bronze": "cyki27"
+        },
+        {
+          "season": 20,
+          "gold": "Peti7",
+          "silver": "bartos",
+          "bronze": "Pietrek97"
+        },
+        {
+          "season": 21,
+          "gold": "Pityk",
+          "silver": "bartos",
+          "bronze": "Uozo"
+        },
+        {
+          "season": 22,
+          "gold": "Peti7",
+          "silver": "Matju",
+          "bronze": "BascoGKS/Grand"
+        },
+        {
+          "season": 24,
+          "gold": "Mayer200",
+          "silver": "Grubcio",
+          "bronze": "Hector69"
+        },
+        {
+          "season": 25,
+          "gold": "Hector69",
+          "silver": "Mayer200",
+          "bronze": "Animal"
+        },
+        {
+          "season": 26,
+          "gold": "Pawel51",
+          "silver": "Dix",
+          "bronze": "sefore"
+        },
+        {
+          "season": 27,
+          "gold": "Dix",
+          "silver": "Ricardo",
+          "bronze": "Ficu09"
+        },
+        {
+          "season": 28,
+          "gold": "DejKej",
+          "silver": "antek",
+          "bronze": "Ricardo"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Peti7",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Mayer200",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Dix",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Hector69",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "damiao",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "kevin",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Ageroth",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Lare",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Jampa",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "m4te0",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Xysio",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Moto",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Balonik",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "spejson",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Pityk",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Pawel51",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "DejKej",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "bartos",
+          "gold": 0,
+          "silver": 3,
+          "bronze": 0
+        },
+        {
+          "name": "YAL",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "Rybniczanin",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Ricardo",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Tamisek1932",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "WrobelKSUL",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Gabriell",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Anonimowy",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "UglyDuck",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "AnioL",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Matju",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Grubcio",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "antek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "cyki27",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Logan",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "mumun",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Mrc",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Polandos",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Mikkel",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "K3mp4",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Pikey",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Pietrek97",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Uozo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "BascoGKS/Grand",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Animal",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "sefore",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Ficu09",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 9,
+      "name": "Speedway Protect Cup",
+      "url": "https://sts-pl.eu/medale.php?tourid=9",
+      "medalists": [
+        {
+          "season": 18,
+          "gold": "MatiM",
+          "silver": "Spiker",
+          "bronze": "cyki27"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "MatiM",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Spiker",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "cyki27",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 10,
+      "name": "Drużynowy Puchar Ligi Polskiej",
+      "url": "https://sts-pl.eu/medale.php?tourid=10",
+      "medalists": [
+        {
+          "season": 1,
+          "gold": "WTS Wrocław",
+          "silver": "Młody Peci Racing Team",
+          "bronze": "Patologia z #bukmacherzy"
+        },
+        {
+          "season": 2,
+          "gold": "Dangling Foreskins",
+          "silver": "Lunar Racing",
+          "bronze": "-"
+        },
+        {
+          "season": 4,
+          "gold": "Team X-Treme",
+          "silver": "Patologia z #bukmacherzy",
+          "bronze": "Black Widow"
+        },
+        {
+          "season": 5,
+          "gold": "Patologia z #bukmacherzy",
+          "silver": "DwR Team",
+          "bronze": "No Name"
+        },
+        {
+          "season": 6,
+          "gold": "Patologia z #bukmacherzy",
+          "silver": "Team X-Treme",
+          "bronze": "Fantastisz Tempo"
+        },
+        {
+          "season": 7,
+          "gold": "Team X-Treme",
+          "silver": "Speedway Manager Team",
+          "bronze": "Oszukani Renciści"
+        },
+        {
+          "season": 8,
+          "gold": "Black Widow",
+          "silver": "Fantastisz Tempo",
+          "bronze": "Speedway Manager Team"
+        },
+        {
+          "season": 9,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Speedway Manager Team"
+        },
+        {
+          "season": 10,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "-"
+        },
+        {
+          "season": 12,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Szpryca Złotych Szyszek"
+        },
+        {
+          "season": 13,
+          "gold": "Black Widow",
+          "silver": "Dangerously Fast Bees",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 14,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Black Widow",
+          "bronze": "Top Smokers Club Reprezentant"
+        },
+        {
+          "season": 15,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Szpryca Złotych Szyszek"
+        },
+        {
+          "season": 16,
+          "gold": "Black Widow",
+          "silver": "Top Smokers Club Reprezentant",
+          "bronze": "Dangerously Fast Bees"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Black Widow",
+          "gold": 7,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Patologia z #bukmacherzy",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Team X-Treme",
+          "gold": 2,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "WTS Wrocław",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Dangling Foreskins",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Top Smokers Club Reprezentant",
+          "gold": 0,
+          "silver": 5,
+          "bronze": 1
+        },
+        {
+          "name": "Speedway Manager Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 2
+        },
+        {
+          "name": "Dangerously Fast Bees",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Fantastisz Tempo",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "DwR Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Młody Peci Racing Team",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Lunar Racing",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "-",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Szpryca Złotych Szyszek",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "No Name",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Oszukani Renciści",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 11,
+      "name": null,
+      "url": "https://sts-pl.eu/medale.php?tourid=11",
+      "medalists": [
+      ],
+      "medalTable": [
+      ]
+    },
+    {
+      "tournamentId": 12,
+      "name": "Drużynowy Puchar Ligi Miast",
+      "url": "https://sts-pl.eu/medale.php?tourid=12",
+      "medalists": [
+        {
+          "season": 2,
+          "gold": "Stal Rzeszów",
+          "silver": "Włókniarz Częstochowa",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 3,
+          "gold": "Stal Rzeszów",
+          "silver": "Motor Lublin",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 4,
+          "gold": "Stal Rzeszów",
+          "silver": "Wybrzeże Gdańsk",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 5,
+          "gold": "Start Gniezno",
+          "silver": "Unia Leszno",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 6,
+          "gold": "Unia Leszno",
+          "silver": "Apator Toruń",
+          "bronze": "Włókniarz Częstochowa"
+        },
+        {
+          "season": 7,
+          "gold": "Unia Leszno",
+          "silver": "Falubaz Zielona Góra",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 8,
+          "gold": "Unia Tarnów",
+          "silver": "Apator Toruń",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 9,
+          "gold": "Unia Leszno",
+          "silver": "Apator Toruń",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 10,
+          "gold": "KS Stal Gorzów",
+          "silver": "GKS Wybrzeże Gdańsk",
+          "bronze": "Apator Toruń"
+        },
+        {
+          "season": 11,
+          "gold": "Unia Leszno",
+          "silver": "Stal Gorzów",
+          "bronze": "Stal Rzeszów"
+        },
+        {
+          "season": 12,
+          "gold": "Włókniarz Częstochowa",
+          "silver": "Polonia Bydgoszcz",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 13,
+          "gold": "Polonia Bydgoszcz",
+          "silver": "Unia Leszno",
+          "bronze": "GKM Grudziądz"
+        },
+        {
+          "season": 14,
+          "gold": "GKM Grudziądz",
+          "silver": "Unia Leszno",
+          "bronze": "CKM Włókniarz Częstochowa"
+        },
+        {
+          "season": 26,
+          "gold": "Start Gniezno",
+          "silver": "Apator Toruń",
+          "bronze": "GKM Grudziądz"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Unia Leszno",
+          "gold": 4,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "Stal Rzeszów",
+          "gold": 3,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Start Gniezno",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Włókniarz Częstochowa",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Polonia Bydgoszcz",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Unia Tarnów",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "GKM Grudziądz",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "KS Stal Gorzów",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Apator Toruń",
+          "gold": 0,
+          "silver": 4,
+          "bronze": 1
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Motor Lublin",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Wybrzeże Gdańsk",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "GKS Wybrzeże Gdańsk",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Stal Gorzów",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "CKM Włókniarz Częstochowa",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 13,
+      "name": "Mistrzostwa Polski Par Ligi Miast",
+      "url": "https://sts-pl.eu/medale.php?tourid=13",
+      "medalists": [
+        {
+          "season": 15,
+          "gold": "Apator Toruń",
+          "silver": "GKM Grudziądz",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 16,
+          "gold": "GKM Grudziądz",
+          "silver": "Unia Leszno",
+          "bronze": "?"
+        },
+        {
+          "season": 22,
+          "gold": "Falubaz Zielona Góra",
+          "silver": "Stal Rzeszów",
+          "bronze": "Polonia Bydgoszcz"
+        },
+        {
+          "season": 23,
+          "gold": "Apator Toruń",
+          "silver": "Stal Gorzów",
+          "bronze": "Unia Tarnów"
+        },
+        {
+          "season": 24,
+          "gold": "Apator Toruń",
+          "silver": "Stal Gorzów",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 25,
+          "gold": "Wybrzeże Gdańsk",
+          "silver": "Apator Toruń",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 26,
+          "gold": "Apator Toruń",
+          "silver": "Włókniarz Częstochowa",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 27,
+          "gold": "Apator Toruń",
+          "silver": "Stal Gorzów",
+          "bronze": "Start Gniezno"
+        },
+        {
+          "season": 28,
+          "gold": "Unia Tarnów",
+          "silver": "GKM Grudziądz",
+          "bronze": "Stal Rzeszów"
+        },
+        {
+          "season": 29,
+          "gold": "Włókniarz Częstochowa",
+          "silver": "GKM Grudziądz",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 30,
+          "gold": "Polonia Bydgoszcz",
+          "silver": "Unia Tarnów",
+          "bronze": "Unia Leszno"
+        },
+        {
+          "season": 31,
+          "gold": "Unia Leszno",
+          "silver": "Wybrzeże Gdańsk",
+          "bronze": "GKM Grudziądz"
+        },
+        {
+          "season": 32,
+          "gold": "GKM Grudziądz",
+          "silver": "Stal Rzeszów",
+          "bronze": "Falubaz Zielona Góra"
+        },
+        {
+          "season": 33,
+          "gold": "Unia Leszno",
+          "silver": "GKM Grudziądz",
+          "bronze": "Stal Rzeszów"
+        },
+        {
+          "season": 34,
+          "gold": "Start Gniezno",
+          "silver": "Unia Leszno",
+          "bronze": "Wybrzeże Gdańsk"
+        },
+        {
+          "season": 35,
+          "gold": "Apator Toruń",
+          "silver": "Stal Gorzów",
+          "bronze": "Motor Lublin"
+        },
+        {
+          "season": 36,
+          "gold": "Start Gniezno",
+          "silver": "Unia Leszno",
+          "bronze": "Stal Rzeszów"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Apator Toruń",
+          "gold": 6,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "GKM Grudziądz",
+          "gold": 2,
+          "silver": 4,
+          "bronze": 1
+        },
+        {
+          "name": "Unia Leszno",
+          "gold": 2,
+          "silver": 3,
+          "bronze": 2
+        },
+        {
+          "name": "Start Gniezno",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 4
+        },
+        {
+          "name": "Wybrzeże Gdańsk",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Unia Tarnów",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 1
+        },
+        {
+          "name": "Włókniarz Częstochowa",
+          "gold": 1,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Polonia Bydgoszcz",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 2
+        },
+        {
+          "name": "Falubaz Zielona Góra",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Stal Gorzów",
+          "gold": 0,
+          "silver": 4,
+          "bronze": 0
+        },
+        {
+          "name": "Stal Rzeszów",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 3
+        },
+        {
+          "name": "?",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Motor Lublin",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 14,
+      "name": "Srebrny Kask",
+      "url": "https://sts-pl.eu/medale.php?tourid=14",
+      "medalists": [
+        {
+          "season": 26,
+          "gold": "Dix",
+          "silver": "Brylant",
+          "bronze": "dk9"
+        },
+        {
+          "season": 27,
+          "gold": "KubsonRM",
+          "silver": "LeiTo",
+          "bronze": "Ricardo"
+        },
+        {
+          "season": 28,
+          "gold": "Ricardo",
+          "silver": "antek",
+          "bronze": "Kasper"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Ricardo",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Dix",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "KubsonRM",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Brylant",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "LeiTo",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "antek",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "dk9",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Kasper",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 15,
+      "name": "Brązowy Kask",
+      "url": "https://sts-pl.eu/medale.php?tourid=15",
+      "medalists": [
+        {
+          "season": 26,
+          "gold": "ciubaruba",
+          "silver": "maxio",
+          "bronze": "Brylant"
+        },
+        {
+          "season": 27,
+          "gold": "antek",
+          "silver": "Kasper",
+          "bronze": "ciubaruba"
+        },
+        {
+          "season": 28,
+          "gold": "antek",
+          "silver": "Pawel51",
+          "bronze": "Ricardo"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "antek",
+          "gold": 2,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "ciubaruba",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "maxio",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Kasper",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Pawel51",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Brylant",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        },
+        {
+          "name": "Ricardo",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 16,
+      "name": "Młodzieżowe Mistrzostwa Polski Par Klubowych",
+      "url": "https://sts-pl.eu/medale.php?tourid=16",
+      "medalists": [
+        {
+          "season": 27,
+          "gold": "Ferajna Gibkich Dzików",
+          "silver": "Młodzi Wilcy",
+          "bronze": "Wild Sharks"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Ferajna Gibkich Dzików",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Młodzi Wilcy",
+          "gold": 0,
+          "silver": 1,
+          "bronze": 0
+        },
+        {
+          "name": "Wild Sharks",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 1
+        }
+      ]
+    },
+    {
+      "tournamentId": 17,
+      "name": "STS Puchar Polski",
+      "url": "https://sts-pl.eu/medale.php?tourid=17",
+      "medalists": [
+        {
+          "season": 35,
+          "gold": "Hungry Killers",
+          "silver": "Kaskaderzy Apokalipsy",
+          "bronze": "-"
+        },
+        {
+          "season": 36,
+          "gold": "Biting Lizards",
+          "silver": "Kaskaderzy Apokalipsy",
+          "bronze": "-"
+        }
+      ],
+      "medalTable": [
+        {
+          "name": "Hungry Killers",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Biting Lizards",
+          "gold": 1,
+          "silver": 0,
+          "bronze": 0
+        },
+        {
+          "name": "Kaskaderzy Apokalipsy",
+          "gold": 0,
+          "silver": 2,
+          "bronze": 0
+        },
+        {
+          "name": "-",
+          "gold": 0,
+          "silver": 0,
+          "bronze": 2
+        }
+      ]
+    }
+  ]
+}
